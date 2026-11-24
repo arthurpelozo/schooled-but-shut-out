@@ -1,14 +1,15 @@
 \section{Robustness of the divergence}\label{app:robustness}
 
-\paragraph{Specifications} Table~\ref{tab:specs} reports the Ethiopian NEET divergence under each pre-specified specification. The range across informative specifications is 7.8 to 9.7\pp, and dropping any single site leaves the main estimate between 7.2 and 9.3\pp. The drought specification, which adds the 2015 main-season rainfall anomaly of the older cohort's community and predicts the younger cohort at normal rainfall, is uninformative: rainfall is nearly collinear with the site fixed effects, and the prediction extrapolates far outside the data.
+\paragraph{Specifications and estimators} Table~\ref{tab:specs} reports the Ethiopian NEET divergence under each pre-specified specification and estimator. Across them it ranges from 7.0 to 9.7 points, and dropping any single site leaves the main estimate between 7.2 and 9.3 points. A specification that adds the 2015 main-season rainfall anomaly of the older cohort's community and predicts the younger cohort at normal rainfall is uninformative: rainfall is nearly collinear with the site fixed effects, and the prediction extrapolates far outside the data.
 
 \begin{table}[h]
 \centering
-\caption{NEET divergence in Ethiopia by specification (pp)}\label{tab:specs}
+\caption{NEET divergence in Ethiopia by specification and estimator (percentage points)}\label{tab:specs}
 \footnotesize
 \begin{tabular}{@{}lrr@{}}
 \toprule
-Specification & Oaxaca--Blinder & Doubly robust \\
+\multicolumn{3}{@{}l}{\emph{A. Specifications}} \\
+& Oaxaca--Blinder & Doubly robust \\
 \midrule
 Main (pre-specified predictors, site fixed effects) & 7.9 & 8.0 \\
 Without mathematics & 8.7 & 8.5 \\
@@ -16,16 +17,27 @@ Older cohort's mathematics at 15 interpolated from ages 12 and 19 & 8.0 & 8.6 \\
 Adding receptive vocabulary & 7.8 & 8.0 \\
 Adding height-for-age, household size and ethnicity & 8.9 & 9.1 \\
 Adding month of interview & 9.7 & 9.7 \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{B. Estimators (main specification)}} \\
+\midrule
+Younger cohort as reference & \multicolumn{2}{r}{7.8} \\
+Pooled coefficients & \multicolumn{2}{r}{7.0} \\
+Logit & \multicolumn{2}{r}{7.7} \\
+Gradient boosting & \multicolumn{2}{r}{7.3} \\
+Cross-fitted doubly robust, boosted nuisance functions & \multicolumn{2}{r}{7.7} \\
+Reweighting & \multicolumn{2}{r}{7.9} \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\paragraph{Estimators and reference groups} With the younger cohort as reference the divergence is 7.8\pp; with pooled coefficients 7.0\pp; with a logit 7.7\pp; with gradient boosting 7.3\pp; and with a cross-fitted doubly robust estimator using boosted nuisance functions 7.7\pp.
+\paragraph{Doubly robust estimator} The doubly robust estimate adds to the Oaxaca--Blinder prediction the reweighted mean residual of the older cohort, $\hat\Delta_{\mathrm{DR}} = \bar Y_{\mathrm{YC}} - \big[\bar{\hat m}_{\mathrm{YC}} + \sum_{i\in\mathrm{OC}} \omega_i (Y_i - \hat m_i) / \sum_{i\in\mathrm{OC}} \omega_i\big]$, with $\hat m$ the older cohort's linear prediction and $\omega$ the reweighting factor of Section~\ref{sec:strategy}. It is consistent if either the outcome model or the propensity model is correctly specified.
 
-\paragraph{Attrition} Trimming bounds give $[6.7, 15.0]$\pp. Adding the young people who migrated abroad and counting all of them as not NEET gives 7.2\pp; counting all as NEET gives 10.0\pp.
+\paragraph{Overlap} The estimated probability of belonging to the younger cohort, given preparation and site, ranges from 0.10 to 0.93 in the older cohort and from 0.17 to 0.93 in the younger; no observation lies outside $[0.05, 0.95]$, so trimming at those values leaves the estimates unchanged. The largest normalised reweighting weight is 0.6 percent, and the effective sample size of the reweighted older cohort is 487 of 698.
 
-\paragraph{Selection on unobservables} Coefficient-stability bounds imply that unobserved confounding would need to be 9.4 times as important as the observed predictors to explain the divergence away (11.6 with the \texttt{regsensitivity} implementation and $R^2_{\max} = 1.3 R^2$). The robustness value is 0.107 (0.066 at the 5 percent level), against a partial $R^2$ of 0.013 for the cohort indicator. Allowing the controls to be endogenous \citep{DiegertEtAl2022}, the breakdown value of relative selection on unobservables is 0.40 to 0.43; overturning the sign would require combinations of relative selection and outcome confounding of at least (0.5, 1.07) or (1.0, 0.62), and is impossible when relative selection is at most 0.25. These figures indicate moderate robustness.
+\paragraph{Attrition and missing outcomes} Trimming bounds give $[6.7, 15.0]$ points. Adding the young people who migrated abroad and counting all of them as not NEET gives 7.2 points; counting all as NEET gives 10.0. The 126 younger-cohort members interviewed by phone in insecure Amhara sites have no 12-month work or enrolment data; counting all of them as not NEET gives 7.0 points and counting all as NEET gives 15.6.
 
-\paragraph{Earnings} The fall in real earnings of paid employees holds for hourly earnings ($-0.20$ log points), the median ($-0.38$), winsorised earnings ($-0.26$), excluding ambiguous pay-period records ($-0.26$), and for men ($-0.30$) and women ($-0.20$) separately, all with $p<0.02$.
+\paragraph{Selection on unobservables} Coefficient-stability bounds imply that unobserved confounding would need to be 9.4 times as important as the observed predictors to explain the divergence away (11.6 with the \texttt{regsensitivity} implementation and $R^2_{\max} = 1.3 R^2$). The robustness value is 0.107 (0.066 at the 5 percent level), against a partial $R^2$ of 0.013 for the cohort indicator. Allowing the controls to be endogenous \citep{DiegertEtAl2022}, the breakdown value of relative selection on unobservables is 0.40 to 0.43; overturning the sign would require relative selection and outcome confounding of at least (0.5, 1.07) or (1.0, 0.62), and is impossible when relative selection is at most 0.25.
 
-\paragraph{Protection by mathematics} Within exact grades the contrast is $-9.95$\pp\ ($p=0.059$); a continuous interaction of mathematics and grade gives $-4.6$\pp\ ($p=0.035$); terciles give $-8.7$\pp\ ($p=0.037$); receptive vocabulary gives $-4.4$\pp\ (not significant). A hump-shaped profile of the divergence over predicted tertiary entry appears when ranking by one predicted outcome but not by another, so it is reported as fragile and not used.
+\paragraph{Earnings} The fall in real pay of paid employees holds for hourly pay ($-0.20$ log points), the median ($-0.38$), winsorised pay ($-0.26$), excluding ambiguous pay-period records ($-0.26$), and for men ($-0.30$) and women ($-0.20$) separately, all with $p<0.02$.
+
+\paragraph{Numeracy contrast} Within exact grades the contrast is $-9.95$ points ($p=0.059$); a continuous interaction of mathematics and grade gives $-4.6$ points ($p=0.035$); terciles give $-8.7$ points ($p=0.037$); receptive vocabulary gives $-4.4$ points (not significant). A hump-shaped profile of the divergence over predicted tertiary entry appears when ranking by one predicted outcome but not by another, so it is not used.

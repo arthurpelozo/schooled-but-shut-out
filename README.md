@@ -1,4 +1,4 @@
-# Schooled but Shut Out: labour demand, exam gates and the school-to-work transition in Ethiopia
+# The Limits of Schooling as Insurance: Evidence from Two Ethiopian Cohorts
 
 Research repository for the paper (target: *Journal of Development Economics*; fallback: *World Development*).
 
@@ -8,11 +8,12 @@ Research repository for the paper (target: *Journal of Development Economics*; f
 
 | Folder | Contents |
 |---|---|
-| `scripts/` | The analysis chain (53 scripts, 170–233; 231 builds the paper's tables and figures from results/) and `run_all_reproduce.py` (re-runs the chain from raw data and compares every output) |
+| `scripts/` | The analysis chain (54 scripts, 170–234; 231 builds the paper's tables and figures from results/) and `run_all_reproduce.py` (re-runs the chain from raw data and compares every output) |
 | `data_raw/open_source/` | Provenance (`SOURCE.md`) for each open source; ILOSTAT and WDI extracts are included |
 | `data_raw/restricted/` | Licensed microdata, **not in the repository** (see below) |
 | `results/` | Aggregate outputs (JSON/CSV) written by the scripts; no microdata |
 | `docs/` | Research design and deviation log, findings registry, analysis log, audits, methodological revision, submission plan |
+| `paper_conflict/` | Material for a separate paper on conflict and youth activity (moved out of the main paper after review) |
 | `paper/` | Full draft in LaTeX (Elsevier `elsarticle`, two-column, author-year) for Overleaf, with generated exhibits and the verified bibliography |
 
 Historical documents refer to results at `output/research_discovery/young_lives/`; that folder is now split into `results/` (outputs) and `docs/` (documents).

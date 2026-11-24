@@ -198,7 +198,7 @@ for ax, c in zip(axes, countries):
         ax.errorbar(x, y, yerr=e, fmt=mk, markersize=4, mfc=face, mec=col, ecolor=col, elinewidth=0.6, capsize=0, zorder=3, label=name, alpha=0.9)
     r = GB[(c, "neet")]
     lo, hi = (100 * v for v in ci_list(r["ob_ci_t"]))
-    ax.text(0.97, 0.04, f"$E_1$ = {100 * float(r['ob']):+.1f} pp\n[{lo:.1f}, {hi:.1f}]\nabove the line in\n{J232[c]['deciles_yc_above_line']} of 10 deciles",
+    ax.text(0.97, 0.04, f"$\\Delta$ = {100 * float(r['ob']):+.1f} pp\n[{lo:.1f}, {hi:.1f}]\nabove the line in\n{J232[c]['deciles_yc_above_line']} of 10 deciles",
             transform=ax.transAxes, ha="right", va="bottom", fontsize=7)
     ax.set_xlim(0, top)
     ax.set_ylim(0, top)
@@ -352,6 +352,7 @@ save(fig, "fig6_tigray")
 plt.close(fig)
 
 # ----------------------------------------------------------------------------------------------- Table 2: divergence
+J234 = J("referee_checks_2026_11_24.json")
 rows = []
 for c in countries:
     cells = [c, f"{GB[(c, 'neet')]['n_oc']} / {GB[(c, 'neet')]['n_yc']}"]
@@ -363,202 +364,231 @@ for c in countries:
     rows.append(cells)
 body = r"""\begin{table*}[t]
 \centering
-\caption{The divergence at age 22: younger cohort's outcomes minus the outcomes predicted by the older cohort's relationships}\label{tab:divergence}
+\caption{The divergence at age 22 by country}\label{tab:divergence}
 \begin{threeparttable}
 \footnotesize
 \setlength{\tabcolsep}{3.2pt}
 \begin{tabular}{@{}ll*{2}{rrrcrr}@{}}
 \toprule
-& & \multicolumn{6}{c}{NEET} & \multicolumn{6}{c}{Worked in last 12 months} \\
+& & \multicolumn{6}{c}{NEET} & \multicolumn{6}{c}{Worked in the last 12 months} \\
 \cmidrule(lr){3-8}\cmidrule(l){9-14}
-Country & $N$ (OC / YC) & OC & YC & OB & 95\% CI & DR & $p$ & OC & YC & OB & 95\% CI & DR & $p$ \\
+Country & $N$ (OC / YC) & OC & YC & $\hat\Delta_{\mathrm{OB}}$ & 95\% CI & $\hat\Delta_{\mathrm{DR}}$ & $p$ & OC & YC & $\hat\Delta_{\mathrm{OB}}$ & 95\% CI & $\hat\Delta_{\mathrm{DR}}$ & $p$ \\
 \midrule
 """ + "\n".join(" & ".join(r) + r" \\" for r in rows) + r"""
 \bottomrule
 \end{tabular}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Percent and percentage points. OC and YC: raw means of the older cohort at 22 (2016) and the younger cohort at 22 (2023). OB: Oaxaca--Blinder predictive divergence (YC outcome minus the prediction from the OC model with the pre-specified age-15 covariates and baseline-site fixed effects; grade at 15 is not available for Peru's older cohort); DR: doubly robust estimate. 95\% CI: site-jackknife interval with $t(G-1)$ critical values, $G=20$ sites. $p$: wild cluster restricted bootstrap (Rademacher weights) for the pooled cohort contrast. Reweighting (DFL) estimates of the NEET divergence: """ + "; ".join(f"{c} {100 * float(GB[(c, 'neet')]['dfl']):+.1f}" for c in countries) + r""". Enrolment at 22 (OB, 95\% CI): """ + "; ".join(f"{c} {100 * float(GB[(c, 'enrolled')]['ob']):+.1f} {ci(*(100 * v for v in ci_list(GB[(c, 'enrolled')]['ob_ci_t'])))}" for c in countries) + r""".
+\item \emph{Notes:} Young Lives, young people interviewed in person at 22 with complete data on preparation at 15. NEET: not working (any work in the last 12 months), not enrolled and not in training. OC, YC: raw percentages for the older cohort at 22 (2016) and the younger cohort at 22 (2023). $\hat\Delta_{\mathrm{OB}}$: the divergence, younger cohort's rate minus the rate predicted by the older cohort's linear model of the outcome on preparation at 15 (within-cohort mathematics rank, grade, enrolment, wealth index, sex, urban residence, caregiver education; grade is not available for Peru's older cohort) with baseline-site fixed effects, in percentage points. $\hat\Delta_{\mathrm{DR}}$: doubly robust estimate. 95\% CI: leave-one-site-out jackknife with $t(19)$ critical values, 20 sites. $p$: wild cluster restricted bootstrap (Rademacher weights, 9,999 draws) for the cohort coefficient in a pooled regression. Reweighting estimates of the NEET divergence: """ + "; ".join(f"{c} {100 * float(GB[(c, 'neet')]['dfl']):+.1f}" for c in countries) + r"""; enrolment divergence: """ + "; ".join(f"{c} {100 * float(GB[(c, 'enrolled')]['ob']):+.1f} {ci(*(100 * v for v in ci_list(GB[(c, 'enrolled')]['ob_ci_t'])))}" for c in countries) + r""".
 \end{tablenotes}
 \end{threeparttable}
 \end{table*}
 """
 write_tab("tab2_divergence.tex", body)
 
-# ----------------------------------------------------------------------------------------------- Table 3: period and demand
+# ----------------------------------------------------------------------------------------------- Table 3: cohort or period
 F6, F6b = gCf["F6_OC_NEET29_by_status_at_22"], chk["F6b_pre_shock_job_loss_19_to_22"]
-pa = "\n".join(f"{c} & {F6b[c + '_men']['not_working_at_22_pct']:.1f} & {F6b[c + '_men']['n_working_at_19']} & "
+pa = "\n".join(f"{c} & {F6b[c + '_men']['n_working_at_19']} & {F6b[c + '_men']['not_working_at_22_pct']:.1f} & "
                f"{F6[c + '_men']['nonwork29_if_working_at_22_pct']:.1f} \\\\" for c in countries)
 m, w, mc, wc = bnd["men"], bnd["women"], bnd["men_conditional"], bnd["women_conditional"]
-S3 = cw["S3_price_quantity_Ethiopia"]
-lg, lee, es = S3["mean_log_wage_gap"], S3["lee_bounds_log_gap_YC_minus_OC"]["bounds"], S3["employee_share_gap_pp"]
-S2 = cw["S2_sector_decomposition_Ethiopia"]["E1_by_sector"]
-sect = [("nonfarm_self", "Non-farm self-employment"), ("salaried", "Salaried employment"), ("irregular_wage", "Irregular wage work"),
-        ("farm_self", "Own farm"), ("agri_wage", "Agricultural wage work")]
-rest_sum = sum(v["est_pp"] for k, v in S2.items() if k not in dict(sect))
-pd_rows = "\n".join(f"\\quad {lab} & \\multicolumn{{2}}{{r}}{{{S2[k]['est_pp']:+.1f}}} & {ci(*S2[k]['ci_pp'])} \\\\" for k, lab in sect)
+obs = bnd["observed_pp"]
+thr_m = obs["DOC_men"][0] - mc["E1_pp"]
+thr_w = obs["DOC_women"][0] - wc["E1_pp"]
 body = r"""\begin{table}[t]
 \centering
-\caption{A period shock to labour demand}\label{tab:period}
+\caption{Cohort or period? Older-cohort men's job loss and bounds on the cohort component}\label{tab:period}
 \begin{threeparttable}
 \footnotesize
-\setlength{\tabcolsep}{2.8pt}
+\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lrrr@{}}
 \toprule
-\multicolumn{4}{@{}l}{\emph{A. Job loss among employed men in the older cohort (\%)}} \\
-& 19$\to$22 & $N$ & 22$\to$29 \\
-& 2013$\to$16 & & 2016$\to$23 \\
+\multicolumn{4}{@{}l}{\emph{A. Men working at the start who were not working at the end (\%)}} \\
+& $N$ & 19$\to$22 & 22$\to$29 \\
+& & 2013--16 & 2016--23 \\
 \midrule
 """ + pa + r"""
 \midrule
-\multicolumn{4}{@{}l}{\emph{B. Bounds on period and cohort components (pp)}} \\
-& \multicolumn{2}{r}{Men} & Women \\
+\multicolumn{4}{@{}l}{\emph{B. Bounds, Ethiopia (percentage points)}} \\
+& & Men & Women \\
 \midrule
-Period effect, 2016$\to$2023 & \multicolumn{2}{r}{""" + ci(*m["period_P_bounds_pp"]) + r"""} & """ + ci(*w["period_P_bounds_pp"]) + r""" \\
-Cohort effect (raw NEET) & \multicolumn{2}{r}{""" + ci(*m["cohort_C_bounds_pp"]) + r"""} & """ + ci(*w["cohort_C_bounds_pp"]) + r""" \\
-Cohort component of E1 & \multicolumn{2}{r}{""" + ci(*mc["cohort_component_bounds_pp"]) + r"""} & """ + ci(*wc["cohort_component_bounds_pp"]) + r""" \\
-Period share of E1 (lower bound) & \multicolumn{2}{r}{""" + f"{mc['period_share_bounds'][0]:.2f}" + r"""} & """ + f"{wc['period_share_bounds'][0]:.2f}" + r""" \\
-\midrule
-\multicolumn{4}{@{}l}{\emph{C. Prices and quantities: paid employees at 22, Ethiopia}} \\
-& OC & YC & 95\% CI \\
-\midrule
-Median monthly pay, 2016 birr &""" + f"{S3['OC22_2016']['median_monthly']:,.0f} & {S3['YC22_2023_in_2016_Birr']['median_monthly']:,.0f}" + r""" & \\
-Mean log earnings gap & \multicolumn{2}{r}{""" + f"{lg['est_pp']:+.2f}" + r"""} & """ + f"[{lg['ci_pp'][0]:.2f}, {lg['ci_pp'][1]:.2f}]" + r""" \\
-Lee bounds on the gap & \multicolumn{2}{r}{""" + f"[{lee[0]:.2f}, {lee[1]:.2f}]" + r"""} & \\
-Paid-employee share (\%) & """ + f"{S3['OC22_2016']['paid_employee_share_pct']:.1f} & {S3['YC22_2023_in_2016_Birr']['paid_employee_share_pct']:.1f}" + r""" & """ + ci(*es["ci_pp"]) + r""" \\
-\midrule
-\multicolumn{4}{@{}l}{\emph{D. Where the work went: E1 by sector of work (pp), Ethiopia}} \\
-\midrule
-""" + pd_rows + r"""
-\quad Other (domestic, other) & \multicolumn{2}{r}{""" + f"{rest_sum:+.1f}" + r"""} & \\
-\quad Total (12-month work) & \multicolumn{2}{r}{""" + f"{cw['S2_sector_decomposition_Ethiopia']['sum_of_sector_E1_pp']:+.1f}" + r"""} & \\
+Observed change 22$\to$29, $D_{\mathrm{OC}}$ & & """ + f"{obs['DOC_men'][0]:+.1f} & {obs['DOC_women'][0]:+.1f}" + r""" \\
+Divergence at 22, $\Delta$ & & """ + f"{mc['E1_pp']:+.1f} & {wc['E1_pp']:+.1f}" + r""" \\
+Period effect $P$ & & """ + ci(*m["period_P_bounds_pp"]) + " & " + ci(*w["period_P_bounds_pp"]) + r""" \\
+Cohort component $C$ of $\Delta$ & & """ + ci(*mc["cohort_component_bounds_pp"]) + " & " + ci(*wc["cohort_component_bounds_pp"]) + r""" \\
+$C>0$ only if age effect $A$ exceeds & & """ + f"{thr_m:.1f} & {thr_w:.1f}" + r""" \\
 \bottomrule
 \end{tabular}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Panel A: share of older-cohort men working at the first age who do not work at the second; the pre-shock column uses the same men three years earlier. Panel B: bounds from an additive age--period--cohort model in the spirit of \citet{FosseWinship2019}, assuming that men's NEET does not rise between 22 and 29 faster than in Ethiopia's own pre-shock profile and that the period effect is common to both sexes (Section~\ref{sec:strategy}). Panel C: national CPI deflator; Lee bounds trim the cohort with the higher employee share. Panel D: E1 for each sector's share of the cohort; the sectors sum exactly to the 12-month work divergence. CIs: site jackknife, $t(19)$.
+\item \emph{Notes:} Young Lives older cohort, men interviewed in person at both ages. Panel A: share of men working (any work in the last 12 months) at the first age who were not working at the second; $N$: men working at 19. Panel B: additive age--period--cohort model, $D_{\mathrm{OC}} = A + P$ and $\Delta = C + P$, so $C = \Delta - D_{\mathrm{OC}} + A$. Bounds on $A$ for men: from $-5.4$ (the steepest fall in NEET between 22 and 29 among comparison-country men, India) to $+0.2$ (Ethiopian men's NEET change between 19 and 22 before the shocks). For women the bounds assume the same period effect $P$ as men. The last row gives the age effect at which the cohort component turns positive.
 \end{tablenotes}
 \end{threeparttable}
 \end{table}
 """
 write_tab("tab3_period.tex", body)
 
-# ----------------------------------------------------------------------------------------------- Table 4: insurance
+# ----------------------------------------------------------------------------------------------- Table 4: demand
+S3 = cw["S3_price_quantity_Ethiopia"]
+lg, lee, es = S3["mean_log_wage_gap"], S3["lee_bounds_log_gap_YC_minus_OC"]["bounds"], S3["employee_share_gap_pp"]
+S2 = cw["S2_sector_decomposition_Ethiopia"]["E1_by_sector"]
+sect = [("nonfarm_self", "Non-farm self-employment"), ("salaried", "Salaried employment"), ("irregular_wage", "Irregular wage work"),
+        ("other", "Other work"), ("farm_self", "Own or family farm"), ("agri_wage", "Agricultural wage work"), ("domestic", "Domestic work")]
+assert set(k for k, _ in sect) | {"code_missing"} == set(S2), set(S2)
+pd_rows = "\n".join(f"{lab} & \\multicolumn{{2}}{{r}}{{{S2[k]['est_pp']:+.1f}}} & {ci(*S2[k]['ci_pp'])} \\\\" for k, lab in sect)
+nonfarm = sum(S2[k]["est_pp"] for k in ("nonfarm_self", "salaried", "irregular_wage", "other", "domestic"))
+body = r"""\begin{table}[t]
+\centering
+\caption{Prices and quantities: earnings, employment and sector, Ethiopia}\label{tab:demand}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\multicolumn{4}{@{}l}{\emph{A. Paid employees at 22}} \\
+& OC & YC & 95\% CI \\
+\midrule
+Median monthly pay, 2016 birr & """ + f"{S3['OC22_2016']['median_monthly']:,.0f} & {S3['YC22_2023_in_2016_Birr']['median_monthly']:,.0f}" + r""" & \\
+Mean log pay, YC $-$ OC & \multicolumn{2}{r}{""" + f"{lg['est_pp']:+.2f}" + r"""} & """ + f"[{lg['ci_pp'][0]:.2f}, {lg['ci_pp'][1]:.2f}]" + r""" \\
+\quad trimming bounds & \multicolumn{2}{r}{""" + f"[{lee[0]:.2f}, {lee[1]:.2f}]" + r"""} & \\
+Paid-employee share (\%) & """ + f"{S3['OC22_2016']['paid_employee_share_pct']:.1f} & {S3['YC22_2023_in_2016_Birr']['paid_employee_share_pct']:.1f}" + r""" & """ + ci(*es["ci_pp"]) + r""" \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{B. Divergence in 12-month work by main activity (pp)}} \\
+& \multicolumn{2}{r}{$\hat\Delta$} & 95\% CI \\
+\midrule
+""" + pd_rows + r"""
+\midrule
+All non-farm activities & \multicolumn{2}{r}{""" + f"{nonfarm:+.1f}" + r"""} & \\
+Total & \multicolumn{2}{r}{""" + f"{cw['S2_sector_decomposition_Ethiopia']['sum_of_sector_E1_pp']:+.1f}" + r"""} & """ + ci(*cw["S2_sector_decomposition_Ethiopia"]["E1_work12_total"]["ci_pp"]) + r""" \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\scriptsize
+\item \emph{Notes:} Young Lives Ethiopia. Panel A: monthly pay of paid employees in their main activity, deflated by the national consumer price index (2016 prices); the log gap is estimated with the model of Table~\ref{tab:divergence}; trimming bounds \citep{Lee2009} trim the cohort with the larger employee share. Panel B: divergence in the probability that the main activity in the last 12 months is in each sector; the sectors sum exactly to the total. Estimated on the 1,195 younger-cohort respondents who also answered the counterfactual module, so the total differs slightly from Table~\ref{tab:divergence} ($-12.3$ on 1,227). Main-activity codes are the same in both rounds except two own-account farm codes added in 2023, which are grouped with farm work. CIs: site jackknife, $t(19)$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+"""
+write_tab("tab4_demand.tex", body)
+
+# ----------------------------------------------------------------------------------------------- Table 5: schooling and numeracy
+A, B = J234["A_raw_gradients_pp_per_grade"], J234["B_divergence_slope_pp_per_grade"]
+iqr = B["yc_grade15_iqr"]
+
+
+def gcell(d):
+    return f"{d['est']:+.2f} {ci(*d['ci'])}"
+
+
 L2 = ed["L2_learning_vs_years"]
 cells = L2["cells"]
-
-
-def cell(k):
-    e, lo, hi, p = est(cells[k])
-    return f"{e:+.1f} {ci(lo, hi)}"
-
-
 h = L2["holm"]
 mlo, mhi = L2["maths_effect_within_lo_grade"], L2["maths_effect_within_hi_grade"]
 T = net["C1_maths_tercile"]
 tn = net["C1_trend_high_minus_low_tercile"]["net"]
 
 
-def tval(g):
-    d = T[g]
-    k = [x for x in d if x.startswith("E1_net")] or [x for x in d if x.startswith("E1")]
-    e, lo, hi, p = est(d[k[0]])
-    return f"{e:+.1f} {ci(lo, hi)}"
-
-
-P2 = dhs["P2_by_band"]
-dr_rows = []
-for b in ["0-4", "5-8", "9-11", "12+"]:
-    row = [f"{b} years"]
-    for sx in ("women", "men"):
-        e, lo, hi, p = est(P2[f"{sx}_{b}"]); pe = P2[f"{sx}_{b}_pretrend_2011_2016"]["est_pp"]
-        row += [f"{lv['ET2016'][sx + '_' + b]:.1f}", f"{lv['ET2024'][sx + '_' + b]:.1f}", f"{e:+.1f}", f"{pe:+.1f}"]
-    dr_rows.append(" & ".join(row) + r" \\")
-row = ["All"]
-for sx in ("women", "men"):
-    e = dhs["primary"][f"P1_{sx}"]["est_pp"]
-    row += [f"{lv['ET2016'][sx + '_all']:.1f}", f"{lv['ET2024'][sx + '_all']:.1f}", f"{e:+.1f}", ""]
-dr_rows.append(r"\midrule" + "\n" + " & ".join(row) + r" \\")
-F4 = fa["F4_positional_gradient"]
-row = ["Fixed rank: top"]
-for sx in ("women", "men"):
-    a, b = F4[sx]["top_NEET_2016_2024"]
-    row += [f"{a:.1f}", f"{b:.1f}", f"{b - a:+.1f}", ""]
-dr_rows.append(" & ".join(row) + r" \\")
-P3w, P3m = dhs["primary"]["P3_women"], dhs["primary"]["P3_men"]
 def cell3(lab, d):
     e, lo, hi, p = est(d)
     return f"{lab} & {e:+.1f} & {ci(lo, hi)} \\\\"
 
 
-panel_a = "\n".join([
-    cell3("Low grade, low maths", cells["grade_lo_maths_lo"]),
-    cell3("Low grade, high maths", cells["grade_lo_maths_hi"]),
-    cell3("High grade, low maths", cells["grade_hi_maths_lo"]),
-    cell3("High grade, high maths", cells["grade_hi_maths_hi"]),
-    r"\midrule",
-    cell3("Maths effect, low grade", mlo),
-    cell3("Maths effect, high grade", mhi),
-    f"\\quad Holm-adjusted $p$ & \\multicolumn{{2}}{{r}}{{{h['maths_effect_within_hi_grade']:.3f}}} \\\\",
-])
-
-
 def tcell(lab, g):
     d = T[g]
-    k = [x for x in d if x.startswith("E1_net")] or [x for x in d if x.startswith("E1")]
+    k = [x for x in d if x.startswith("E1_net")]
     return cell3(lab, d[k[0]])
 
 
-panel_b = "\n".join([tcell("Low tercile", "low"), tcell("Middle tercile", "mid"), tcell("High tercile", "high"),
-                     r"\midrule", cell3("High $-$ low", tn)])
 body = r"""\begin{table*}[t]
 \centering
-\caption{Did schooling insure? Young Lives divergence by preparation at 15, and national NEET by schooling}\label{tab:insurance}
+\caption{Schooling and numeracy: gradients before and after the shock, and where the divergence fell}\label{tab:schooling}
 \begin{threeparttable}
 \footnotesize
-\begin{minipage}[t]{0.48\textwidth}
+\begin{minipage}[t]{0.55\textwidth}
 \centering
-\begin{tabular}{@{}lrr@{}}
+\begin{tabular}{@{}lccc@{}}
 \toprule
-\multicolumn{3}{@{}l}{\emph{A. E1 for NEET at 22 by grade and maths at 15 (pp)}} \\
-& E1 & 95\% CI \\
+\multicolumn{4}{@{}l}{\emph{A. Schooling gradients, pp per grade completed at 15}} \\
+& OC, 2016 & YC, 2023 & Slope of $\Delta$ \\
 \midrule
-""" + panel_a + r"""
+NEET & """ + gcell(A["neet"]["OC_2016"]) + " & " + gcell(A["neet"]["YC_2023"]) + " & " + gcell(B["neet"]) + r""" \\
+Worked, 12 months & """ + gcell(A["work12"]["OC_2016"]) + " & " + gcell(A["work12"]["YC_2023"]) + " & " + gcell(B["work12"]) + r""" \\
+Not enrolled: worked & """ + gcell(A["work_notenrol"]["OC_2016"]) + " & " + gcell(A["work_notenrol"]["YC_2023"]) + r""" & \\
+Not enrolled: NEET & & & """ + gcell(B["neet_notenrol"]) + r""" \\
 \bottomrule
 \end{tabular}
 \end{minipage}\hfill
-\begin{minipage}[t]{0.48\textwidth}
+\begin{minipage}[t]{0.42\textwidth}
 \centering
 \begin{tabular}{@{}lrr@{}}
 \toprule
-\multicolumn{3}{@{}l}{\emph{B. E1 for NEET by maths tercile at 15 (pp)}} \\
-& E1 & 95\% CI \\
+\multicolumn{3}{@{}l}{\emph{B. $\hat\Delta$ for NEET by grade and maths at 15}} \\
+& $\hat\Delta$ & 95\% CI \\
 \midrule
-""" + panel_b + r"""
+""" + "\n".join([cell3("Low grade, low maths", cells["grade_lo_maths_lo"]), cell3("Low grade, high maths", cells["grade_lo_maths_hi"]),
+                 cell3("High grade, low maths", cells["grade_hi_maths_lo"]), cell3("High grade, high maths", cells["grade_hi_maths_hi"]),
+                 r"\midrule", cell3("Maths contrast, low grade", mlo), cell3("Maths contrast, high grade", mhi)]) + r"""
+\quad Holm-adjusted $p$ & \multicolumn{2}{r}{""" + f"{h['maths_effect_within_hi_grade']:.3f}" + r"""} \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{C. $\hat\Delta$ for NEET by maths tercile at 15}} \\
+\midrule
+""" + "\n".join([tcell("Low tercile", "low"), tcell("Middle tercile", "mid"), tcell("High tercile", "high"), cell3("High $-$ low", tn)]) + r"""
 \bottomrule
 \end{tabular}
 \end{minipage}
-
-\vspace{6pt}
-\begin{tabular}{@{}lrrrrrrrr@{}}
-\toprule
-\multicolumn{9}{@{}l}{\emph{C. National NEET at 20--24 by years of schooling, DHS (\%)}} \\
-& \multicolumn{4}{c}{Women} & \multicolumn{4}{c}{Men} \\
-\cmidrule(lr){2-5}\cmidrule(l){6-9}
-& 2016 & 2024--25 & $\Delta$ & Pre & 2016 & 2024--25 & $\Delta$ & Pre \\
-\midrule
-""" + "\n".join(dr_rows) + r"""
-\midrule
-\multicolumn{9}{@{}l}{Insurance gradient, $\Delta$(12+) $-$ $\Delta$(0--4): women """ + f"{P3w['est_pp']:+.1f} {ci(*P3w['ci_pp'])}" + r"""; men """ + f"{P3m['est_pp']:+.1f} {ci(*P3m['ci_pp'])}" + r"""} \\
-\bottomrule
-\end{tabular}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Panels A--B: Young Lives Ethiopia; E1 for each group net of the older cohort's residual in the same group. Halves: within-cohort maths rank at 15 of at least 0.5, and grade at 15 at or above the cohort's median. Site-jackknife CIs, $t(19)$; the Holm adjustment is over the four pre-specified contrasts (maths within each grade half, grade within each maths half). Panel C: DHS women's and men's recodes linked to the household roster, survey-design (linearised) standard errors; $\Delta$: change 2016 to 2024--25 in percentage points; Pre: the same change 2011 to 2016. Fixed rank: NEET of the top 12.25\% (women) and 11.8\% (men) of the schooling distribution of each round, so that the comparison holds position constant while the 12+ band doubles in size.
+\item \emph{Notes:} Young Lives Ethiopia, model of Table~\ref{tab:divergence}. Panel A: the first two columns are raw within-site slopes of each outcome on grade completed at 15 in each cohort at 22; the third is the slope of the divergence $\Delta$ on grade at 15 (the younger cohort's residual from the older cohort's model regressed on grade at 15, net of the older cohort's slope). A protective effect of schooling would make the slope negative for NEET and positive for work. The younger cohort's interquartile range of grade at 15 is """ + f"{iqr[0]:.0f} to {iqr[1]:.0f}" + r""". Panels B--C: $\hat\Delta$ for each group net of the older cohort's residual in the same group; halves split at a within-cohort maths rank of 0.5 and at each cohort's median grade at 15; the Holm adjustment covers the four pre-specified contrasts (maths within each grade half, grade within each maths half). Panel A was added in review (post hoc). CIs: site jackknife, $t(19)$, 20 sites.
 \end{tablenotes}
 \end{threeparttable}
 \end{table*}
 """
-write_tab("tab4_insurance.tex", body)
+write_tab("tab5_schooling.tex", body)
 
-# ----------------------------------------------------------------------------------------------- Table 5: gates
+# ----------------------------------------------------------------------------------------------- Table 6: DHS by schooling
+P2 = dhs["P2_by_band"]
+dr_rows = []
+for b in ["0-4", "5-8", "9-11", "12+"]:
+    row = [f"{b} years"]
+    for sx in ("women", "men"):
+        e, lo, hi, p = est(P2[f"{sx}_{b}"])
+        pe = P2[f"{sx}_{b}_pretrend_2011_2016"]["est_pp"]
+        row += [f"{lv['ET2016'][sx + '_' + b]:.1f}", f"{lv['ET2024'][sx + '_' + b]:.1f}", f"{e:+.1f} {ci(lo, hi)}", f"{pe:+.1f}"]
+    dr_rows.append(" & ".join(row) + r" \\")
+row = ["All"]
+for sx in ("women", "men"):
+    d = dhs["primary"][f"P1_{sx}"]
+    row += [f"{lv['ET2016'][sx + '_all']:.1f}", f"{lv['ET2024'][sx + '_all']:.1f}", f"{d['est_pp']:+.1f} {ci(*d['ci_pp'])}", ""]
+dr_rows.append(r"\midrule" + "\n" + " & ".join(row) + r" \\")
+F4 = fa["F4_positional_gradient"]
+row = ["Top of the distribution"]
+for sx in ("women", "men"):
+    a, b = F4[sx]["top_NEET_2016_2024"]
+    row += [f"{a:.1f}", f"{b:.1f}", f"{b - a:+.1f}", ""]
+dr_rows.append(" & ".join(row) + r" \\")
+P3w, P3m = dhs["primary"]["P3_women"], dhs["primary"]["P3_men"]
+fl = fa["F2_floor_effects"]
+body = r"""\begin{table*}[t]
+\centering
+\caption{National NEET at ages 20--24 by years of schooling, Ethiopia DHS}\label{tab:dhs}
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lrrcrrrcr@{}}
+\toprule
+& \multicolumn{4}{c}{Women} & \multicolumn{4}{c}{Men} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+& 2016 & 2024--25 & Change [95\% CI] & 2011--16 & 2016 & 2024--25 & Change [95\% CI] & 2011--16 \\
+\midrule
+""" + "\n".join(dr_rows) + r"""
+\midrule
+\multicolumn{9}{@{}l}{Change for 12+ minus change for 0--4 years: women """ + f"{P3w['est_pp']:+.1f} {ci(*P3w['ci_pp'])}" + r""" (log-odds """ + f"{fl['women']['12+']['logodds_change'] - fl['women']['0-4']['logodds_change']:+.2f}" + r"""); men """ + f"{P3m['est_pp']:+.1f} {ci(*P3m['ci_pp'])}" + r""" (log-odds """ + f"{fl['men']['12+']['logodds_change'] - fl['men']['0-4']['logodds_change']:+.2f}" + r""")} \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\scriptsize
+\item \emph{Notes:} Ethiopia Demographic and Health Surveys 2011, 2016 and 2024--25; women's and men's recodes linked to the household roster for school attendance. NEET: not enrolled and no work in the last 12 months. Survey-weighted percentages; changes in percentage points with 95\% confidence intervals from survey-design (linearised) standard errors. 2011--16: the same change before the shocks. Top of the distribution: NEET of the top 12.25\% (women) and 11.8\% (men) of each round's distribution of years of schooling, which holds position fixed while the 12+ band grows from 12 to 22 percent of women.
+\end{tablenotes}
+\end{threeparttable}
+\end{table*}
+"""
+write_tab("tab6_dhs.tex", body)
+
+# ----------------------------------------------------------------------------------------------- Table 7: the exam pipeline
 lk = gC["C2_link_divergences"]
 sh = gCc["C10_shapley"]
 
@@ -570,55 +600,128 @@ def lrow(k, lab):
 
 
 shp = sh["shapley_pp"]
-sn = {"reach end of G12": "Reach the end of grade 12", "enrolled at 22 | R": "Enrolled at 22, given grade-12 status",
-      "NEET | not enrolled, R": "NEET, given not enrolled"}
+sn = {"reach end of G12": "Reaching grade 12", "enrolled at 22 | R": "Enrolment, given grade 12",
+      "NEET | not enrolled, R": "NEET, not enrolled"}
 sh_rows = "\n".join(f"\\quad {sn[k]} & \\multicolumn{{3}}{{r}}{{{v['pp']:+.1f}}} & {ci(*v['ci_pp'])} \\\\" for k, v in shp.items() if k in sn)
 shares, sched = ed["T1_tvet_vs_academic"]["shares_pct"], ed["E1_payoff_compression"]["schedule_pct"]
 e1b = ed["T1_tvet_vs_academic"]["E1_neet_by_band"]
-bands = [("G8 or less", "Grade 8 or less"), ("G9-11", "Grades 9--11"), ("G12 reached", "Reached end of grade 12, no place"),
+bands = [("G8 or less", "Grade 8 or less"), ("G9-11", "Grades 9--11"), ("G12 reached", "End of grade 12, no place"),
          ("TVET only", "TVET"), ("university", "University")]
 cb = "\n".join(f"{lab} & {shares['OC'][k]:.1f} & {shares['YC'][k]:.1f} & {sched['NEET_YC'][k]['mean']:.1f} & "
                f"{e1b[k]['est_pp']:+.1f} \\\\" for k, lab in bands)
-V1, V2a, V2g, V3 = (ess["V1_band_shares"]["G12 no post-sec"], ess["V2_awaiting_admission_all"],
-                    ess["V2_awaiting_admission_G12only"], ess["V3_enrolled"]["G12 no post-sec"])
 body = r"""\begin{table*}[t]
 \centering
-\caption{Exam gates, the pipeline and the waiting stratum}\label{tab:gates}
+\caption{The examination pipeline: links, attainment at 22 and the waiting group, Ethiopia}\label{tab:gates}
 \begin{threeparttable}
 \footnotesize
-\setlength{\tabcolsep}{3.5pt}
+\begin{minipage}[t]{0.55\textwidth}
+\centering
+\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
-\multicolumn{5}{@{}l}{\emph{A. Young Lives pipeline: E1 by link (pp)}} \\
-& OC & YC & E1 & 95\% CI \\
+\multicolumn{5}{@{}l}{\emph{A. Pipeline links}} \\
+& OC & YC & $\hat\Delta$ & 95\% CI \\
 \midrule
-""" + lrow("L1_reach_end_of_G12", "Reach end of grade 12") + "\n" + lrow("L2_ever_tertiary_given_reached_G12", "Tertiary, given reach") + "\n" + \
+""" + lrow("L1_reach_end_of_G12", "Reached end of grade 12") + "\n" + lrow("L2_ever_tertiary_given_reached_G12", "Tertiary, given reached") + "\n" + \
     lrow("L3_NEET_given_not_enrolled_at_22", "NEET, given not enrolled") + "\n" + \
-    lrow("L3b_NEET_given_not_enrolled_and_never_reached_G12", "\\quad and never reached grade 12") + r"""
-\multicolumn{5}{@{}l}{Shapley shares of the NEET divergence (total """ + f"{sh['model_total_pp']:+.1f}" + r"""):} \\
+    lrow("L3b_NEET_given_not_enrolled_and_never_reached_G12", "\\quad never reached grade 12") + r"""
+\midrule
+\multicolumn{5}{@{}l}{Shapley decomposition of $\hat\Delta$ for NEET (total """ + f"{sh['model_total_pp']:+.1f}" + r"""):} \\
 """ + sh_rows + r"""
-\midrule
-\multicolumn{5}{@{}l}{\emph{B. Young Lives attainment at 22}} \\
-& OC \% & YC \% & YC NEET & E1 \\
-\midrule
-""" + cb + r"""
-\midrule
-\multicolumn{5}{@{}l}{\emph{C. National, ages 20--24 (LSMS), 2015/16 $\to$ 2021/22}} \\
-& 2015/16 & 2021/22 & \multicolumn{2}{r}{$p$} \\
-\midrule
-Grade 12, no post-secondary (\%) & """ + f"{V1['2015/16']['pct']:.1f} & {V1['2021/22']['pct']:.1f} & \\multicolumn{{2}}{{r}}{{{pval(V1['change']['p'])}}}" + r""" \\
-Out of school, awaiting admission & """ + f"{V2a['2015/16']['pct']:.2f} & {V2a['2021/22']['pct']:.2f} & \\multicolumn{{2}}{{r}}{{{pval(V2a['change']['p'])}}}" + r""" \\
-\quad among grade-12-only & """ + f"{V2g['2015/16']['pct']:.1f} & {V2g['2021/22']['pct']:.1f} & \\multicolumn{{2}}{{r}}{{{pval(V2g['change']['p'])}}}" + r""" \\
-Grade-12-only still enrolled & """ + f"{V3['2015/16']['pct']:.1f} & {V3['2021/22']['pct']:.1f} & \\multicolumn{{2}}{{r}}{{}}" + r""" \\
 \bottomrule
 \end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.43\textwidth}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\emph{B. Attainment at 22}} \\
+& OC \% & YC \% & YC NEET & $\hat\Delta$ \\
+\midrule
+""" + cb + r"""
+\bottomrule
+\end{tabular}
+\end{minipage}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Panel A: each link is a conditional outcome; E1 as in Table~\ref{tab:divergence}; tertiary links use the 18 sites with grade-12 reachers in both cohorts. The Shapley decomposition attributes the NEET divergence of a three-link model to its links (bootstrap CIs, 199 draws). Panel B: attainment bands are realised by 22 and therefore outcomes of the period, so the E1 column locates the divergence descriptively. Panel C: Ethiopia Socioeconomic Survey 2015/16 and Socioeconomic Panel Survey 2021/22, excluding Tigray; education items only (the labour modules are not comparable); design-based SEs.
+\item \emph{Notes:} Young Lives Ethiopia, model of Table~\ref{tab:divergence}. Panel A: each link is a conditional outcome with its own older-cohort model; tertiary links use the 18 sites with grade-12 reachers in both cohorts. The Shapley decomposition attributes the NEET divergence of a three-link model (reaching grade 12, enrolment at 22, NEET among those not enrolled) to its links, with bootstrap CIs (199 draws); its total differs from the headline $+7.9$ because the link model is estimated link by link rather than in one step. Panel B: attainment bands are realised by 22 and are themselves outcomes of the period, so $\hat\Delta$ by band locates the divergence descriptively; net of the older cohort's same-band residual. CIs: site jackknife, $t(19)$.
 \end{tablenotes}
 \end{threeparttable}
 \end{table*}
 """
-write_tab("tab5_gates.tex", body)
+write_tab("tab7_gates.tex", body)
+
+# ----------------------------------------------------------------------------------------------- Appendix tables: inference, test families
+gbc = J("gateB_completion_2026_11_20.json")["Ethiopia"]
+r = GB[("Ethiopia", "neet")]
+boot = ci_list(r["ob_ci_boot"]) if r.get("ob_ci_boot") else None
+inf_rows = [("Site jackknife, $t(19)$ (primary interval)", f"{ci(*(100 * v for v in ci_list(r['ob_ci_t'])))}", pval(float(r["ob_p_t"]))),
+            ("Site-pairs bootstrap, 999 draws", ci(*(100 * v for v in boot)) if boot else "", ""),
+            ("Wild cluster restricted bootstrap (primary $p$)", "", pval(float(r["pooled_p_wcr"]))),
+            ("Small-sample cluster-robust (CR2, Imbens--Koles\\'ar df)", "", pval(float(gbc["B9_CR2_IK"]["p_cr2_ik"]))),
+            ("Randomisation inference, labels permuted within sites", "", f"$<${1 / (gbc['B9_RI_within_site']['R'] + 1):.4f}" if gbc["B9_RI_within_site"]["ri_p"] == 0 else pval(gbc["B9_RI_within_site"]["ri_p"]))]
+body = r"""\begin{table}[h]
+\centering
+\caption{Inference for the headline divergence, Ethiopia NEET ($\hat\Delta_{\mathrm{OB}} = """ + f"{100 * float(r['ob']):+.1f}" + r"""$)}\label{tab:inference}
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Procedure & 95\% CI & $p$ \\
+\midrule
+""" + "\n".join(f"{a} & {b} & {c} \\\\" for a, b, c in inf_rows) + r"""
+\bottomrule
+\end{tabular}
+\end{table}
+"""
+write_tab("tabB1_inference.tex", body)
+
+rw = {(x["outcome"], x["group"]): x for x in gbc["B10_secondary_family_RW"]}
+fam = []
+fam.append(("Primary", "NEET divergence, Ethiopia", f"{100 * float(r['ob']):+.1f}", pval(float(r["pooled_p_wcr"])), "--", "Wild bootstrap"))
+for (o, g), x in rw.items():
+    if (o, g) == ("neet", "all"):
+        continue
+    lab = {"neet": "NEET", "work12": "Work", "enrolled": "Enrolment", "ever_tert": "Any tertiary"}[o] + ", " + g
+    fam.append(("Secondary (Romano--Wolf)", lab, f"{x['E1_pp']:+.1f}", "", pval(x["p_romano_wolf"]), "Step-down"))
+for k, v in J("gateC_followups_2026_11_20.json")["F5_holm_without_placebos"]["tests"].items():
+    lab = {"190 L2_ever_tertiary_given_reached_G12": "Tertiary, given reaching grade 12", "190 L3b_NEET_given_not_enrolled_and_never_reached_G12": "NEET, not enrolled, never grade 12",
+           "190 L3_NEET_given_not_enrolled_at_22": "NEET, given not enrolled", "C3 ITT ever_tert": "Exam reform, tertiary (ITT)", "190 T3 tertiary adjusted": "Exam timing, tertiary adjusted",
+           "190 T6 conflict": "Conflict sites vs other sites", "190 CF head-teacher support": "School support in closures", "C1 trend maths": "Trend in maths rank",
+           "C3 ITT neet": "Exam reform, NEET (ITT)", "C2 trend P(tertiary)": "Trend in predicted tertiary"}[k]
+    fam.append(("Mechanisms (Holm, 10)", lab, "", pval(v["p_raw"]), pval(v["p_holm"]), "Holm"))
+for k, lab in (("maths_effect_within_hi_grade", "Maths contrast, high grade"), ("maths_effect_within_lo_grade", "Maths contrast, low grade"),
+               ("grade_effect_within_lo_maths", "Grade contrast, low maths"), ("grade_effect_within_hi_maths", "Grade contrast, high maths")):
+    d = L2[k]
+    fam.append(("Learning vs years (Holm, 4)", lab, f"{d['est_pp']:+.1f}", pval(d["p_t"]), pval(h[k]), "Holm"))
+bh = J("bumping_job_ladder_2026_11_21.json")["holm"]
+fam.append(("Bumping (Holm, 2)", "Salaried work, maths contrast", "", "", pval(bh["T1_WORK_SAL_maths_contrast"]), "Holm"))
+fam.append(("Bumping (Holm, 2)", "High achievers into lower tiers", "", "", pval(bh["T2_highmaths_WORK_OTH"]), "Holm"))
+for k, lab in (("P1_men", "Men, change 2016--24"), ("P4_men", "Men, acceleration"), ("P1_women", "Women, change 2016--24"),
+               ("P3_women", "Women, 12+ minus 0--4"), ("P4_women", "Women, acceleration"), ("P3_men", "Men, 12+ minus 0--4")):
+    d = dhs["primary"][k]
+    fam.append(("DHS national (Holm, 6)", lab, f"{d['est_pp']:+.1f}", pval(d["p"]), pval(dhs["primary_holm"][k]), "Holm"))
+for k, lab in (("NEET_15_24", "Zone dose, NEET 15--24"), ("work12_15_29", "Zone dose, work 15--29")):
+    d = zd["primary"][k]
+    fam.append(("Conflict dose (Holm, 2)", lab, f"{100 * d['beta']:+.2f}", pval(d["p_wcr"]), pval(zd["primary_holm_on_wcr"][k]), "Holm on WCR"))
+body = r"""\begin{table*}[p]
+\centering
+\caption{Every pre-specified test, its family, the correction applied and the result}\label{tab:tests}
+\begin{threeparttable}
+\scriptsize
+\begin{tabular}{@{}llrrrl@{}}
+\toprule
+Family & Test & Estimate (pp) & Raw $p$ & Adjusted $p$ & Correction \\
+\midrule
+""" + "\n".join(" & ".join(x) + r" \\" for x in fam) + r"""
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\scriptsize
+\item \emph{Notes:} All tests named in the design documents and script headers before the corresponding outcome was computed, grouped by family as specified. Tests that fail their correction are listed alongside those that pass. Estimates in percentage points (the conflict dose: per log point of fatalities). Analyses added after results were seen (for example the sector decomposition, the channel of the maths contrast, the schooling gradients of Table~\ref{tab:schooling}, Panel A) are not listed and are labelled post hoc in the text.
+\end{tablenotes}
+\end{threeparttable}
+\end{table*}
+"""
+write_tab("tabB2_tests.tex", body)
 
 # ----------------------------------------------------------------------------------------------- Table 6: conflict
 pr, pl, rb = zd["primary"], zd["placebo_2011_2016"], zd["robustness"]
@@ -648,7 +751,7 @@ def brow(lab, post, pre, scale=100):
 
 body = r"""\begin{table*}[t]
 \centering
-\caption{Conflict: no death-dose gradient in NEET, reallocation from school to family work, and Tigray}\label{tab:conflict}
+\caption{Conflict: no death-dose gradient in NEET, reallocation from school to family work, and Tigray}\label{tab:conflictpaper}
 \begin{threeparttable}
 \footnotesize
 \begin{minipage}[t]{0.40\textwidth}
@@ -700,7 +803,7 @@ Work 15--29 (primary) & """ + f"{100 * pr['work12_15_29']['beta']:+.2f} & ({100 
 \end{threeparttable}
 \end{table*}
 """
-write_tab("tab6_conflict.tex", body)
+write_tab("tab_conflict_paper.tex", body)  # for the separate conflict paper (paper_conflict/)
 
 print("figures:", sorted(p.name for p in FIG.glob("*.pdf")))
 print("tables:", sorted(p.name for p in TAB.glob("*.tex")))
