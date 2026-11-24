@@ -428,6 +428,8 @@ write_tab("tab3_period.tex", body)
 # ----------------------------------------------------------------------------------------------- Table 4: demand
 S3 = cw["S3_price_quantity_Ethiopia"]
 lg, lee, es = S3["mean_log_wage_gap"], S3["lee_bounds_log_gap_YC_minus_OC"]["bounds"], S3["employee_share_gap_pp"]
+SEJ = J("self_employment_earnings_2026_11_24.json")
+SE1, SE3 = SEJ["G1_own_account_nonfarm"], SEJ["G3_all_earners"]
 S2 = cw["S2_sector_decomposition_Ethiopia"]["E1_by_sector"]
 sect = [("nonfarm_self", "Non-farm self-employment"), ("salaried", "Salaried employment"), ("irregular_wage", "Irregular wage work"),
         ("other", "Other work"), ("farm_self", "Own or family farm"), ("agri_wage", "Agricultural wage work"), ("domestic", "Domestic work")]
@@ -450,7 +452,15 @@ Mean log pay, YC $-$ OC & \multicolumn{2}{r}{""" + f"{lg['est_pp']:+.2f}" + r"""
 \quad trimming bounds & \multicolumn{2}{r}{""" + f"[{lee[0]:.2f}, {lee[1]:.2f}]" + r"""} & \\
 Paid-employee share (\%) & """ + f"{S3['OC22_2016']['paid_employee_share_pct']:.1f} & {S3['YC22_2023_in_2016_Birr']['paid_employee_share_pct']:.1f}" + r""" & """ + ci(*es["ci_pp"]) + r""" \\
 \midrule
-\multicolumn{4}{@{}l}{\emph{B. Divergence in 12-month work by main activity (pp)}} \\
+\multicolumn{4}{@{}l}{\emph{B. Own-account non-farm workers at 22}} \\
+\midrule
+Median monthly earnings, 2016 birr & """ + f"{SE1['OC22_2016']['median_monthly']:,.0f} & {SE1['YC22_2023_in_2016_birr']['median_monthly']:,.0f}" + r""" & \\
+Mean log earnings, YC $-$ OC & \multicolumn{2}{r}{""" + f"{SE1['mean_log_gap']['est_pp']:+.2f}" + r"""} & """ + f"[{SE1['mean_log_gap']['ci_pp'][0]:.2f}, {SE1['mean_log_gap']['ci_pp'][1]:.2f}]" + r""" \\
+\quad trimming bounds & \multicolumn{2}{r}{""" + f"[{SE1['trimming_bounds_log_gap']['bounds'][0]:.2f}, {SE1['trimming_bounds_log_gap']['bounds'][1]:.2f}]" + r"""} & \\
+Share of the cohort (\%) & """ + f"{SE1['OC22_2016']['share_in_group_pct']:.1f} & {SE1['YC22_2023_in_2016_birr']['share_in_group_pct']:.1f}" + r""" & """ + ci(*SE1["share_gap_pp"]["ci_pp"]) + r""" \\
+All cash earners: mean log earnings & \multicolumn{2}{r}{""" + f"{SE3['mean_log_gap']['est_pp']:+.2f}" + r"""} & """ + f"[{SE3['mean_log_gap']['ci_pp'][0]:.2f}, {SE3['mean_log_gap']['ci_pp'][1]:.2f}]" + r""" \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{C. Divergence in 12-month work by main activity (pp)}} \\
 & \multicolumn{2}{r}{$\hat\Delta$} & 95\% CI \\
 \midrule
 """ + pd_rows + r"""
@@ -460,7 +470,7 @@ Total & \multicolumn{2}{r}{""" + f"{cw['S2_sector_decomposition_Ethiopia']['sum_
 \bottomrule
 \end{tabular}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Young Lives Ethiopia. Panel A: monthly pay of paid employees in their main activity, deflated by the national consumer price index (2016 prices); the log gap is estimated with the model of Table~\ref{tab:divergence}; trimming bounds \citep{Lee2009} trim the cohort with the larger employee share. Panel B: divergence in the probability that the main activity in the last 12 months is in each sector; the sectors sum exactly to the total. Estimated on the 1,195 younger-cohort respondents who also answered the counterfactual module, so the total differs slightly from Table~\ref{tab:divergence} ($-12.3$ on 1,227). Main-activity codes are the same in both rounds except two own-account farm codes added in 2023, which are grouped with farm work. CIs: site jackknife, $t(19)$.
+\item \emph{Notes:} Young Lives Ethiopia. Panel A: monthly cash pay of paid employees in their main activity, deflated by the national consumer price index (2016 prices); the log gap is the raw difference in mean log pay between cohorts; trimming bounds \citep{Lee2009} trim the cohort with the larger share in the group. Panel B: the same for young people whose main activity is non-farm self-employment on their own account with cash earnings; the 2016 question asks the cash payment received from the activity, the 2023 question its net earnings, so the two are not strictly comparable (Section~\ref{sec:period}); all cash earners pools employees, own-account and other workers. Panel C: divergence in the probability that the main activity in the last 12 months is in each sector; the sectors sum exactly to the total. Estimated on the 1,195 younger-cohort respondents who also answered the counterfactual module, so the total differs slightly from Table~\ref{tab:divergence} ($-12.3$ on 1,227). Main-activity codes are the same in both rounds except two own-account farm codes added in 2023, which are grouped with farm work. CIs: site jackknife, $t(19)$.
 \end{tablenotes}
 \end{threeparttable}
 \end{table}
