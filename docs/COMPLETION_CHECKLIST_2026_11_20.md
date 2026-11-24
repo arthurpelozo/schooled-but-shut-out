@@ -120,7 +120,7 @@ This audit checks `RESEARCH_DESIGN_2026_11_19.md` §4–§6 against what was act
 | ID | Item | Status |
 |---|---|---|
 | FC-5 | Target journal: JDE (fallback World Development); requirements in SUBMISSION_PLAN_2026_11_23.md | ✅ decided |
-| FC-6 | Verified bibliography paper/references.bib (62 entries); confirm 4 DHS report author lines (TO-VERIFY) and add ILOSTAT/LSMS/NEAEA/UNDP entries when cited | ◐ |
-| FC-7 | Restate A25 (rank-based), A13 (regional split), B58/B59 in the draft | ☐ at drafting |
-| FC-8 | Data-availability statement (UKDS SN 6852-9543; DHS licence) and generative-AI declaration (required by JDE) | ☐ at submission |
+| FC-6 | Verified bibliography paper/references.bib (81 entries); DHS author lines confirmed from the DHS Program's recommended citations (24 Nov); data citations added (ILOSTAT, WDI, LSMS, GHS-P, MoE) | ✅ done (#77) |
+| FC-7 | Restate A25 (rank-based), A13 (regional split), B58/B59 in the draft | ✅ done in the draft (#77) |
+| FC-8 | Data-availability statement (UKDS SN 6852-9543; DHS licence) and generative-AI declaration (required by JDE) | ◐ drafted (#77); author to confirm funding, competing interests, acknowledgements, repository link |
 | FC-9 | Consider registering the ESS-2021 microdata analysis (OSF/AEA) before the data arrive | ☐ |

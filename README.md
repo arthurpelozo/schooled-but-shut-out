@@ -8,12 +8,12 @@ Research repository for the paper (target: *Journal of Development Economics*; f
 
 | Folder | Contents |
 |---|---|
-| `scripts/` | The analysis chain (49 scripts, 170–229) and `run_all_reproduce.py` (re-runs the chain from raw data and compares every output) |
+| `scripts/` | The analysis chain (51 scripts, 170–231; 231 builds the paper's tables and figures) and `run_all_reproduce.py` (re-runs the chain from raw data and compares every output) |
 | `data_raw/open_source/` | Provenance (`SOURCE.md`) for each open source; ILOSTAT and WDI extracts are included |
 | `data_raw/restricted/` | Licensed microdata, **not in the repository** (see below) |
 | `results/` | Aggregate outputs (JSON/CSV) written by the scripts; no microdata |
 | `docs/` | Research design and deviation log, findings registry, analysis log, audits, methodological revision, submission plan |
-| `paper/` | LaTeX source (Elsevier `elsarticle`, author-year) for Overleaf, with the verified bibliography |
+| `paper/` | Full draft in LaTeX (Elsevier `elsarticle`, two-column, author-year) for Overleaf, with generated exhibits and the verified bibliography |
 
 Historical documents refer to results at `output/research_discovery/young_lives/`; that folder is now split into `results/` (outputs) and `docs/` (documents).
 

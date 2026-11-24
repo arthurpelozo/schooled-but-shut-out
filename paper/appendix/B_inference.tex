@@ -1,3 +1,29 @@
 \section{Inference with few clusters}\label{app:inference}
-%% Jackknife t(19), CR2/Imbens--Kolesar, wild cluster bootstrap, randomisation inference; size simulations (X16).
-\draft{To write.}
+
+\paragraph{Procedures} Confidence intervals for the divergence use a leave-one-site-out jackknife with $t(G-1)$ critical values. A site-pairs bootstrap (999 draws) gives an alternative interval. For the pooled regression of the outcome on preparation and a cohort indicator, $p$-values come from a wild cluster restricted bootstrap with Rademacher weights (9,999 draws) \citep{CameronEtAl2008,MacKinnonWebb2017,Webb2023}. Randomisation inference permutes cohort labels within sites, and small-sample corrected standard errors use the degrees-of-freedom adjustment of \citet{ImbensKolesar2016} (about 18 here). The DHS analyses use survey-design (linearised) standard errors; bootstrap standard errors agree closely (for example 1.72 against 1.80\pp\ for women's NEET in 2016).
+
+\paragraph{Coverage and bias} Shifts of known size were injected into the older cohort's outcomes and the full estimation repeated. For Ethiopia, the jackknife intervals cover the injected shift in 96 to 100 percent of replications and the estimates are unbiased; for Peru, coverage is lower (82 to 89 percent), so Peruvian intervals should be read as somewhat too narrow. A hump-shaped shift concentrated in the middle of the mathematics distribution is recovered in shape and size. Splitting the older cohort into random halves gives a divergence of $-0.08$\pp, and predicting enrolment at 15 from age-12 preparation gives $-0.3$\pp.
+
+\paragraph{Multiple testing} The primary test is the NEET divergence in Ethiopia. The secondary family is corrected with the Romano--Wolf procedure. Table~\ref{tab:holm} lists the ten confirmatory tests of mechanisms with raw and Holm-adjusted $p$-values. The pipeline links survive; the intention-to-treat effects of the exam reform, the conflict-site contrast and the trends in protection by preparation do not, and are reported as consistent with, rather than shown by, the data.
+
+\begin{table}[h]
+\centering
+\caption{Confirmatory mechanism tests: raw and Holm-adjusted $p$-values}\label{tab:holm}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Test & Raw $p$ & Holm $p$ \\
+\midrule
+Tertiary entry, given reaching the end of grade 12 & $<$0.001 & 0.001 \\
+NEET, given not enrolled and never reached grade 12 & 0.001 & 0.006 \\
+NEET, given not enrolled & 0.001 & 0.010 \\
+Exam reform: tertiary entry (intention to treat) & 0.025 & 0.178 \\
+Exam timing: tertiary entry, adjusted for preparation & 0.060 & 0.360 \\
+Conflict sites versus other sites & 0.065 & 0.360 \\
+Head-teacher support during school closures & 0.141 & 0.566 \\
+Trend of the divergence in mathematics rank & 0.152 & 0.566 \\
+Exam reform: NEET (intention to treat) & 0.322 & 0.645 \\
+Trend of the divergence in predicted tertiary entry & 0.501 & 0.645 \\
+\bottomrule
+\end{tabular}
+\end{table}

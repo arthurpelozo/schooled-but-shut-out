@@ -1,4 +1,22 @@
 \section{Results I: an Ethiopia-specific divergence}\label{sec:divergence}
-%% A1 (+7.9 [3.4, 12.4]; DR +8.0), A1b (women +8.8, men +7.0; work -17.5 / -7.8), A2 (Peru -0.8, India -3.7; Eth-Peru +8.7).
-%% Figure 1: E1 by country and estimator. Robustness: specification curve, attrition bounds, placebos (Appendix C).
-\draft{To write.}
+
+\input{tables/tab2_divergence}
+
+Table~\ref{tab:divergence} reports the divergence at 22 in the three countries. In Ethiopia, NEET in the analysis sample rose from 6.7 percent in the older cohort to 15.0 percent in the younger. The older cohort's relationships predict a NEET rate of about 7 percent for the younger cohort, so the divergence is 7.9\pp\ (95\% CI 3.4 to 12.4; wild bootstrap $p=0.001$): the younger cohort was about twice as often NEET as its preparation implies. Reweighting gives 7.9\pp\ and the doubly robust estimator 8.0\pp. The counterpart in work is a shortfall of 12.3\pp\ in having worked in the previous 12 months. Enrolment shows no significant divergence ($-4.6$\pp), so the rise in NEET is a loss of work rather than a withdrawal from school.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig2_divergence}
+\caption{Divergence at 22 by country and estimator. Points are estimates of $E_1$ (younger cohort's outcome minus the prediction from the older cohort's relationships with preparation at 15); bars are 95\% site-jackknife confidence intervals ($G=20$).}
+\label{fig:divergence}
+\end{figure}
+
+Both sexes are affected. The divergence in NEET is 8.8\pp\ for women and 7.0\pp\ for men (Romano--Wolf $p=0.027$ and $p<0.001$), and the work shortfall is 17.5\pp\ for women and 7.8\pp\ for men. It is not an urban phenomenon (7.3\pp\ in urban and 8.3\pp\ in rural sites), nor confined to recent school leavers: it is as large among those who left school before 2019 as among later leavers, which fits a shock that hit all young people out of school at the same time rather than a problem specific to the latest graduates.
+
+\paragraph{India and Peru} Figure~\ref{fig:divergence} shows that the divergence is specific to Ethiopia. In Peru it is $-0.8$\pp\ and in India $-3.7$\pp, neither significant, and the difference between Ethiopia and Peru is 8.7\pp\ ($p=0.004$). The three samples come from the same study, with the same instruments, timing and definitions, so the contrast rules out explanations based on the design of Young Lives or on cohort-wide changes common to developing countries. India's younger cohort did better on enrolment (5.8\pp); its negative NEET divergence is sensitive to the choice of reference group, and I do not interpret it.
+
+\paragraph{Robustness} Across the pre-specified specifications, which drop mathematics, impute the older cohort's score at 15 from ages 12 and 19, add receptive vocabulary, add height-for-age, household size and ethnicity, or add the month of interview, the divergence ranges from 7.8 to 9.7\pp. Dropping any one site moves it between 7.2 and 9.3\pp. Using the younger cohort as reference gives 7.8\pp, a pooled model 7.0\pp, a logit 7.7\pp, gradient boosting 7.3\pp\ and a cross-fitted doubly robust estimator 7.7\pp. Small-sample corrected standard errors give $p=0.001$ and randomisation inference within sites $p<0.0003$. A specification that controls for rainfall in the older cohort's benchmark season is uninformative, because rainfall is nearly collinear with the site effects; the benchmark year followed a drought, which if anything biases the divergence towards zero.
+
+Attrition cannot explain the result: trimming bounds give $[6.7, 15.0]$\pp, and adding the young people who migrated abroad gives 7.2\pp\ if all of them are counted as not NEET and 10.0\pp\ if all are counted as NEET. Selection on unobservables would have to be strong. Explaining the divergence away would require unobserved confounding 9.4 times as important as the observed preparation measures \citep{Oster2019}; the robustness value is 0.107 against a partial $R^2$ of 0.013 for the cohort indicator \citep{CinelliHazlett2020}; and with endogenous controls the breakdown value of relative selection is 0.40--0.43 \citep{DiegertEtAl2022}. These figures indicate moderate robustness, in line with what the design can deliver.
+
+Finally, the method does not manufacture divergences. Splitting the older cohort into two random halves and treating one as the ``younger cohort'' gives $-0.08$\pp; applying the method to an earlier life stage (enrolment at 15 predicted from age 12) gives $-0.3$\pp; and injected shifts of known size, including hump-shaped ones, are recovered (Appendix~\ref{app:inference}).

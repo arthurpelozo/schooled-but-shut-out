@@ -1,6 +1,43 @@
 \section{Empirical strategy}\label{sec:strategy}
-%% Estimand: predictive divergence E1 (older-cohort relationship applied to the younger cohort; site fixed effects);
-%% estimators OB, DFL \citep{DiNardoEtAl1996}, doubly robust. Inference with 20 clusters \citep{CameronEtAl2008,MacKinnonWebb2017,MacKinnonEtAl2023,Webb2023}; multiple testing \citep{Holm1979,RomanoWolf2005,BenjaminiHochberg1995}. Period vs cohort:
-%% bounds \citep{FosseWinship2019,GowenEtAl2023,McKenzie2006}. Selection: \citet{Lee2009}, \citet{Oster2019}, \citet{DiegertEtAl2022}.
-%% Analysis protocol: dated plans in code before outcomes were read; post-hoc analyses labelled; deviation log (Appendix G).
-\draft{To write.}
+
+\subsection{The divergence}
+
+Let $Y_i$ be an outcome at 22, $X_i$ preparation at 15 and $c_i$ the baseline site. The estimand is
+\begin{equation}\label{eq:e1}
+\begin{aligned}
+E_1 &= \mathbb{E}[Y_i \mid \mathrm{YC}] - \mathbb{E}\big[m_{\mathrm{OC}}(X_i, c_i) \mid \mathrm{YC}\big], \\
+m_{\mathrm{OC}}(x, c) &= \mathbb{E}[Y_i \mid X_i = x, c_i = c, \mathrm{OC}],
+\end{aligned}
+\end{equation}
+the difference between the younger cohort's realised outcome and the outcome the older cohort's relationship predicts for young people with the same preparation in the same site. If the mapping from preparation to outcomes were unchanged, $E_1$ would be zero. A non-zero $E_1$ says that the mapping moved, through period conditions, unmeasured cohort differences, or both; it is not, by itself, the causal effect of any one shock. Its value is that it removes the change in outcomes that the younger cohort's different preparation would have produced on its own, which is large in a period of rapid school expansion.
+
+I estimate $m_{\mathrm{OC}}$ in three ways: a linear probability model with site fixed effects (an Oaxaca--Blinder prediction with the older cohort as reference), reweighting of the older cohort to the younger cohort's distribution of preparation \citep{DiNardoEtAl1996,FortinEtAl2011}, and a doubly robust estimator that combines the two. Logit, gradient-boosting and cross-fitted versions serve as robustness checks. Any contrast of $E_1$ between groups subtracts the older cohort's mean residual in the same group, so that it measures a change across cohorts rather than a fixed difference between groups.
+
+\subsection{Inference with 20 sites}
+
+The 20 sentinel sites are the natural clusters: outcomes are correlated within sites, and site conditions are the most plausible source of common shocks. With 20 clusters, conventional cluster-robust standard errors over-reject \citep{CameronEtAl2008,MacKinnonEtAl2023}. I report site-jackknife confidence intervals with $t(19)$ critical values and, for pooled regressions, wild cluster restricted bootstrap $p$-values \citep{MacKinnonWebb2017,Webb2023}, alongside randomisation inference that permutes cohort labels within sites and small-sample corrected standard errors \citep{ImbensKolesar2016}. Simulations that inject known shifts into the older cohort's data show that the jackknife intervals have coverage between 0.96 and 1.00 for Ethiopia and recover the injected shifts without bias (Appendix~\ref{app:inference}).
+
+The primary outcome is NEET at 22 in Ethiopia. A secondary family (12-month work, enrolment, tertiary entry and job quality, for all, women and men) is corrected with the Romano--Wolf step-down procedure \citep{RomanoWolf2005}, and the ten confirmatory tests of mechanisms with the Holm procedure \citep{Holm1979}. Tests added after seeing the data are labelled post hoc in the text and in the tables and are not used as primary evidence.
+
+\subsection{Separating period from cohort}
+
+Two observed differences link the three Ethiopian cells. The cohort contrast at 22 combines a cohort effect $C$ and the 2016--2023 period effect $P$; the older cohort's change between 22 and 29 combines an age effect $A$ with the same $P$:
+\begin{equation}\label{eq:apc}
+\begin{aligned}
+D_{22} &= Y_{\mathrm{YC},22,2023} - Y_{\mathrm{OC},22,2016} = C + P, \\
+D_{\mathrm{OC}} &= Y_{\mathrm{OC},29,2023} - Y_{\mathrm{OC},22,2016} = A + P.
+\end{aligned}
+\end{equation}
+In an additive model without age--period interactions \citep{McKenzie2006}, one parameter is free, and bounds on it bound the others \citep{FosseWinship2019,GowenEtAl2023}. For men, I assume that NEET does not rise between 22 and 29 by more than it rose between 19 and 22 in Ethiopia before the shocks (0.2\pp), and does not fall by more than the steepest profile among the comparison countries (Indian men, $-5.4$\pp). For women, whose NEET rises sharply with childbearing, I assume a common period effect for both sexes. Applying the same bounds to $E_1$ in place of $D_{22}$ bounds the cohort component of the divergence. The assumptions are conservative if young entrants were hit harder than 29-year-olds, which would raise $D_{\mathrm{OC}}$ less than $D_{22}$. One testable implication, that Ethiopia's age profile matched those of India and Peru before the shocks, is checked directly.
+
+\subsection{Selection and sensitivity}
+
+Attrition is bounded with trimming bounds \citep{Lee2009} and with scenarios that set the outcome of migrants abroad to zero or one. Sensitivity to selection on unobservables is assessed with coefficient-stability bounds \citep{Oster2019}, the robustness value of \citet{CinelliHazlett2020} and the endogenous-controls approach of \citet{DiegertEtAl2022}.
+
+\subsection{Subjective counterfactuals}
+
+Round 7 asked every respondent in person whether they would have done any paid or unpaid work if COVID-19 and the conflict had not happened, and what they would have been doing instead. The share of young people who are NEET but say they would have worked gives a subjective treatment effect \citep{FavaraEtAl2023}. Such answers can be biased by attribution, so I use them in the direction that can be validated: I compare site-level subjective effects with job losses reported by the \emph{other} cohort in the same sites, which removes own-report endogeneity (the two cohorts' site-level reports correlate at 0.90).
+
+\subsection{Protocol}
+
+Each analysis was specified in a dated plan (in the design documents and in the code) before its outcome was computed. Changes to plans are recorded in a deviation log, and errors found during the analysis are recorded with their correction; Appendix~\ref{app:reproducibility} lists both. The full chain of 51 scripts reproduces every number from the raw data.

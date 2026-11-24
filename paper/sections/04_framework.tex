@@ -1,4 +1,27 @@
-\section{A framework of gates, queues and demand}\label{sec:framework}
-%% docs/CONCEPTUAL_MODEL_2026_11_20.md; scripts 215, 222. Fingerprint table: each hypothesis predicts a distinct pattern.
-%% State plainly that the calibrated model matches signs, not levels (B53). Signalling: \citet{Spence1973}.
-\draft{To write.}
+\section{A framework of queues, gates and demand}\label{sec:framework}
+
+The framework is deliberately small. Its job is to state, before the results, what each explanation of the divergence predicts and what evidence would contradict it.
+
+\paragraph{The labour queue} A cohort of $N_t$ entrants leaves education in period $t$. Entrant $i$ has schooling $s_i$ and achievement $a_i$. Entry positions are rationed, and their number $J_t$ is labour demand for young entrants. Employers, or customers in the case of self-employment, rank applicants by expected productivity
+\begin{equation}
+\hat a_i = \lambda_s s_i + \lambda_z z_i, \qquad z_i = a_i + \varepsilon_i,
+\end{equation}
+where $z_i$ is a noisy signal of achievement, and fill positions from the top \citep{Thurow1975}. The hiring threshold $k_t$ solves $J_t = N_t \Pr(\hat a_i \ge k_t)$, so $\partial k_t / \partial J_t < 0$: when applicants are plentiful, standards rise \citep{Reder1955,Devereux2000,ModestinoEtAl2020}. Those below the threshold work on the family farm where they have one, wait at an education gate where one is pending, or are NEET.
+
+\paragraph{Dilution} When schooling expands across a whole cohort, $s$ carries less information about $a$, and the weight $\lambda_s / \lambda_z$ falls. A signal separates applicants only if its cost falls with productivity \citep{Spence1973}; automatic promotion and the abolition of an early exam lower the cost of years of schooling for everyone and weaken that correlation.
+
+\paragraph{The gate} The education system is a sequence of gates. A young person who fails the final gate compares entering the queue now, with value $V_L(J_t)$ increasing in $J_t$, with waiting to retake or re-enter, with value $V_W = \pi^{\mathrm{retake}} V_{\mathrm{post}} - c_W$. Waiting is chosen when $V_W > V_L(J_t)$; this is the economic content of what \citet{Honwana2012} calls waithood.
+
+\paragraph{Predictions} The framework yields four propositions, each with an outcome that would contradict it.
+
+\emph{P1: Schooling insures against individual risk, not aggregate risk.} A fall in $J_t$ raises the threshold for everyone; raising everyone's schooling leaves ranks unchanged, so NEET rises at every schooling level. P1 fails if the divergence is concentrated among the least schooled, if TVET or post-secondary youth are insulated, or if, across countries, unemployment of the educated is much less cyclical.
+
+\emph{P2: Under dilution, achievement becomes the margin.} Within the more schooled, rank is driven by $z$, so when the threshold rises the more schooled with low achievement fall below it first. P2 fails if achievement at 15 has no protective effect among the more schooled, or if grade rather than achievement carries the protection.
+
+\emph{P3: A demand contraction lowers wages without compressing premia.} Positions are filled from the top, so a fall in $J_t$ lowers wages at every rank and pushes the lowest ranks out, while the ranking survives. Voluntary waiting for good jobs predicts the opposite: rising reservation wages. P3 fails if real wages hold up while employment falls, or if reservation wages rise.
+
+\emph{P4: Moving selection later and making it harsher creates a waiting stratum, which grows when demand falls.} Abolishing an early gate raises the number reaching the final gate; a harsh final gate with a retake route creates a stock of young people neither in school nor at work; and a fall in $J_t$ lowers $V_L$ and enlarges that stock. P4 fails if the group with grade 12 and no place is small or mostly working, if its members say they would have been working absent the shocks, or if the pattern is absent from national data.
+
+\paragraph{Formal version} In a simulated version (Appendix~\ref{app:reproducibility}), achievement is standard normal; schooling is high with probability $\Phi(a + \kappa)$, where $\kappa$ indexes expansion; high-schooling youth pass the gate with probability $\Phi((a-g)/\sigma_g)$; those who fail wait if $\rho\, \pi(a) V_{\mathrm{post}} - c_W > V_L$; and everyone else competes for $J$ positions ranked on $z$, with $V_L$ solved as the equilibrium job probability. Over a grid of 54 parameter combinations, P1 and P2 hold everywhere. P4 holds weakly everywhere and strictly in half the grid; in the other half nobody waits, because waiting costs exceed the expected payoff from the gate. The model also implies that a harder gate pushes displaced high achievers into the queue and displaces low achievers (``bumping''), a channel that Section~\ref{sec:insurance} tests directly.
+
+\paragraph{What the framework does not claim} A calibration of the gate difficulty and the number of positions for each cohort fails a pre-set rule (fitting every targeted moment within 5\pp) in all 14 specifications tried. The model lacks a non-academic route through the gate (TVET), NEET among high achievers waiting for retakes, and outside options for the least schooled, who in this cohort often re-enrolled late. It also treats all work as rival, whereas displaced high achievers mostly moved into family-farm work. I therefore use it for its signs only and report no counterfactual decompositions from it.
