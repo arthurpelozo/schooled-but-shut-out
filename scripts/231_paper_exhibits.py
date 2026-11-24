@@ -1,18 +1,20 @@
 """Paper exhibits: every figure and table in the paper is built here from results/ (ANALYSIS_LOG #77, 24 Nov 2026).
 
 No estimation happens in this script. It reads the JSON/CSV outputs of scripts 180-230 and writes
-  paper/figures/fig1_timeline.pdf ... fig5_tigray.pdf
+  paper/figures/fig1_timeline.pdf ... fig6_tigray.pdf
   paper/tables/tab2_divergence.tex ... tab6_conflict.tex
 so that every number in an exhibit traces to the script that estimated it. Table 1 (data sources) is descriptive text
 written in the paper. Colours: first three slots of the reference categorical palette (validated for colour-vision
 deficiency); every series also has its own marker or hatch so the figures print in grayscale.
 """
 import csv
+import importlib.util
 import json
 import os
 from pathlib import Path
 
 import matplotlib
+import numpy as np
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -99,6 +101,7 @@ ed = J("education_storyline_2026_11_20.json")
 net = J("audit_netting_fixes_2026_11_20.json")
 ess = J("ess3_vs_esps5_national_change_2026_11_20.json")["age20_24"]
 dhs = J("dhs_national_validation_2026_11_23.json")
+lv = dhs["levels_NEET_20_24_pct"]
 fa = J("final_audit_checks_2026_11_23.json")
 zd = J("dhs_zone_conflict_did_2026_11_23.json")
 rev = J("dhs_conflict_revision_diagnostics_2026_11_23.json")
@@ -107,61 +110,73 @@ tg = J("tigray_comparison_consistency_2026_11_24.json")
 cpi = {int(r["year"]): float(r["value"]) for r in csv.DictReader(open(ROOT / "data_raw/open_source/wdi/wdi_selected_2010_2024.csv", encoding="utf-8"))
        if r["indicator"] == "FP.CPI.TOTL.ZG" and r["country"] == "ETH"}
 
-# ----------------------------------------------------------------------------------------------- Figure 1: timeline
+# ----------------------------------------------------------------------------------------------- figure style
+# Economics-journal conventions (checked against figures in Duflo, Dupas & Kremer 2026, Schwandt & von Wachter 2019,
+# Favara et al. 2023 and Endale et al. 2025): one accent colour for the focal group, grey for comparisons, markers and
+# line styles that survive grayscale printing, confidence intervals on every estimate, a serif font matching the text.
+ACC, GREY, LIGHT = "#1d4f8f", "#8c8c8c", "#d9d9d9"
+plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"], "mathtext.fontset": "stix",
+                     "font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "xtick.labelsize": 7.5, "ytick.labelsize": 7.5,
+                     "legend.fontsize": 7.5})
+J232 = J("calibration_bins_2026_11_24.json")
+J233 = J("tigray_levels_se_2026_11_24.json")
+spec225 = importlib.util.spec_from_file_location("m225", ROOT / "scripts/225_dhs_zone_conflict_did.py")
+m225 = importlib.util.module_from_spec(spec225)
+spec225.loader.exec_module(m225)
+
+
 def ym(y, m):
     return y + (m - 1) / 12
 
 
+# ----------------------------------------------------------------------------------------------- Figure 1: timeline
 fig, ax = plt.subplots(figsize=(FULL_W, 2.75))
 lanes = {"DHS": 4.0, "Labour-force and LSMS": 3.0, "Young Lives": 2.0, "Education policy": 1.0, "Shocks": 0.0}
 
 
-def span(lane, a, b, col, hat=None, lab="", below=False):
+def span(lane, a, b, face, edge, hat=None, lab="", below=False):
     y = lanes[lane]
-    ax.add_patch(Rectangle((a, y - 0.17), b - a, 0.34, facecolor=col if hat is None else "white", edgecolor=col,
-                           hatch=hat, linewidth=0.8))
+    ax.add_patch(Rectangle((a, y - 0.17), b - a, 0.34, facecolor=face, edgecolor=edge, hatch=hat, linewidth=0.7))
     if lab:
-        ax.text((a + b) / 2, y - 0.27 if below else y + 0.25, lab, ha="center", va="top" if below else "bottom", fontsize=6.3)
+        ax.text((a + b) / 2, y - 0.27 if below else y + 0.25, lab, ha="center", va="top" if below else "bottom", fontsize=7)
 
 
 def point(lane, x, col, mk, lab, below=False, side=None):
     y = lanes[lane]
     ax.plot([x], [y], marker=mk, markersize=5, color=col, linestyle="none")
     if side == "left":
-        ax.text(x - 0.15, y, lab, ha="right", va="center", fontsize=6.3)
+        ax.text(x - 0.15, y, lab, ha="right", va="center", fontsize=7)
     elif side == "right":
-        ax.text(x + 0.15, y, lab, ha="left", va="center", fontsize=6.3)
+        ax.text(x + 0.15, y, lab, ha="left", va="center", fontsize=7)
     else:
-        ax.text(x, y - 0.27 if below else y + 0.25, lab, ha="center", va="top" if below else "bottom", fontsize=6.3)
+        ax.text(x, y - 0.27 if below else y + 0.25, lab, ha="center", va="top" if below else "bottom", fontsize=7)
 
 
-span("DHS", ym(2010, 12), ym(2011, 6), C1, lab="DHS 2011")
-span("DHS", ym(2016, 1), ym(2016, 6), C1, lab="DHS 2016")
-span("DHS", ym(2024, 8), ym(2025, 4), C1, lab="DHS 2024-25")
-point("Labour-force and LSMS", ym(2013, 6), C3, "s", "LFS 2013")
-span("Labour-force and LSMS", ym(2016, 2), ym(2016, 4), C3, lab="LSMS 2015/16")
-point("Labour-force and LSMS", ym(2021, 1.5), C3, "s", "LMS 2021", side="left")
-span("Labour-force and LSMS", ym(2022, 4), ym(2022, 7), C3, lab="LSMS 2021/22")
-point("Young Lives", 2013.5, C1, "D", "Round 4")
-point("Young Lives", 2016.5, C1, "D", "Round 5: OC at 22")
-span("Young Lives", ym(2020, 7), ym(2021, 12), C1, "////", "Phone calls")
-span("Young Lives", ym(2023, 10), ym(2024, 4), C1, lab="Round 7: YC at 22")
+for a, b, lab in ((ym(2010, 12), ym(2011, 6), "DHS 2011"), (ym(2016, 1), ym(2016, 6), "DHS 2016"), (ym(2024, 8), ym(2025, 4), "DHS 2024-25")):
+    span("DHS", a, b, INK2, INK2, lab=lab)
+point("Labour-force and LSMS", ym(2013, 6), GREY, "s", "LFS 2013")
+span("Labour-force and LSMS", ym(2016, 2), ym(2016, 4), GREY, GREY, lab="LSMS 2015/16")
+point("Labour-force and LSMS", ym(2021, 1.5), GREY, "s", "LMS 2021", side="left")
+span("Labour-force and LSMS", ym(2022, 4), ym(2022, 7), GREY, GREY, lab="LSMS 2021/22")
+point("Young Lives", 2013.5, ACC, "D", "Round 4")
+point("Young Lives", 2016.5, ACC, "D", "Round 5: OC at 22")
+span("Young Lives", ym(2020, 7), ym(2021, 12), "white", ACC, "////", "Phone calls")
+span("Young Lives", ym(2023, 10), ym(2024, 4), ACC, ACC, lab="Round 7: YC at 22")
 point("Education policy", ym(2019, 9), INK, "v", "Grade 10 national exam abolished", side="left")
 point("Education policy", ym(2022, 10), INK, "v", "Exit exam moved to universities", side="right")
-span("Shocks", ym(2015, 6), ym(2016, 6), C2, "....", "El Ni\u00f1o drought")
-span("Shocks", ym(2020, 3), ym(2020, 10), C2, None, "COVID-19 school closures", below=True)
-span("Shocks", ym(2020, 11), ym(2022, 11), C2, "\\\\\\\\", "War in Tigray")
-span("Shocks", ym(2023, 8), ym(2025, 4), C2, "\\\\\\\\", "Conflict in Amhara")
+span("Shocks", ym(2015, 6), ym(2016, 6), LIGHT, INK2, "....", "El Niño drought")
+span("Shocks", ym(2020, 3), ym(2020, 10), LIGHT, INK2, None, "COVID-19 school closures", below=True)
+span("Shocks", ym(2020, 11), ym(2022, 11), LIGHT, INK2, "\\\\\\\\", "War in Tigray")
+span("Shocks", ym(2023, 8), ym(2025, 4), LIGHT, INK2, "\\\\\\\\", "Conflict in Amhara")
 hi = [y for y, v in cpi.items() if v > 20 and y >= 2015]
-if hi:
-    a, b = min(hi), max(hi) + 1
-    ax.add_patch(Rectangle((a, -1.02), b - a, 0.2, facecolor=GRID, edgecolor="none"))
-    ax.text(a - 0.1, -0.92, f"CPI inflation above 20% ({min(hi)}\u2013{max(hi)}; peak {max(cpi[y] for y in hi):.0f}% in "
-            f"{max(hi, key=lambda y: cpi[y])})", ha="right", va="center", fontsize=6.3, color=INK2)
+a, b = min(hi), max(hi) + 1
+ax.add_patch(Rectangle((a, -1.02), b - a, 0.2, facecolor=LIGHT, edgecolor="none"))
+ax.text(a - 0.1, -0.92, f"CPI inflation above 20% ({min(hi)}–{max(hi)}; peak {max(cpi[y] for y in hi):.0f}% in "
+        f"{max(hi, key=lambda y: cpi[y])})", ha="right", va="center", fontsize=7, color=INK2)
 ax.set_yticks(list(lanes.values()), list(lanes.keys()))
 ax.set_xlim(2010.6, 2025.6)
 ax.set_ylim(-1.25, 4.7)
-ax.set_xticks(range(2011, 2026, 1))
+ax.set_xticks(range(2011, 2026))
 ax.set_xticklabels([str(y) if y % 2 else "" for y in range(2011, 2026)])
 ax.tick_params(axis="y", length=0)
 ax.spines["left"].set_visible(False)
@@ -169,98 +184,171 @@ grid(ax, "x")
 save(fig, "fig1_timeline")
 plt.close(fig)
 
-# ----------------------------------------------------------------------------------------------- Figure 2: divergence
-fig, axes = plt.subplots(1, 2, figsize=(COL_W, 1.85), sharey=True)
+# ----------------------------------------------------------------------------------------------- Figure 2: calibration
 countries = ["Ethiopia", "India", "Peru"]
-estim = [("ob", "Oaxaca-Blinder", "o", C1), ("dfl", "Reweighting (DFL)", "s", C2), ("dr", "Doubly robust", "^", C3)]
-for ax, (out, title) in zip(axes, (("neet", "NEET at 22"), ("work12", "Worked in last 12 months"))):
-    for i, c in enumerate(countries):
-        r = GB[(c, out)]
-        for j, (k, lab, mk, col) in enumerate(estim):
-            y = i + (j - 1) * 0.22
-            e = 100 * float(r[k]); lo, hi = (100 * v for v in ci_list(r[f"{k}_ci_t"]))
-            ax.plot([lo, hi], [y, y], color=col, linewidth=1.0)
-            ax.plot([e], [y], marker=mk, color=col, markersize=4, markeredgecolor="white", markeredgewidth=0.4,
-                    linestyle="none", label=lab if i == 0 else None)
+fig, axes = plt.subplots(1, 3, figsize=(FULL_W, 2.45))
+for ax, c in zip(axes, countries):
+    rows = J232[c]["rows"]
+    top = max(max(r[k]["real"] + 1.96 * r[k]["real_se"], r[k]["pred"]) for r in rows for k in ("oc", "yc")) * 100 * 1.05
+    ax.plot([0, top], [0, top], color=GREY, linestyle="--", linewidth=0.8, zorder=1)
+    for lab, mk, face, col, name in (("oc", "o", "white", GREY, "Older cohort at 22 (2016)"), ("yc", "o", ACC, ACC, "Younger cohort at 22 (2023)")):
+        x = [100 * r[lab]["pred"] for r in rows]
+        y = [100 * r[lab]["real"] for r in rows]
+        e = [196 * r[lab]["real_se"] for r in rows]
+        ax.errorbar(x, y, yerr=e, fmt=mk, markersize=4, mfc=face, mec=col, ecolor=col, elinewidth=0.6, capsize=0, zorder=3, label=name, alpha=0.9)
+    r = GB[(c, "neet")]
+    lo, hi = (100 * v for v in ci_list(r["ob_ci_t"]))
+    ax.text(0.97, 0.04, f"$E_1$ = {100 * float(r['ob']):+.1f} pp\n[{lo:.1f}, {hi:.1f}]\nabove the line in\n{J232[c]['deciles_yc_above_line']} of 10 deciles",
+            transform=ax.transAxes, ha="right", va="bottom", fontsize=7)
+    ax.set_xlim(0, top)
+    ax.set_ylim(0, top)
+    ax.set_title(c, loc="left")
+    grid(ax, "both")
+axes[0].set_ylabel("Realised NEET at 22 (%)")
+fig.supxlabel("Predicted NEET at 22 from the older cohort's relationships with preparation at 15 (%)", fontsize=8, y=0.08)
+h, lab = axes[0].get_legend_handles_labels()
+fig.tight_layout(w_pad=1.2, rect=(0, 0.1, 1, 1))
+fig.legend(h, lab, loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.02))
+save(fig, "fig2_calibration")
+plt.close(fig)
+
+# ----------------------------------------------------------------------------------------------- Figure 3: period
+F6, F6b = gCf["F6_OC_NEET29_by_status_at_22"], chk["F6b_pre_shock_job_loss_19_to_22"]
+sty = {"Ethiopia": (ACC, "-", "o", 1.6), "India": (GREY, "--", "s", 1.0), "Peru": (GREY, ":", "^", 1.0)}
+fig, axes = plt.subplots(1, 2, figsize=(COL_W, 2.2))
+panels = [({c: [gC["E4a"][c]["male"]["OC22"], gC["E4a"][c]["male"]["OC29"]] for c in countries},
+           ["22\n(2016)", "29\n(2023)"], "(a) NEET, older-cohort men (%)"),
+          ({c: [F6b[c + "_men"]["not_working_at_22_pct"], F6[c + "_men"]["nonwork29_if_working_at_22_pct"]] for c in countries},
+           ["19$\\to$22\n(2013-16)", "22$\\to$29\n(2016-23)"], "(b) Employed men not working\nat the end of the span (%)")]
+for ax, (vals, xt, title) in zip(axes, panels):
+    for c in countries:
+        col, ls, mk, lw = sty[c]
+        ax.plot([0, 1], vals[c], color=col, linestyle=ls, marker=mk, markersize=4, linewidth=lw)
+        ax.text(1.08, vals[c][1], c, va="center", fontsize=7, color=col if c == "Ethiopia" else INK2)
+    ax.set_xticks([0, 1], xt)
+    ax.set_xlim(-0.2, 1.55)
+    ax.set_ylim(bottom=0)
+    ax.set_title(title, loc="left")
+    grid(ax)
+fig.tight_layout(w_pad=0.8)
+save(fig, "fig3_period")
+plt.close(fig)
+
+# ----------------------------------------------------------------------------------------------- Figure 4: DHS changes by band
+P2 = dhs["P2_by_band"]
+bands = ["0-4", "5-8", "9-11", "12+"]
+fig, axes = plt.subplots(1, 2, figsize=(COL_W, 2.35), sharey=True)
+for ax, (sx, title) in zip(axes, (("women", "Women 20-24"), ("men", "Men 20-24"))):
+    for i, bnd_ in enumerate(bands):
+        for key, off, face, col, lab in ((f"{sx}_{bnd_}_pretrend_2011_2016", -0.17, "white", GREY, "2011 to 2016 (before)"),
+                                         (f"{sx}_{bnd_}", 0.17, ACC, ACC, "2016 to 2024-25")):
+            d = P2[key]
+            ax.plot(d["ci_pp"], [i + off] * 2, color=col, linewidth=0.9)
+            ax.plot([d["est_pp"]], [i + off], marker="o", markersize=4, mfc=face, mec=col, linestyle="none", label=lab if i == 0 else None)
     ax.axvline(0, color=INK2, linewidth=0.6)
     ax.set_title(title, loc="left")
+    ax.set_xlabel("Change in NEET (pp)")
     grid(ax, "x")
-axes[0].set_yticks(range(3), countries)
+axes[0].set_yticks(range(4), [f"{b} years" for b in bands])
 axes[0].invert_yaxis()
-axes[0].tick_params(axis="y", length=0)
-axes[1].tick_params(axis="y", length=0)
-h, lab = axes[0].get_legend_handles_labels()
-fig.subplots_adjust(bottom=0.3, wspace=0.12)
-fig.supxlabel("Divergence: younger cohort minus prediction (pp)", fontsize=7.5, y=0.1)
-fig.legend(h, lab, loc="lower center", ncol=3, bbox_to_anchor=(0.5, -0.06), handletextpad=0.3, columnspacing=0.9)
-save(fig, "fig2_divergence")
-plt.close(fig)
-
-# ----------------------------------------------------------------------------------------------- Figure 3: NEET by cohort and age
-fig, axes = plt.subplots(1, 3, figsize=(FULL_W, 1.9), sharey=True)
-bars = [("OC22", "Older cohort at 22 (2016)", C1, None), ("YC22", "Younger cohort at 22 (2023)", C2, "////"),
-        ("OC29", "Older cohort at 29 (2023)", C3, "....")]
-for ax, c in zip(axes, countries):
-    for i, (sx, sl) in enumerate((("female", "Women"), ("male", "Men"))):
-        for j, (k, lab, col, hat) in enumerate(bars):
-            v = gC["E4a"][c][sx][k]
-            ax.bar(i + (j - 1) * 0.26, v, width=0.24, color=col if hat is None else "white", edgecolor=col, hatch=hat,
-                   linewidth=0.8, label=lab if i == 0 else None)
-            ax.text(i + (j - 1) * 0.26, v + 0.8, f"{v:.0f}", ha="center", va="bottom", fontsize=6, color=INK2)
-    ax.set_xticks([0, 1], ["Women", "Men"])
-    ax.tick_params(axis="x", length=0)
-    ax.set_title(c, loc="left")
-    grid(ax)
-axes[0].set_ylabel("NEET, 12-month definition (%)")
-h, lab = axes[0].get_legend_handles_labels()
-fig.legend(h, lab, loc="lower center", ncol=3, bbox_to_anchor=(0.5, -0.1))
-save(fig, "fig3_neet_cohort_age")
-plt.close(fig)
-
-# ----------------------------------------------------------------------------------------------- Figure 4: DHS bands
-lv = dhs["levels_NEET_20_24_pct"]
-rounds = ["ET2011", "ET2016", "ET2024"]
-fig, axes = plt.subplots(1, 2, figsize=(COL_W, 1.95))
-mk = ["o", "s", "^", "D"]
-for ax, (sx, title) in zip(axes, (("women", "Women 20-24"), ("men", "Men 20-24"))):
-    for j, b in enumerate(["0-4", "5-8", "9-11", "12+"]):
-        ys = [lv[r][f"{sx}_{b}"] for r in rounds]
-        ax.plot(range(3), ys, color=BLUES[j], marker=mk[j], markersize=3.6, linewidth=1.4, label=f"{b} years")
-    ax.plot(range(3), [lv[r][f"{sx}_all"] for r in rounds], color=INK, linestyle="--", linewidth=1.0, label="All")
-    ax.set_xticks(range(3), ["2011", "2016", "2024-25"])
-    ax.set_title(title, loc="left")
-    grid(ax)
-axes[0].set_ylabel("NEET (%)")
-h, lab = axes[0].get_legend_handles_labels()
-fig.legend(h, lab, loc="lower center", ncol=5, bbox_to_anchor=(0.5, -0.2), handlelength=1.6, columnspacing=0.8,
-           title="Years of schooling", title_fontsize=6.8)
-fig.tight_layout(w_pad=1.0)
-save(fig, "fig4_dhs_bands")
-plt.close(fig)
-
-# ----------------------------------------------------------------------------------------------- Figure 5: Tigray
-fig, axes = plt.subplots(1, 3, figsize=(FULL_W, 1.8))
-ga = "a_all_outside_tigray"
-panels = [(tg[f"neet_women_20_24_{ga}"], "(a) NEET,\nwomen 20-24 (%)"),
-          (tg[f"work12_women_20_24_{ga}"], "(b) Worked in last 12 months,\nwomen 20-24 (%)")]
-for ax, (d, title) in zip(axes[:2], panels):
-    ax.plot(range(3), d["levels_tigray_pct"], color=C2, marker="o", markersize=3.8, linewidth=1.4, label="Tigray")
-    ax.plot(range(3), d["levels_comparison_pct"], color=C1, marker="s", markersize=3.8, linewidth=1.4,
-            label="Rest of Ethiopia")
-    ax.set_title(title, loc="left")
-w6 = wd["W6_children_years_levels"]
-axes[2].plot(range(3), [w6[r]["tigray"] for r in rounds], color=C2, marker="o", markersize=3.8, linewidth=1.4)
-axes[2].plot(range(3), [w6[r]["rest"] for r in rounds], color=C1, marker="s", markersize=3.8, linewidth=1.4)
-axes[2].set_title("(c) Years of schooling,\nchildren 8-14", loc="left")
 for ax in axes:
+    ax.tick_params(axis="y", length=0)
+h, lab = axes[0].get_legend_handles_labels()
+fig.legend(h, lab, loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.06))
+fig.tight_layout(w_pad=0.6, rect=(0, 0.06, 1, 1))
+save(fig, "fig4_dhs_changes")
+plt.close(fig)
+
+# ----------------------------------------------------------------------------------------------- Figure 5: conflict map and scatter
+import shapefile  # noqa: E402
+import matplotlib.patheffects as pe_  # noqa: E402
+from matplotlib.colors import LinearSegmentedColormap, Normalize  # noqa: E402
+from matplotlib.patches import Polygon as MplPolygon, Patch  # noqa: E402
+
+ut = {r["unit"]: r for r in csv.DictReader(open(RES / "dhs_zone_conflict_unit_table_2026_11_23.csv", encoding="utf-8"))}
+cmap = LinearSegmentedColormap.from_list("acc", ["#f2f2f2", "#9db5d6", ACC, "#0b2343"])
+norm = Normalize(0, max(float(r["E"]) for r in ut.values()))
+fig = plt.figure(figsize=(FULL_W, 3.2))
+axm = fig.add_axes([0.0, 0.08, 0.5, 0.86])
+axs = fig.add_axes([0.6, 0.17, 0.38, 0.72])
+
+
+def parts(shape):
+    idx = list(shape.parts) + [len(shape.points)]
+    return [shape.points[idx[i]:idx[i + 1]] for i in range(len(idx) - 1)]
+
+
+z2 = shapefile.Reader(str(ROOT / "data_raw/open_source/ocha_cod_ab/eth_admin2"))
+for rec, shp in zip(z2.records(), z2.shapes()):
+    unit = m225.unit_of(rec["adm2_pcode"])
+    r = ut.get(unit)
+    for pts in parts(shp):
+        if r is None:
+            p = MplPolygon(pts, closed=True, facecolor="white", edgecolor="#b0b0b0", hatch="////", linewidth=0.2)
+        else:
+            p = MplPolygon(pts, closed=True, facecolor=cmap(norm(float(r["E"]))), edgecolor="white", linewidth=0.25)
+        axm.add_patch(p)
+z1 = shapefile.Reader(str(ROOT / "data_raw/open_source/ocha_cod_ab/eth_admin1"))
+for rec, shp in zip(z1.records(), z1.shapes()):
+    for pts in parts(shp):
+        axm.add_patch(MplPolygon(pts, closed=True, facecolor="none", edgecolor=INK, linewidth=1.1 if rec["adm1_name"] == "Tigray" else 0.5))
+    if rec["adm1_name"] in ("Tigray", "Amhara", "Afar", "Oromia", "Somali"):
+        xs, ys = zip(*shp.points)
+        axm.text((min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2, rec["adm1_name"], ha="center", va="center", fontsize=7.5,
+                 color=INK, path_effects=[pe_.withStroke(linewidth=2.2, foreground="white")])
+axm.set_xlim(32.8, 48.2)
+axm.set_ylim(3.2, 15.1)
+axm.set_aspect("equal")
+axm.axis("off")
+axm.set_title("(a) Conflict fatalities by zone, Nov 2020 to Jun 2024", loc="left")
+cax = fig.add_axes([0.05, 0.08, 0.28, 0.025])
+cb = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=cmap), cax=cax, orientation="horizontal")
+cb.set_label("log(1 + fatalities)", fontsize=7)
+cb.ax.tick_params(labelsize=6.5)
+axm.legend(handles=[Patch(facecolor="white", edgecolor="#b0b0b0", hatch="////", label="Not analysed")], loc="lower right", frameon=False, fontsize=7)
+E = np.array([float(r["E"]) for r in ut.values()])
+dN = np.array([float(r["d_neet"]) for r in ut.values()])
+pw = np.array([float(r["popshare_pct"]) for r in ut.values()])
+ok = ~np.isnan(dN)
+Xw = np.column_stack([np.ones(ok.sum()), E[ok]])
+coef = np.linalg.lstsq(Xw * np.sqrt(pw[ok])[:, None], dN[ok] * np.sqrt(pw[ok]), rcond=None)[0]
+axs.scatter(E[ok], dN[ok], s=12 + 18 * pw[ok], facecolor=ACC, edgecolor=ACC, alpha=0.45, linewidth=0.5)
+xx = np.linspace(0, E.max(), 50)
+axs.plot(xx, coef[0] + coef[1] * xx, color=INK, linewidth=1.0)
+axs.axhline(0, color=GREY, linewidth=0.6, linestyle="--")
+tg_r = ut["TIGRAY_POOL"]
+axs.annotate("Tigray", (float(tg_r["E"]), float(tg_r["d_neet"])), xytext=(-28, 10), textcoords="offset points", fontsize=7,
+             arrowprops=dict(arrowstyle="-", color=INK2, linewidth=0.5))
+pz = zd["primary"]["NEET_15_24"]
+axs.text(0.03, 0.97, f"Raw weighted slope: {coef[1]:+.2f} pp per log point\nWith controls (pre-specified): {100 * pz['beta']:+.2f} pp, p = {pz['p_wcr']:.2f}",
+         transform=axs.transAxes, ha="left", va="top", fontsize=7)
+axs.set_xlabel("log(1 + fatalities)")
+axs.set_ylabel("Change in NEET 15-24,\n2016 to 2024-25 (pp)")
+axs.set_title("(b) Change in youth NEET by exposure unit", loc="left")
+grid(axs, "both")
+save(fig, "fig5_conflict")
+plt.close(fig)
+
+# ----------------------------------------------------------------------------------------------- Figure 6: Tigray
+rounds = ["ET2011", "ET2016", "ET2024"]
+fig, axes = plt.subplots(1, 3, figsize=(FULL_W, 1.95))
+spec6 = [(J233["neet_women_20_24"], "(a) NEET, women 20-24 (%)", 1), (J233["work12_women_20_24"], "(b) Worked in last 12 months,\nwomen 20-24 (%)", 1),
+         (J233["years_children_8_14"], "(c) Years of schooling,\nchildren 8-14", 1)]
+for ax, (d, title, _) in zip(axes, spec6):
+    for grp, col, ls, mk, lab, off in (("tigray", ACC, "-", "o", "Tigray", -0.03), ("rest", GREY, "--", "s", "Rest of Ethiopia", 0.03)):
+        x = np.arange(3) + off
+        y = [d[r][grp] for r in rounds]
+        e = [1.96 * d[r][grp + "_se"] for r in rounds]
+        ax.errorbar(x, y, yerr=e, color=col, linestyle=ls, marker=mk, markersize=4, linewidth=1.2, elinewidth=0.7, capsize=0, label=lab)
+    ax.axvline(1.5, color=INK2, linestyle=":", linewidth=0.8)
     ax.set_xticks(range(3), ["2011", "2016", "2024-25"])
-    ax.axvspan(1.25, 1.75, color=GRID, alpha=0.6, linewidth=0)
+    ax.set_title(title, loc="left")
     grid(ax)
-axes[0].text(1.5, axes[0].get_ylim()[1], "war\n2020-22", ha="center", va="top", fontsize=6, color=INK2)
+axes[0].text(1.53, axes[0].get_ylim()[0] + 0.03 * (axes[0].get_ylim()[1] - axes[0].get_ylim()[0]), "war\n2020-22", fontsize=6.5, color=INK2, va="bottom")
 h, lab = axes[0].get_legend_handles_labels()
 fig.legend(h, lab, loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.1))
 fig.tight_layout(w_pad=1.5)
-save(fig, "fig5_tigray")
+save(fig, "fig6_tigray")
 plt.close(fig)
 
 # ----------------------------------------------------------------------------------------------- Table 2: divergence
@@ -289,7 +377,7 @@ Country & $N$ (OC / YC) & OC & YC & OB & 95\% CI & DR & $p$ & OC & YC & OB & 95\
 \bottomrule
 \end{tabular}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Percent and percentage points. OC and YC: raw means of the older cohort at 22 (2016) and the younger cohort at 22 (2023). OB: Oaxaca--Blinder predictive divergence (YC outcome minus the prediction from the OC model with the pre-specified age-15 covariates and baseline-site fixed effects; grade at 15 is not available for Peru's older cohort); DR: doubly robust estimate. 95\% CI: site-jackknife interval with $t(G-1)$ critical values, $G=20$ sites. $p$: wild cluster restricted bootstrap (Rademacher weights) for the pooled cohort contrast. Reweighting (DFL) estimates are in Fig.~\ref{fig:divergence}. Enrolment at 22 (OB, 95\% CI): """ + "; ".join(f"{c} {100 * float(GB[(c, 'enrolled')]['ob']):+.1f} {ci(*(100 * v for v in ci_list(GB[(c, 'enrolled')]['ob_ci_t'])))}" for c in countries) + r""".
+\item \emph{Notes:} Percent and percentage points. OC and YC: raw means of the older cohort at 22 (2016) and the younger cohort at 22 (2023). OB: Oaxaca--Blinder predictive divergence (YC outcome minus the prediction from the OC model with the pre-specified age-15 covariates and baseline-site fixed effects; grade at 15 is not available for Peru's older cohort); DR: doubly robust estimate. 95\% CI: site-jackknife interval with $t(G-1)$ critical values, $G=20$ sites. $p$: wild cluster restricted bootstrap (Rademacher weights) for the pooled cohort contrast. Reweighting (DFL) estimates of the NEET divergence: """ + "; ".join(f"{c} {100 * float(GB[(c, 'neet')]['dfl']):+.1f}" for c in countries) + r""". Enrolment at 22 (OB, 95\% CI): """ + "; ".join(f"{c} {100 * float(GB[(c, 'enrolled')]['ob']):+.1f} {ci(*(100 * v for v in ci_list(GB[(c, 'enrolled')]['ob_ci_t'])))}" for c in countries) + r""".
 \end{tablenotes}
 \end{threeparttable}
 \end{table*}

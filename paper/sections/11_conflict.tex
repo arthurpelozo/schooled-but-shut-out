@@ -6,9 +6,17 @@ Conflict is the shock most specific to Ethiopia in this period, and the most pla
 
 \subsection{No death-dose gradient in NEET}
 
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig5_conflict}
+\caption{Conflict exposure and the change in youth NEET. (a) $\log(1+\text{fatalities})$ recorded by ACLED between November 2020 and June 2024, by exposure unit (OCHA zones, pooled where boundaries changed); hatched zones are not analysed (no consistent exposure data or no DHS clusters in both rounds). No DHS cluster locations are shown. (b) Change in NEET at 15--24 between 2016 and 2024--25 by exposure unit (survey-weighted), against exposure; marker area is proportional to the unit's population share and the line is a population-weighted linear fit. The pre-specified estimate with fixed effects and controls is in Table~\ref{tab:conflict}, Panel A.}
+\label{fig:conflictmap}
+\end{figure*}
+
+
 I place each DHS cluster in an administrative zone using its coordinates and link zones to fatalities recorded by ACLED between November 2020 and June 2024 \citep{OCHA2026CODAB,ACLED2026Ethiopia}. Zones whose boundaries changed are pooled into 67 consistent exposure units. The zones of the former Southern region are excluded, because the conflict file records them with zero events in every month since 1997 although they were later split into new regions, which would have treated 122 of 796 clusters as conflict-free (Appendix~\ref{app:conflict}). The pre-specified design regresses each outcome on the interaction of the post-period with $\log(1 + \text{fatalities})$, with unit, round, age and schooling-band fixed effects, and clusters by exposure unit with wild bootstrap inference.
 
-Panel A of Table~\ref{tab:conflict} reports a precise null. Each log point of fatalities changes NEET at 15--24 by $+0.12$\pp\ (SE 0.47; $p=0.80$), so moving from the 25th to the 75th percentile of exposure changes NEET by between $-2.8$ and $+3.6$\pp\ at most. Work at 15--29 does not respond either ($+0.94$\pp, $p=0.42$), the placebo on 2011--2016 is flat, the schooled show no larger rise, and the result holds with region-by-round fixed effects, without Tigray, without clusters near zone borders and with alternative coding of the excluded zones. The national rise in men's NEET (Section~\ref{sec:external}) is not a local conflict effect. The design cannot rule out effects that operate nationally, through prices, demand or budgets, or local effects smaller than about 3.6\pp.
+Figure~\ref{fig:conflictmap} shows the raw data: exposure was concentrated in the north but reached most of the country, and the change in youth NEET across units is unrelated to it (a population-weighted slope of $-0.06$\pp per log point). Panel A of Table~\ref{tab:conflict} reports the pre-specified estimate, a precise null. Each log point of fatalities changes NEET at 15--24 by $+0.12$\pp\ (SE 0.47; $p=0.80$), so moving from the 25th to the 75th percentile of exposure changes NEET by between $-2.8$ and $+3.6$\pp\ at most. Work at 15--29 does not respond either ($+0.94$\pp, $p=0.42$), the placebo on 2011--2016 is flat, the schooled show no larger rise, and the result holds with region-by-round fixed effects, without Tigray, without clusters near zone borders and with alternative coding of the excluded zones. The national rise in men's NEET (Section~\ref{sec:external}) is not a local conflict effect. The design cannot rule out effects that operate nationally, through prices, demand or budgets, or local effects smaller than about 3.6\pp.
 
 \subsection{Why the null is narrow}
 
@@ -22,8 +30,8 @@ Third, deaths do not measure a siege. Fatality counts are a noisy and incomplete
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=\textwidth]{fig5_tigray}
-\caption{Tigray and the rest of Ethiopia, DHS 2011, 2016 and 2024--25. Panels (a) and (b): women aged 20--24; panel (c): years of schooling completed by children aged 8--14. The comparison group is all other zones in the analysis sample. The shaded band marks the 2020--22 war, which fell between the second and third surveys.}
+\includegraphics[width=\textwidth]{fig6_tigray}
+\caption{Tigray and the rest of Ethiopia, DHS 2011, 2016 and 2024--25. Panels (a) and (b): women aged 20--24; panel (c): years of schooling completed by children aged 8--14. The comparison group is all other zones in the analysis sample. Bars are 95\% confidence intervals from survey-design (linearised) standard errors. The dotted line marks the 2020--22 war, which fell between the second and third surveys.}
 \label{fig:tigray}
 \end{figure*}
 
