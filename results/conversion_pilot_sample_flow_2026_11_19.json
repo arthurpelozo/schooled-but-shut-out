@@ -1,0 +1,52 @@
+{
+ "seed": 20261119,
+ "bootstrap_reps": 999,
+ "prep_vector": [
+  "math_z",
+  "enrol15",
+  "grade15",
+  "wi15",
+  "female",
+  "urban15",
+  "caredu_hi"
+ ],
+ "flow": {
+  "Ethiopia": {
+   "linked_oc": 810,
+   "linked_yc": 1506,
+   "complete_prep_oc": 698,
+   "complete_prep_yc": 1371,
+   "sites": 21,
+   "dropped_missing_site": 4,
+   "math_missing_share": {
+    "0": 0.046,
+    "1": 0.076
+   }
+  },
+  "India": {
+   "linked_oc": 919,
+   "linked_yc": 1816,
+   "complete_prep_oc": 829,
+   "complete_prep_yc": 1800,
+   "sites": 21,
+   "dropped_missing_site": 0,
+   "math_missing_share": {
+    "0": 0.054,
+    "1": 0.0
+   }
+  },
+  "Peru": {
+   "linked_oc": 599,
+   "linked_yc": 1663,
+   "complete_prep_oc": 584,
+   "complete_prep_yc": 1609,
+   "sites": 22,
+   "dropped_missing_site": 0,
+   "math_missing_share": {
+    "0": 0.01,
+    "1": 0.007
+   }
+  }
+ },
+ "status": "EXPLORATORY pilot; aggregates only"
+}

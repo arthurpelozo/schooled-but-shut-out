@@ -1,0 +1,955 @@
+{
+ "prespecified_in_docstring": true,
+ "I2_replication_2013_EPR_20_24": {
+  "report_pct": 77.55965589520724,
+  "ilostat_pct": 77.56,
+  "diff_pp": -0.0003441047927594809,
+  "unemployment_report_relaxed_pct": 9.1,
+  "unemployment_ilostat_strict_pct": 5.0
+ },
+ "I3_EPR_LFPR_by_education": {
+  "all_15-24": {
+   "by_education": {
+    "less_than_basic": {
+     "EPR": [
+      84.339,
+      61.638
+     ],
+     "LFPR": [
+      85.563,
+      64.293
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      1.4305248764068579,
+      4.12953198637489
+     ],
+     "pop_share_pct": [
+      25.15435325925366,
+      17.973813831500156
+     ]
+    },
+    "basic": {
+     "EPR": [
+      69.254,
+      50.627
+     ],
+     "LFPR": [
+      71.774,
+      53.208
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      3.5110207038760444,
+      4.850774319651174
+     ],
+     "pop_share_pct": [
+      68.71603107167945,
+      71.73104818461722
+     ]
+    },
+    "intermediate": {
+     "EPR": [
+      53.84,
+      31.846
+     ],
+     "LFPR": [
+      63.464,
+      36.243
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      15.164502710197903,
+      12.131997903043356
+     ],
+     "pop_share_pct": [
+      5.499086271864449,
+      8.00074943636561
+     ]
+    },
+    "advanced": {
+     "EPR": [
+      68.883,
+      53.3
+     ],
+     "LFPR": [
+      83.072,
+      86.264
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      17.080364021571658,
+      38.21292775665399
+     ],
+     "pop_share_pct": [
+      0.6305293972024321,
+      2.2943885475170207
+     ]
+    }
+   },
+   "EPR_total": [
+    72.251,
+    50.769
+   ],
+   "POSTHOC_PH1_UR_total_implied": [
+    3.5315637684255496,
+    6.392433070285419
+   ],
+   "shift_share_EPR_change_pp": {
+    "within_education": -19.68827324666808,
+    "composition": -1.3454876252637356,
+    "sum": -21.033760871931815
+   },
+   "POSTHOC_PH2_post_basic_pooled": {
+    "EPR": [
+     55.38741410134122,
+     36.62726781549617
+    ],
+    "LFPR": [
+     65.48099765333367,
+     47.390748550337186
+    ],
+    "UR_implied": [
+     15.414523165070593,
+     22.71219819076784
+    ],
+    "pop_share_pct": [
+     6.129615669066881,
+     10.29513798388263
+    ]
+   }
+  },
+  "all_25-34": {
+   "by_education": {
+    "less_than_basic": {
+     "EPR": [
+      87.487,
+      71.117
+     ],
+     "LFPR": [
+      88.409,
+      72.675
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      1.0428802497483458,
+      2.1437908496731883
+     ],
+     "pop_share_pct": [
+      52.303668987422334,
+      39.905320965792725
+     ]
+    },
+    "basic": {
+     "EPR": [
+      85.239,
+      76.745
+     ],
+     "LFPR": [
+      88.609,
+      80.965
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      3.8032254059971238,
+      5.2121286975853724
+     ],
+     "pop_share_pct": [
+      36.10044119018877,
+      45.0954127745539
+     ]
+    },
+    "intermediate": {
+     "EPR": [
+      83.543,
+      68.803
+     ],
+     "LFPR": [
+      90.047,
+      76.34
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      7.222894710540039,
+      9.872936861409487
+     ],
+     "pop_share_pct": [
+      9.368240096426778,
+      4.791117315378171
+     ]
+    },
+    "advanced": {
+     "EPR": [
+      92.215,
+      86.017
+     ],
+     "LFPR": [
+      95.809,
+      93.898
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      3.7512133515640422,
+      8.393150013844808
+     ],
+     "pop_share_pct": [
+      2.2276497259621197,
+      10.2081489442752
+     ]
+    }
+   },
+   "EPR_total": [
+    86.559,
+    75.077
+   ],
+   "POSTHOC_PH1_UR_total_implied": [
+    2.6551956815114797,
+    4.69559256626384
+   ],
+   "shift_share_EPR_change_pp": {
+    "within_education": -12.42462378759395,
+    "composition": 1.0784393848800313,
+    "sum": -11.346184402713918
+   },
+   "POSTHOC_PH2_post_basic_pooled": {
+    "EPR": [
+     85.20895049792942,
+     80.51844480141885
+    ],
+    "LFPR": [
+     91.1539195997543,
+     88.2895631360121
+    ],
+    "UR_implied": [
+     6.521901776608741,
+     8.801853875550014
+    ],
+    "pop_share_pct": [
+     11.595889822388896,
+     14.999266259653371
+    ]
+   }
+  },
+  "men_15-24": {
+   "by_education": {
+    "less_than_basic": {
+     "EPR": [
+      91.866,
+      74.103
+     ],
+     "LFPR": [
+      92.813,
+      76.702
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      1.0203312036029422,
+      3.3884383718807864
+     ],
+     "pop_share_pct": [
+      19.24831116857793,
+      13.274157028502481
+     ]
+    },
+    "basic": {
+     "EPR": [
+      74.692,
+      56.277
+     ],
+     "LFPR": [
+      76.481,
+      58.359
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      2.3391430551378822,
+      3.567573124967871
+     ],
+     "pop_share_pct": [
+      74.78467994404113,
+      77.18479616386351
+     ]
+    },
+    "intermediate": {
+     "EPR": [
+      55.299,
+      33.529
+     ],
+     "LFPR": [
+      64.454,
+      36.597
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      14.20392838303285,
+      8.383200808809455
+     ],
+     "pop_share_pct": [
+      5.264473780977546,
+      7.969223631159965
+     ]
+    },
+    "advanced": {
+     "EPR": [
+      71.051,
+      55.093
+     ],
+     "LFPR": [
+      86.734,
+      87.674
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      18.08172112435722,
+      37.16153021420262
+     ],
+     "pop_share_pct": [
+      0.7025351064033819,
+      1.571823176474051
+     ]
+    }
+   },
+   "EPR_total": [
+    77.001,
+    56.442
+   ],
+   "POSTHOC_PH1_UR_total_implied": [
+    2.6486800849600423,
+    4.645898094337076
+   ],
+   "shift_share_EPR_change_pp": {
+    "within_education": -18.503031536260966,
+    "composition": -1.6363528663863345,
+    "sum": -20.139384402647302
+   },
+   "POSTHOC_PH2_post_basic_pooled": {
+    "EPR": [
+     57.15358631031525,
+     37.08152370739513
+    ],
+    "LFPR": [
+     67.07717058112135,
+     45.01159160650255
+    ],
+    "UR_implied": [
+     14.794279759914419,
+     17.617834908912243
+    ],
+    "pop_share_pct": [
+     5.967008887380929,
+     9.541046807634016
+    ]
+   }
+  },
+  "men_25-34": {
+   "by_education": {
+    "less_than_basic": {
+     "EPR": [
+      96.41,
+      88.299
+     ],
+     "LFPR": [
+      97.086,
+      90.177
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      0.6962898873164036,
+      2.0825709438105022
+     ],
+     "pop_share_pct": [
+      36.670176804424884,
+      25.91108651959404
+     ]
+    },
+    "basic": {
+     "EPR": [
+      93.281,
+      90.67
+     ],
+     "LFPR": [
+      95.418,
+      93.781
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      2.2396193590307867,
+      3.31730307844873
+     ],
+     "pop_share_pct": [
+      48.28805399215839,
+      55.15357681144055
+     ]
+    },
+    "intermediate": {
+     "EPR": [
+      89.178,
+      77.9
+     ],
+     "LFPR": [
+      94.418,
+      83.593
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      5.549789235103486,
+      6.810378859473875
+     ],
+     "pop_share_pct": [
+      11.590190307163812,
+      6.089398158381465
+     ]
+    },
+    "advanced": {
+     "EPR": [
+      93.734,
+      90.8
+     ],
+     "LFPR": [
+      97.361,
+      97.413
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      3.725310956132344,
+      6.788621641875315
+     ],
+     "pop_share_pct": [
+      3.451578896252912,
+      12.84593851058395
+     ]
+    }
+   },
+   "EPR_total": [
+    94.049,
+    89.134
+   ],
+   "POSTHOC_PH1_UR_total_implied": [
+    2.0608572499687616,
+    3.730505033049636
+   ],
+   "shift_share_EPR_change_pp": {
+    "within_education": -5.124450198176964,
+    "composition": 0.4506819357283014,
+    "sum": -4.673768262448663
+   },
+   "POSTHOC_PH2_post_basic_pooled": {
+    "EPR": [
+     90.22344839364747,
+     86.65150041869244
+    ],
+    "LFPR": [
+     95.09331927623015,
+     92.9686384330488
+    ],
+    "UR_implied": [
+     5.121149329572261,
+     6.794912909158757
+    ],
+    "pop_share_pct": [
+     15.041769203416724,
+     18.935336668965416
+    ]
+   }
+  },
+  "women_15-24": {
+   "by_education": {
+    "less_than_basic": {
+     "EPR": [
+      79.842,
+      54.611
+     ],
+     "LFPR": [
+      81.232,
+      57.299
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      1.7111483159346075,
+      4.691181346969408
+     ],
+     "pop_share_pct": [
+      30.800294881790734,
+      22.455109216727916
+     ]
+    },
+    "basic": {
+     "EPR": [
+      63.075,
+      44.376
+     ],
+     "LFPR": [
+      66.425,
+      47.508
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      5.043281896876173,
+      6.592573882293518
+     ],
+     "pop_share_pct": [
+      62.91464454253026,
+      66.53071188485879
+     ]
+    },
+    "intermediate": {
+     "EPR": [
+      52.557,
+      30.253
+     ],
+     "LFPR": [
+      62.594,
+      35.908
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      16.03508323481484,
+      15.748579703687204
+     ],
+     "pop_share_pct": [
+      5.723365899682946,
+      8.030799414336265
+     ]
+    },
+    "advanced": {
+     "EPR": [
+      66.292,
+      52.398
+     ],
+     "LFPR": [
+      78.693,
+      85.555
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      15.75870789015541,
+      38.755186721991706
+     ],
+     "pop_share_pct": [
+      0.5616946759960604,
+      2.9833794840770347
+     ]
+    }
+   },
+   "EPR_total": [
+    67.671,
+    45.329
+   ],
+   "POSTHOC_PH1_UR_total_implied": [
+    4.482899769926729,
+    8.396653463745862
+   ],
+   "shift_share_EPR_change_pp": {
+    "within_education": -20.601069920947065,
+    "composition": -1.2748842850228848,
+    "sum": -21.87595420596995
+   },
+   "POSTHOC_PH2_post_basic_pooled": {
+    "EPR": [
+     53.78449435457469,
+     36.25135351179955
+    ],
+    "LFPR": [
+     64.03276458786297,
+     49.355742461066264
+    ],
+    "UR_implied": [
+     16.00472867171938,
+     26.550890121051197
+    ],
+    "pop_share_pct": [
+     6.285060575679006,
+     11.014178898413299
+    ]
+   }
+  },
+  "women_25-34": {
+   "by_education": {
+    "less_than_basic": {
+     "EPR": [
+      83.11,
+      63.783
+     ],
+     "LFPR": [
+      84.153,
+      65.205
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      1.2394091713902156,
+      2.1808143547273895
+     ],
+     "pop_share_pct": [
+      66.13228785374741,
+      51.85924773491909
+     ]
+    },
+    "basic": {
+     "EPR": [
+      71.672,
+      58.774
+     ],
+     "LFPR": [
+      77.122,
+      64.424
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      7.066725447991495,
+      8.7700235936918
+     ],
+     "pop_share_pct": [
+      25.319891189019415,
+      36.503678414844984
+     ]
+    },
+    "intermediate": {
+     "EPR": [
+      75.74,
+      55.952
+     ],
+     "LFPR": [
+      83.994,
+      66.094
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      9.826892397075992,
+      15.3448119345175
+     ],
+     "pop_share_pct": [
+      7.4027977294211915,
+      3.682134499471971
+     ]
+    },
+    "advanced": {
+     "EPR": [
+      88.165,
+      79.42
+     ],
+     "LFPR": [
+      91.671,
+      89.051
+     ],
+     "POSTHOC_PH1_UR_implied": [
+      3.824546475984769,
+      10.815150868603386
+     ],
+     "pop_share_pct": [
+      1.1450232278119925,
+      7.954939350763958
+     ]
+    }
+   },
+   "EPR_total": [
+    79.801,
+    62.938
+   ],
+   "POSTHOC_PH1_UR_total_implied": [
+    3.2797217205812856,
+    5.850498885548028
+   ],
+   "shift_share_EPR_change_pp": {
+    "within_education": -16.88375310383892,
+    "composition": 0.06764418835713037,
+    "sum": -16.81610891548179
+   },
+   "POSTHOC_PH2_post_basic_pooled": {
+    "EPR": [
+     77.40439068819347,
+     71.99439339599479
+    ],
+    "LFPR": [
+     85.02237241957837,
+     81.78708101209529
+    ],
+    "UR_implied": [
+     8.959973139529431,
+     11.97339175688673
+    ],
+    "pop_share_pct": [
+     8.547820957233183,
+     11.637073850235929
+    ]
+   }
+  }
+ },
+ "I3_UR_15_24_all": {
+  "less_than_basic": [
+   1.43,
+   4.13
+  ],
+  "basic": [
+   3.51,
+   4.851
+  ],
+  "intermediate": [
+   15.165,
+   12.134
+  ],
+  "advanced": [
+   17.08,
+   38.213
+  ],
+  "total": [
+   3.532,
+   6.392
+  ]
+ },
+ "POSTHOC_PH1_check_implied_minus_published_UR_pp": {
+  "less_than_basic": [
+   0.001,
+   -0.0
+  ],
+  "basic": [
+   0.001,
+   -0.0
+  ],
+  "intermediate": [
+   -0.0,
+   -0.002
+  ],
+  "advanced": [
+   0.0,
+   -0.0
+  ],
+  "total": [
+   -0.0,
+   0.0
+  ]
+ },
+ "POSTHOC_PH3_national_vs_ilo": {
+  "2013": {
+   "national": {
+    "src": "NLFS 2013 key findings (on disk), aged 10+, June 2013",
+    "LFPR": 79.8,
+    "EPR": 76.2,
+    "UR": {
+     "all": 4.5,
+     "men": 2.7,
+     "women": 6.5
+    }
+   },
+   "ilo_15plus": {
+    "UR": {
+     "all": 2.251,
+     "men": 1.651,
+     "women": 2.943
+    },
+    "EPR": 79.409,
+    "LFPR_implied": 81.23765972030405
+   },
+   "ratio_national_to_ilo_UR": {
+    "all": 1.9991115059973346,
+    "men": 1.635372501514234,
+    "women": 2.2086306489976213
+   }
+  },
+  "2021": {
+   "national": {
+    "src": "ENA 17 Aug 2021 (LFPR about 65, UR 8.0; Jan-Feb 2021; Tigray excluded); sex split from a key-findings copy via search; age base not stated",
+    "LFPR": 65.0,
+    "EPR": null,
+    "UR": {
+     "all": 8.0,
+     "men": 5.0,
+     "women": 11.7
+    }
+   },
+   "ilo_15plus": {
+    "UR": {
+     "all": 3.935,
+     "men": 2.933,
+     "women": 5.274
+    },
+    "EPR": 65.567,
+    "LFPR_implied": 68.25274553687606
+   },
+   "ratio_national_to_ilo_UR": {
+    "all": 2.0330368487928845,
+    "men": 1.7047391749062395,
+    "women": 2.2184300341296925
+   }
+  }
+ },
+ "POSTHOC_PH3_note": "A ratio check cannot detect a change shared by both series (#57). #58: there is no definition break; ILOSTAT 2021 reproduces the national report exactly, so the ratio stability simply reflects the same data",
+ "POSTHOC_PH4_definitions_and_urban": {
+  "definition_2013": "economic activity includes production of certain products for own consumption (statistical report p. 47; ICLS-13)",
+  "definition_2021": "13th ICLS concept, own-consumption production counted (statistical report pp. 40-41; questionnaire col. 301; 41% of employed are subsistence farmers). [#57 had cited the key-findings glossary 'for pay or profit' line; retracted in #58]",
+  "urban": {
+   "LFPR": [
+    66.5,
+    61.8
+   ],
+   "UR_relaxed": [
+    16.5,
+    17.9
+   ],
+   "EPR": [
+    55.527499999999996,
+    50.7
+   ],
+   "EPR_series_2016_2018_2020_2021": [
+    52.6,
+    50.1,
+    49.7,
+    50.7
+   ],
+   "youth_15_29_UR": [
+    21.6,
+    23.1
+   ]
+  },
+  "addis_ababa": {
+   "LFPR": [
+    62.8,
+    61.8
+   ],
+   "EPR": [
+    47.6,
+    48.1
+   ],
+   "UR_relaxed": [
+    24.2,
+    22.1
+   ]
+  },
+  "national_10plus": {
+   "LFPR": [
+    79.8,
+    64.7
+   ],
+   "EPR": [
+    76.2,
+    59.5
+   ],
+   "UR_relaxed": [
+    4.5,
+    8.0
+   ]
+  },
+  "rural_youth_15_29_UR_relaxed": [
+   3.1,
+   12.0
+  ],
+  "change_pp": {
+   "urban_EPR": -4.8274999999999935,
+   "addis_EPR": 0.5,
+   "national_EPR": -16.700000000000003
+  }
+ },
+ "POSTHOC_PH5_youth_20_24_decomposition": {
+  "age": "20-24",
+  "share_of_population_pct": {
+   "employed": [
+    77.55965589520724,
+    59.87067844561954
+   ],
+   "unemployed_relaxed": [
+    7.767852203364826,
+    10.051329335214183
+   ],
+   "inactive": [
+    14.67249190142793,
+    30.07799221916628
+   ],
+   "inactive_student": [
+    7.908473134869654,
+    15.854315578216818
+   ],
+   "inactive_home_maker": [
+    2.670393526059883,
+    8.633297345007211
+   ],
+   "inactive_pregnancy": [
+    2.318253720425613,
+    3.89215060457761
+   ]
+  },
+  "NEET_reconstructed_pct": [
+   14.531870969923101,
+   24.275005976163644
+  ],
+  "NEET_ilostat_pct": [
+   13.9,
+   23.6
+  ],
+  "note": "NEET reconstruction assumes no unemployed person is a student; 2013 reason counts are rebuilt from published percentages"
+ },
+ "POSTHOC_PH6_indirect_season_check": {
+  "source": "2021 LMS key findings, annex Summary Table 1A (aged 10+; 2021 excludes Tigray)",
+  "months": [
+   "Mar 1999",
+   "Mar 2005",
+   "Jun 2013",
+   "Feb 2021"
+  ],
+  "LFPR": [
+   75.1,
+   80.7,
+   79.8,
+   64.7
+  ],
+  "EPR": [
+   69.1,
+   76.6,
+   76.2,
+   59.5
+  ],
+  "UR_relaxed": [
+   8.0,
+   5.0,
+   4.5,
+   8.0
+  ],
+  "Amhara_EPR": [
+   69.8,
+   80.5,
+   80.4,
+   62.9
+  ],
+  "Oromia_EPR": [
+   71.6,
+   77.5,
+   79.4,
+   60.4
+  ],
+  "EPR_change_pp": {
+   "Mar2005_to_Jun2013": -0.3999999999999915,
+   "Jun2013_to_Feb2021": -16.700000000000003
+  },
+  "reading": "Slack-season (Mar 2005) and peak-season (Jun 2013) national rates were nearly identical, so slack-season measurement alone did not produce low rates before. Indirect evidence only, not a bound: 2005-2013 trends (enrolment, structural change) could offset a season effect, and February is not March."
+ },
+ "POSTHOC_PH5_urban_rural_UR_relaxed_by_age": {
+  "source": "2013 SR Summary Table 6.1 p. 93; 2021 SR Table 6.1",
+  "urban": {
+   "15-19": [
+    23.1,
+    21.1
+   ],
+   "20-24": [
+    25.8,
+    28.9
+   ],
+   "25-29": [
+    17.2,
+    19.9
+   ],
+   "30-34": [
+    13.9,
+    15.4
+   ],
+   "all": [
+    16.5,
+    17.9
+   ]
+  },
+  "rural": {
+   "15-19": [
+    3.1,
+    7.1
+   ],
+   "20-24": [
+    4.0,
+    9.2
+   ],
+   "25-29": [
+    2.1,
+    8.2
+   ],
+   "30-34": [
+    1.6,
+    4.2
+   ],
+   "35-39": [
+    1.2,
+    4.0
+   ],
+   "45-49": [
+    1.0,
+    3.1
+   ],
+   "all": [
+    2.0,
+    5.2
+   ]
+  }
+ }
+}

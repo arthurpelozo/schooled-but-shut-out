@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and the datasets listed in paper/references.bib."
+type: software
+title: "Schooled but Shut Out: Labour Demand, Exam Gates and the School-to-Work Transition in Ethiopia (research repository)"
+authors:
+  - family-names: Pelozo
+    given-names: Arthur
+version: 0.1.0
+date-released: 2026-11-23
+license: MIT

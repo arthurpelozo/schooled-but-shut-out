@@ -1,0 +1,94 @@
+{
+  "n": 1925,
+  "beta_medium": 0.076726,
+  "r2_medium": 0.077181,
+  "package_version": "0.3.0",
+  "dmp_breakdown": [
+    {
+      "cbar": 0,
+      "rxbar_breakdown": 0.432016
+    },
+    {
+      "cbar": 0.1,
+      "rxbar_breakdown": 0.416125
+    },
+    {
+      "cbar": 0.2,
+      "rxbar_breakdown": 0.405193
+    },
+    {
+      "cbar": 0.3,
+      "rxbar_breakdown": 0.398707
+    },
+    {
+      "cbar": 0.4,
+      "rxbar_breakdown": 0.396589
+    },
+    {
+      "cbar": 0.5,
+      "rxbar_breakdown": 0.396589
+    },
+    {
+      "cbar": 0.6,
+      "rxbar_breakdown": 0.396589
+    },
+    {
+      "cbar": 0.7,
+      "rxbar_breakdown": 0.396589
+    },
+    {
+      "cbar": 0.8,
+      "rxbar_breakdown": 0.396589
+    },
+    {
+      "cbar": 0.9,
+      "rxbar_breakdown": 0.396589
+    },
+    {
+      "cbar": 1,
+      "rxbar_breakdown": 0.396589
+    }
+  ],
+  "oster_explain_away_delta_r2long_1.3": [
+    {
+      "index": 0,
+      "delta": 11.595606
+    }
+  ],
+  "oster_sign_change_breakdown_r2long_1.3": [
+    {
+      "index": 0,
+      "delta": 1
+    }
+  ],
+  "POSTHOC_breakdown_frontier_cbar1": [
+    {
+      "rxbar": 0.25
+    },
+    {
+      "rxbar": 0.4,
+      "rybar_breakdown": 1.676461
+    },
+    {
+      "rxbar": 0.5,
+      "rybar_breakdown": 1.070393
+    },
+    {
+      "rxbar": 0.75,
+      "rybar_breakdown": 0.942515
+    },
+    {
+      "rxbar": 1,
+      "rybar_breakdown": 0.62291
+    },
+    {
+      "rxbar": 1.5,
+      "rybar_breakdown": 0.46609
+    },
+    {
+      "rxbar": 2,
+      "rybar_breakdown": 0.462827
+    }
+  ],
+  "POSTHOC_label": "Breakdown frontier (direction = rybar, cbar = 1), added after seeing rxbar* = 0.40"
+}

@@ -1,0 +1,67 @@
+{
+ "Ethiopia": {
+  "all": {
+   "NEET19_2013": 3.8,
+   "NEET22_2016": 7.0,
+   "change_19_to_22": 3.2,
+   "n_panel": 785
+  },
+  "female": {
+   "NEET19_2013": 6.0,
+   "NEET22_2016": 12.6,
+   "change_19_to_22": 6.6,
+   "n_panel": 366
+  },
+  "male": {
+   "NEET19_2013": 1.9,
+   "NEET22_2016": 2.1,
+   "change_19_to_22": 0.2,
+   "n_panel": 419
+  }
+ },
+ "India": {
+  "all": {
+   "NEET19_2013": 11.1,
+   "NEET22_2016": 21.5,
+   "change_19_to_22": 10.3,
+   "n_panel": 918
+  },
+  "female": {
+   "NEET19_2013": 19.1,
+   "NEET22_2016": 34.3,
+   "change_19_to_22": 15.3,
+   "n_panel": 472
+  },
+  "male": {
+   "NEET19_2013": 2.7,
+   "NEET22_2016": 7.8,
+   "change_19_to_22": 5.2,
+   "n_panel": 446
+  }
+ },
+ "Peru": {
+  "all": {
+   "NEET19_2013": 9.7,
+   "NEET22_2016": 7.6,
+   "change_19_to_22": -2.1,
+   "n_panel": 569
+  },
+  "female": {
+   "NEET19_2013": 14.3,
+   "NEET22_2016": 14.3,
+   "change_19_to_22": 0.0,
+   "n_panel": 273
+  },
+  "male": {
+   "NEET19_2013": 5.4,
+   "NEET22_2016": 1.4,
+   "change_19_to_22": -4.1,
+   "n_panel": 296
+  }
+ },
+ "Ethiopia_minus_IN_PE_age_profile_19_22": {
+  "all": -0.9,
+  "female": -1.1,
+  "male": -0.4
+ }
+}

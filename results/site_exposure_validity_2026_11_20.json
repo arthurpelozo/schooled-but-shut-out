@@ -1,0 +1,403 @@
+{
+ "prespecified_in_docstring": true,
+ "seed": 20261120,
+ "R_perm": 99999,
+ "X1_Ethiopia": {
+  "stayers_only": {
+   "G": 19,
+   "n_oc_per_site_min": 2,
+   "exposure_site_mean_pct": {
+    "job": 34.9343803920463,
+    "food": 81.3778212299831,
+    "conf": 31.317204146904253
+   },
+   "d_s_on_job": {
+    "slope_pp_per_10pp": 0.8074439999445922,
+    "se": 0.5054357026604264,
+    "p_hc2_t": 0.12856954246170418,
+    "p_ri": 0.271,
+    "slope_partial_urban": 1.0654767452754041,
+    "p_hc2_partial_urban": 0.11784239684292762
+   },
+   "STE_s_on_job": {
+    "slope_pp_per_10pp": 1.438269682546375,
+    "se": 0.5128919294489219,
+    "p_hc2_t": 0.012196189409418494,
+    "p_ri": 0.01151,
+    "slope_partial_urban": 1.2697332602433964,
+    "p_hc2_partial_urban": 0.009918955102200682
+   },
+   "d_s_on_food": {
+    "slope_pp_per_10pp": -0.7141270875589089,
+    "se": 1.2361426556550932,
+    "p_hc2_t": 0.5710359050273381,
+    "p_ri": 0.6083,
+    "slope_partial_urban": -0.48552898590511684,
+    "p_hc2_partial_urban": 0.7437476224466407
+   },
+   "STE_s_on_food": {
+    "slope_pp_per_10pp": 0.8026992666803965,
+    "se": 1.1839601325432871,
+    "p_hc2_t": 0.5069093101057526,
+    "p_ri": 0.48313,
+    "slope_partial_urban": 0.25762124026370026,
+    "p_hc2_partial_urban": 0.8159950147077983
+   },
+   "d_s_on_conf": {
+    "slope_pp_per_10pp": 0.8868318752732126,
+    "se": 0.47564862103027733,
+    "p_hc2_t": 0.0796169911848781,
+    "p_ri": 0.14504,
+    "slope_partial_urban": 0.8988998250704676,
+    "p_hc2_partial_urban": 0.07623117177432523
+   },
+   "STE_s_on_conf": {
+    "slope_pp_per_10pp": 0.9377817698216715,
+    "se": 0.4435929652815247,
+    "p_hc2_t": 0.04959016215455258,
+    "p_ri": 0.0599,
+    "slope_partial_urban": 0.9159063142244994,
+    "p_hc2_partial_urban": 0.024290534115413622
+   }
+  },
+  "all_oc": {
+   "G": 20,
+   "n_oc_per_site_min": 11,
+   "exposure_site_mean_pct": {
+    "job": 38.034309735714544,
+    "food": 84.38711686276783,
+    "conf": 30.113849378416113
+   },
+   "d_s_on_job": {
+    "slope_pp_per_10pp": 1.1044070907972288,
+    "se": 0.5720327941812652,
+    "p_hc2_t": 0.06943068324725941,
+    "p_ri": null,
+    "slope_partial_urban": 1.1622384180902614,
+    "p_hc2_partial_urban": 0.09710875507304863
+   },
+   "STE_s_on_job": {
+    "slope_pp_per_10pp": 1.3227914854818263,
+    "se": 0.5514205073674038,
+    "p_hc2_t": 0.027489998852609887,
+    "p_ri": null,
+    "slope_partial_urban": 1.2403060403283623,
+    "p_hc2_partial_urban": 0.018847664796157994
+   },
+   "d_s_on_food": {
+    "slope_pp_per_10pp": -0.4170513874166768,
+    "se": 1.7493063761683498,
+    "p_hc2_t": 0.8142564862157989,
+    "p_ri": null,
+    "slope_partial_urban": -0.03872020611415509,
+    "p_hc2_partial_urban": 0.9843260638011686
+   },
+   "STE_s_on_food": {
+    "slope_pp_per_10pp": 1.1567944379489707,
+    "se": 1.901304188507237,
+    "p_hc2_t": 0.550509191425722,
+    "p_ri": null,
+    "slope_partial_urban": 0.4271359185536097,
+    "p_hc2_partial_urban": 0.8137187235234988
+   },
+   "d_s_on_conf": {
+    "slope_pp_per_10pp": 0.9188109858868926,
+    "se": 0.4365027351481158,
+    "p_hc2_t": 0.04960801039759124,
+    "p_ri": null,
+    "slope_partial_urban": 0.9020738562541246,
+    "p_hc2_partial_urban": 0.06385783290156649
+   },
+   "STE_s_on_conf": {
+    "slope_pp_per_10pp": 0.9256265423155224,
+    "se": 0.41324625199157233,
+    "p_hc2_t": 0.03795756638397097,
+    "p_ri": null,
+    "slope_partial_urban": 0.9658871326657101,
+    "p_hc2_partial_urban": 0.01793797182772676
+   }
+  },
+  "reliability_corr_YC_vs_OC_site_exposure": {
+   "job": 0.8968917608793209,
+   "food": 0.6607191570508799
+  },
+  "holm_ri_d_s": {
+   "job": 0.542,
+   "conf": 0.43512,
+   "food": 0.6083
+  }
+ },
+ "X1_India": {
+  "stayers_only": {
+   "G": 20,
+   "n_oc_per_site_min": 15,
+   "exposure_site_mean_pct": {
+    "job": 6.382288404027533,
+    "food": 50.25982301451408
+   },
+   "d_s_on_job": {
+    "slope_pp_per_10pp": -3.2674904235527538,
+    "se": 2.1465525166276054,
+    "p_hc2_t": 0.14533226820398465,
+    "p_ri": 0.10312,
+    "slope_partial_urban": -1.726898245491632,
+    "p_hc2_partial_urban": 0.502396430603334
+   },
+   "STE_s_on_job": {
+    "slope_pp_per_10pp": -1.0540020719433518,
+    "se": 2.2001165100841127,
+    "p_hc2_t": 0.6376596347528973,
+    "p_ri": 0.6301,
+    "slope_partial_urban": -3.947121565344986,
+    "p_hc2_partial_urban": 0.08711452922468783
+   },
+   "d_s_on_food": {
+    "slope_pp_per_10pp": -0.6369064126221109,
+    "se": 0.4424759948059378,
+    "p_hc2_t": 0.16719763589840833,
+    "p_ri": 0.27006,
+    "slope_partial_urban": -0.7068674866410452,
+    "p_hc2_partial_urban": 0.15814320897867656
+   },
+   "STE_s_on_food": {
+    "slope_pp_per_10pp": -1.1227032321825363,
+    "se": 0.7192666078526417,
+    "p_hc2_t": 0.13595670478867736,
+    "p_ri": 0.05522,
+    "slope_partial_urban": -1.0628595539305683,
+    "p_hc2_partial_urban": 0.1017677845012381
+   }
+  },
+  "all_oc": {
+   "G": 20,
+   "n_oc_per_site_min": 29,
+   "exposure_site_mean_pct": {
+    "job": 7.28336154477289,
+    "food": 48.031034316295205
+   },
+   "d_s_on_job": {
+    "slope_pp_per_10pp": -2.7160491291845723,
+    "se": 1.7630421874384077,
+    "p_hc2_t": 0.1408229645221495,
+    "p_ri": null,
+    "slope_partial_urban": -1.3373270055605695,
+    "p_hc2_partial_urban": 0.5568413672621855
+   },
+   "STE_s_on_job": {
+    "slope_pp_per_10pp": -1.5807070708544089,
+    "se": 2.407071531632644,
+    "p_hc2_t": 0.519686626418701,
+    "p_ri": null,
+    "slope_partial_urban": -3.5166872218865652,
+    "p_hc2_partial_urban": 0.08148485519140583
+   },
+   "d_s_on_food": {
+    "slope_pp_per_10pp": -0.6609756837428008,
+    "se": 0.5033782778293823,
+    "p_hc2_t": 0.20565042578746773,
+    "p_ri": null,
+    "slope_partial_urban": -0.7872121662861389,
+    "p_hc2_partial_urban": 0.15118429147672702
+   },
+   "STE_s_on_food": {
+    "slope_pp_per_10pp": -1.1825959029008972,
+    "se": 0.6881076449678563,
+    "p_hc2_t": 0.10283491453345311,
+    "p_ri": null,
+    "slope_partial_urban": -1.0826567294436646,
+    "p_hc2_partial_urban": 0.08902832623147008
+   }
+  },
+  "reliability_corr_YC_vs_OC_site_exposure": {
+   "job": 0.7991828586043778,
+   "food": 0.9150591527976696
+  }
+ },
+ "X1_Peru": {
+  "stayers_only": {
+   "G": 19,
+   "n_oc_per_site_min": 4,
+   "exposure_site_mean_pct": {
+    "job": 40.095995958064925,
+    "food": 57.09125266747773
+   },
+   "d_s_on_job": {
+    "slope_pp_per_10pp": -0.22656578100438948,
+    "se": 1.1980485534684557,
+    "p_hc2_t": 0.85224416156151,
+    "p_ri": 0.78339,
+    "slope_partial_urban": 0.20352289888256922,
+    "p_hc2_partial_urban": 0.8835420982566495
+   },
+   "STE_s_on_job": {
+    "slope_pp_per_10pp": -0.21874109002290304,
+    "se": 0.3282050284121506,
+    "p_hc2_t": 0.5140503586225673,
+    "p_ri": 0.56106,
+    "slope_partial_urban": -0.012421824422398395,
+    "p_hc2_partial_urban": 0.9684146143709027
+   },
+   "d_s_on_food": {
+    "slope_pp_per_10pp": -0.27108838665081386,
+    "se": 1.0275521555824296,
+    "p_hc2_t": 0.795090327121708,
+    "p_ri": 0.76876,
+    "slope_partial_urban": -0.16300254446543536,
+    "p_hc2_partial_urban": 0.8814121937337672
+   },
+   "STE_s_on_food": {
+    "slope_pp_per_10pp": -0.06161701044500974,
+    "se": 0.5647983495608234,
+    "p_hc2_t": 0.9144040833225233,
+    "p_ri": 0.88736,
+    "slope_partial_urban": -0.0024407715598091873,
+    "p_hc2_partial_urban": 0.9962931864228695
+   }
+  },
+  "all_oc": {
+   "G": 20,
+   "n_oc_per_site_min": 13,
+   "exposure_site_mean_pct": {
+    "job": 39.84177871826474,
+    "food": 55.371188539031934
+   },
+   "d_s_on_job": {
+    "slope_pp_per_10pp": 0.3907216835474993,
+    "se": 1.3960402770349505,
+    "p_hc2_t": 0.7827616084765534,
+    "p_ri": null,
+    "slope_partial_urban": 0.6866426222981141,
+    "p_hc2_partial_urban": 0.6685985271955107
+   },
+   "STE_s_on_job": {
+    "slope_pp_per_10pp": -0.5214040071197114,
+    "se": 0.36765559686076305,
+    "p_hc2_t": 0.17321768780244512,
+    "p_ri": null,
+    "slope_partial_urban": -0.39053926773032893,
+    "p_hc2_partial_urban": 0.2630416861896974
+   },
+   "d_s_on_food": {
+    "slope_pp_per_10pp": 0.5641000819359783,
+    "se": 1.2320930407313664,
+    "p_hc2_t": 0.652546743768424,
+    "p_ri": null,
+    "slope_partial_urban": 0.344929625433817,
+    "p_hc2_partial_urban": 0.7903568361910931
+   },
+   "STE_s_on_food": {
+    "slope_pp_per_10pp": -0.030960630293939903,
+    "se": 0.7205087554257348,
+    "p_hc2_t": 0.9661981272934257,
+    "p_ri": null,
+    "slope_partial_urban": -0.17763159726574868,
+    "p_hc2_partial_urban": 0.8143015377636031
+   }
+  },
+  "reliability_corr_YC_vs_OC_site_exposure": {
+   "job": 0.5203934531981246,
+   "food": 0.02791810297259258
+  }
+ },
+ "X2_validity_Ethiopia": {
+  "a_criterion_validity_YC": {
+   "conf=0": {
+    "n": 888,
+    "NEET_pct": 12.162162162162163,
+    "NEET_would_have_worked_pct_of_all": 0.45045045045045046,
+    "worker_would_not_have_worked_pct_of_all": 25.225225225225223,
+    "would_study_no_work_pct": 49.0990990990991
+   },
+   "conf=1": {
+    "n": 307,
+    "NEET_pct": 21.49837133550489,
+    "NEET_would_have_worked_pct_of_all": 13.680781758957655,
+    "worker_would_not_have_worked_pct_of_all": 22.149837133550488,
+    "would_study_no_work_pct": 26.058631921824105
+   },
+   "job=0": {
+    "n": 852,
+    "NEET_pct": 12.55868544600939,
+    "NEET_would_have_worked_pct_of_all": 1.643192488262911,
+    "worker_would_not_have_worked_pct_of_all": 23.239436619718308,
+    "would_study_no_work_pct": 46.71361502347418
+   },
+   "job=1": {
+    "n": 343,
+    "NEET_pct": 19.533527696793,
+    "NEET_would_have_worked_pct_of_all": 9.329446064139942,
+    "worker_would_not_have_worked_pct_of_all": 27.405247813411076,
+    "would_study_no_work_pct": 34.40233236151604
+   },
+   "eduint=0": {
+    "n": 912,
+    "NEET_pct": 13.37719298245614,
+    "NEET_would_have_worked_pct_of_all": 1.644736842105263,
+    "worker_would_not_have_worked_pct_of_all": 24.671052631578945,
+    "would_study_no_work_pct": 47.03947368421053
+   },
+   "eduint=1": {
+    "n": 281,
+    "NEET_pct": 18.505338078291814,
+    "NEET_would_have_worked_pct_of_all": 11.032028469750891,
+    "worker_would_not_have_worked_pct_of_all": 23.843416370106763,
+    "would_study_no_work_pct": 30.96085409252669
+   }
+  },
+  "b_workers_who_would_not_have_worked": {
+   "yc_men": {
+    "workers_n": 553,
+    "workers_would_not_work_pct": 35.98553345388788,
+    "instead_pct": {
+     "study": 70.9,
+     "other": 12.6,
+     "care": 8.5,
+     "volunteer": 8.0
+    }
+   },
+   "yc_women": {
+    "workers_n": 336,
+    "workers_would_not_work_pct": 38.98809523809524,
+    "instead_pct": {
+     "study": 74.8,
+     "housewife": 9.2,
+     "care": 6.1,
+     "other": 6.1,
+     "volunteer": 3.8
+    }
+   },
+   "oc_men": {
+    "workers_n": 282,
+    "workers_would_not_work_pct": 29.78723404255319,
+    "instead_pct": {
+     "other": 34.5,
+     "study": 28.6,
+     "care": 22.6,
+     "volunteer": 13.1,
+     "housewife": 1.2
+    }
+   },
+   "oc_women": {
+    "workers_n": 158,
+    "workers_would_not_work_pct": 20.88607594936709,
+    "instead_pct": {
+     "housewife": 45.5,
+     "other": 21.2,
+     "care": 15.2,
+     "study": 15.2,
+     "volunteer": 3.0
+    }
+   }
+  },
+  "c_education_channel": {
+   "n_would_study_no_work": 516,
+   "eduint_conflict_pct": 16.86046511627907,
+   "currently_enrolled_pct": 59.883720930232556,
+   "actual_status_pct": {
+    "studying": 44.6,
+    "working": 41.5,
+    "NEET": 14.0
+   }
+  }
+ }
+}

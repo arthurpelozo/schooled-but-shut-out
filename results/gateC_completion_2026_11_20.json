@@ -1,0 +1,652 @@
+{
+ "C1_insurance_by_maths_tercile": [
+  {
+   "group": "high",
+   "n_yc": 420,
+   "E1_pp": 4.460783951136711,
+   "null_band_pp": [
+    -4.937007994285065,
+    6.531030757867737
+   ],
+   "outside_null": false
+  },
+  {
+   "group": "low",
+   "n_yc": 400,
+   "E1_pp": 9.704938127177765,
+   "null_band_pp": [
+    -6.315833556477219,
+    6.516151167102779
+   ],
+   "outside_null": true
+  },
+  {
+   "group": "mid",
+   "n_yc": 407,
+   "E1_pp": 9.672126242582037,
+   "null_band_pp": [
+    -5.921668794682594,
+    1.8525570005515573
+   ],
+   "outside_null": true
+  }
+ ],
+ "C1_insurance_by_grade15_band": [
+  {
+   "group": "0-4",
+   "n_yc": 280,
+   "E1_pp": 2.7645269223523052,
+   "null_band_pp": [
+    -5.675154451868957,
+    4.892314902569474
+   ],
+   "outside_null": false
+  },
+  {
+   "group": "5-6",
+   "n_yc": 328,
+   "E1_pp": 12.234488070635999,
+   "null_band_pp": [
+    -3.6925102665831497,
+    6.107526042650578
+   ],
+   "outside_null": true
+  },
+  {
+   "group": "7-8",
+   "n_yc": 522,
+   "E1_pp": 7.754770529848274,
+   "null_band_pp": [
+    -6.280036987621548,
+    4.737375621185674
+   ],
+   "outside_null": true
+  },
+  {
+   "group": "9+",
+   "n_yc": 97,
+   "E1_pp": 8.835979887333622,
+   "null_band_pp": [
+    -13.458316392159247,
+    14.244777068687847
+   ],
+   "outside_null": false
+  }
+ ],
+ "C1_trend_E1_on_maths_pct": {
+  "slope_pp_per_unit": -6.10648873694143,
+  "se_pp": 4.096706026337817,
+  "p_t": 0.15248565612474085
+ },
+ "C1_trend_E1_on_grade15": {
+  "slope_pp_per_unit": 0.7424053256431764,
+  "se_pp": 0.9207970247964637,
+  "p_t": 0.43006740573272517
+ },
+ "C2_E1_by_decile_of_P_tertiary": [
+  {
+   "group": "1",
+   "n_yc": 99,
+   "E1_pp": 8.552922677096966,
+   "null_band_pp": [
+    -6.955319550714907,
+    9.946678913681366
+   ],
+   "outside_null": false
+  },
+  {
+   "group": "2",
+   "n_yc": 101,
+   "E1_pp": -0.4485973210620672,
+   "null_band_pp": [
+    -8.688702991048812,
+    4.7741797480593915
+   ],
+   "outside_null": false
+  },
+  {
+   "group": "3",
+   "n_yc": 103,
+   "E1_pp": 8.468562779096011,
+   "null_band_pp": [
+    -6.93725627509744,
+    0.6816773031294238
+   ],
+   "outside_null": true
+  },
+  {
+   "group": "4",
+   "n_yc": 102,
+   "E1_pp": 6.600120439997481,
+   "null_band_pp": [
+    -8.048522779780354,
+    5.959746991498665
+   ],
+   "outside_null": true
+  },
+  {
+   "group": "5",
+   "n_yc": 97,
+   "E1_pp": 10.597951896710493,
+   "null_band_pp": [
+    -3.6125294730093334,
+    13.004868585453167
+   ],
+   "outside_null": false
+  },
+  {
+   "group": "6",
+   "n_yc": 124,
+   "E1_pp": 16.782115130818966,
+   "null_band_pp": [
+    -8.499005193286154,
+    3.744551049390025
+   ],
+   "outside_null": true
+  },
+  {
+   "group": "7",
+   "n_yc": 137,
+   "E1_pp": 17.663504865065935,
+   "null_band_pp": [
+    -3.8191886084580564,
+    13.580572611082719
+   ],
+   "outside_null": true
+  },
+  {
+   "group": "8",
+   "n_yc": 120,
+   "E1_pp": 8.06166834899307,
+   "null_band_pp": [
+    -8.948655800027689,
+    7.277358148915878
+   ],
+   "outside_null": true
+  },
+  {
+   "group": "9",
+   "n_yc": 141,
+   "E1_pp": 7.382451999243356,
+   "null_band_pp": [
+    -8.258193929051954,
+    8.673506349108347
+   ],
+   "outside_null": false
+  },
+  {
+   "group": "10",
+   "n_yc": 203,
+   "E1_pp": -0.9460841681848939,
+   "null_band_pp": [
+    -12.223262096922348,
+    7.020379308491707
+   ],
+   "outside_null": false
+  }
+ ],
+ "C2_trend_E1_on_P_tertiary": {
+  "slope_pp_per_unit": -4.896931516281121,
+  "se_pp": 7.1445009233961185,
+  "p_t": 0.5013613388959222
+ },
+ "C3_ITT_exam_timing": {
+  "ever_tert": {
+   "pre-reform (class<=2020)": {
+    "n": 619,
+    "resid_pp": -11.49588854725142,
+    "yc_mean": 0.4911147011308562
+   },
+   "reform-exposed (2021-22)": {
+    "n": 328,
+    "resid_pp": -22.142825169436954,
+    "yc_mean": 0.125
+   },
+   "too delayed (grade15<=4)": {
+    "n": 280,
+    "resid_pp": -3.3366748413129597,
+    "yc_mean": 0.0
+   },
+   "reform_minus_pre_pp": {
+    "est": -10.646936622185532,
+    "se": 4.388543720916853,
+    "p_t": 0.025387529375202507
+   }
+  },
+  "neet": {
+   "pre-reform (class<=2020)": {
+    "n": 619,
+    "resid_pp": 7.924200752265202,
+    "yc_mean": 0.1567043618739903
+   },
+   "reform-exposed (2021-22)": {
+    "n": 328,
+    "resid_pp": 12.234488070635999,
+    "yc_mean": 0.18902439024390244
+   },
+   "too delayed (grade15<=4)": {
+    "n": 280,
+    "resid_pp": 2.7645269223523052,
+    "yc_mean": 0.08928571428571429
+   },
+   "reform_minus_pre_pp": {
+    "est": 4.310287318370796,
+    "se": 4.242301500642901,
+    "p_t": 0.3223814976826187
+   }
+  }
+ },
+ "C4_OC_last_week_employment_pct": {
+  "age22_2016_R5": 62.16216216216216,
+  "preCOVID_Dec19_Feb20": 63.43669250645995,
+  "call2": 49.09560723514212,
+  "call3": 55.322338830584705,
+  "call5": 52.733686067019406,
+  "age29_2023_R7_in_person": 63.60759493670886,
+  "note": "R5/R7 in-person vs phone calls; last-week concept in all; R5 lacks the 'has a job but did not work' item"
+ },
+ "C5_coefficient_stability": {
+  "neet": {
+   "grade15": {
+    "OC_slope": -0.001403004758403756,
+    "YC_minus_OC": 0.013937225380820002,
+    "se": 0.008956636231141435,
+    "p_t": 0.13618972583249145
+   },
+   "math_pct": {
+    "OC_slope": 3.827635216488781e-05,
+    "YC_minus_OC": -0.09596596046600034,
+    "se": 0.05352083783791401,
+    "p_t": 0.08889889603105419
+   },
+   "wi15": {
+    "OC_slope": 0.020532344301668285,
+    "YC_minus_OC": -0.06460865436269772,
+    "se": 0.10851021077943332,
+    "p_t": 0.5585919270667126
+   }
+  },
+  "work12": {
+   "grade15": {
+    "OC_slope": 0.009740632687102688,
+    "YC_minus_OC": -0.0008763791628868534,
+    "se": 0.013482829092983806,
+    "p_t": 0.9488533124279405
+   },
+   "math_pct": {
+    "OC_slope": -0.20908476734504405,
+    "YC_minus_OC": 0.1288703003075835,
+    "se": 0.0826017387129896,
+    "p_t": 0.13522862392307122
+   },
+   "wi15": {
+    "OC_slope": -0.1616735533895894,
+    "YC_minus_OC": 0.18451606913727095,
+    "se": 0.16649105814153245,
+    "p_t": 0.2815803029142876
+   }
+  },
+  "ever_tert": {
+   "grade15": {
+    "OC_slope": 0.06451047884400722,
+    "YC_minus_OC": -0.0028776576672717435,
+    "se": 0.01279864172799359,
+    "p_t": 0.8245035036653618
+   },
+   "math_pct": {
+    "OC_slope": 0.30726996882289087,
+    "YC_minus_OC": -0.07258837891093431,
+    "se": 0.08659506551630618,
+    "p_t": 0.41231159276876017
+   },
+   "wi15": {
+    "OC_slope": 0.2732213967462155,
+    "YC_minus_OC": 0.06617661370660094,
+    "se": 0.18414609560040823,
+    "p_t": 0.7232812218951199
+   }
+  }
+ },
+ "C6_E1_by_family_status": {
+  "men": {
+   "est": 0.061862557328416064,
+   "se": 0.019588210047534093,
+   "ci": [
+    0.02086396251612558,
+    0.10286115214070654
+   ],
+   "n": 621,
+   "G": 20,
+   "share_of_YC": 0.5061124694376528
+  },
+  "women no partner no child": {
+   "est": 0.033245440825067,
+   "se": 0.022254194614565712,
+   "ci": [
+    -0.013333123814701857,
+    0.07982400546483587
+   ],
+   "n": 480,
+   "G": 20,
+   "share_of_YC": 0.39119804400978
+  },
+  "women partner or child": {
+   "est": 0.3376677715382191,
+   "se": 0.06164542248365116,
+   "ci": [
+    0.20864241943577724,
+    0.46669312364066096
+   ],
+   "n": 126,
+   "G": 20,
+   "share_of_YC": 0.10268948655256724
+  }
+ },
+ "C7_job_quality": {
+  "OC22_2016": {
+   "n_contract_answered": 256,
+   "written_contract_pct": 23.4375,
+   "n_hours": 140,
+   "long_hours_gt48_pct": 6.428571428571428,
+   "median_weekly_hours": 23.094688221709006
+  },
+  "YC22_2023": {
+   "n_contract_answered": 767,
+   "written_contract_pct": 10.16949152542373,
+   "n_hours": 761,
+   "long_hours_gt48_pct": 37.450722733245726,
+   "median_weekly_hours": 42.0
+  },
+  "note": "Main activity; OC hours from the R5 activity roster (days/month / 4.33 x hours/day), YC from the R7 last-week module. Earnings not analysed (see header)."
+ },
+ "C8_exam_failure_attribution": {
+  "whyenrlr7_9": {
+   "n_answered": 68,
+   "share_yes_among_answered": 0.0,
+   "share_yes_of_all_YC": 0.0,
+   "by_P_tertiary_tercile_share_yes_of_all": {
+    "high": 0.0,
+    "low": 0.0,
+    "mid": 0.0
+   }
+  },
+  "whymredur7_9": {
+   "n_answered": 171,
+   "share_yes_among_answered": 0.10526315789473684,
+   "share_yes_of_all_YC": 0.014669926650366748,
+   "by_P_tertiary_tercile_share_yes_of_all": {
+    "high": 0.019559902200488997,
+    "low": 0.004889975550122249,
+    "mid": 0.019559902200488997
+   }
+  }
+ },
+ "C9_NEET_components_pp_of_cohort": {
+  "OC22": {
+   "neet_pct": 7.125307125307126,
+   "housewife/childcare": 3.4398034398034403,
+   "searched last week": 1.9656019656019657,
+   "other": 0.7371007371007371,
+   "waiting": 0.4914004914004914,
+   "student": 0.2457002457002457,
+   "disabled/illness": 0.2457002457002457
+  },
+  "OC29": {
+   "neet_pct": 26.60098522167488,
+   "housewife/childcare": 15.10673234811166,
+   "searched last week": 5.74712643678161,
+   "other": 3.4482758620689657,
+   "waiting": 1.3136288998357963,
+   "disabled/illness": 0.6568144499178982,
+   "student": 0.3284072249589491
+  }
+ },
+ "C10_shapley": {
+  "model_total_pp": 7.639132992036532,
+  "model_total_ci_pp": [
+   2.9573652408046707,
+   11.152040365903837
+  ],
+  "shapley_pp": {
+   "reach end of G12": {
+    "pp": -0.45525475248395414,
+    "ci_pp": [
+     -1.0450096384685075,
+     0.43591033296762743
+    ],
+    "share_of_total": -0.05959508139975278
+   },
+   "enrolled at 22 | R": {
+    "pp": 2.978865635752234,
+    "ci_pp": [
+     1.0453136151099118,
+     5.895954017776807
+    ],
+    "share_of_total": 0.38994813139888695
+   },
+   "NEET | not enrolled, R": {
+    "pp": 5.1155221087682525,
+    "ci_pp": [
+     0.0652133045252481,
+     8.821570011954092
+    ],
+    "share_of_total": 0.6696469500008658
+   }
+  },
+  "B": 199
+ },
+ "C11_oster": {
+  "E1_NEET_pooled": {
+   "beta_uncontrolled": 0.0813405613524942,
+   "beta_controlled": 0.0767262774536882,
+   "R2_uncontrolled": 0.03629168098985702,
+   "R2_controlled": 0.07718123960328371,
+   "R_max": 0.10033561148426882,
+   "delta_for_beta_zero": 9.4158687934387,
+   "reading": "delta > 1: unobservables would need to be more important than observables to explain the result away"
+  },
+  "tertiary_given_reached_G12": {
+   "beta_uncontrolled": -0.28156894517706665,
+   "beta_controlled": -0.3728967941794118,
+   "R2_uncontrolled": 0.25636891803122197,
+   "R2_controlled": 0.40997068360293987,
+   "R_max": 0.5329618886838219,
+   "delta_for_beta_zero": -3.26936395169858,
+   "reading": "delta > 1: unobservables would need to be more important than observables to explain the result away"
+  },
+  "NEET_given_not_enrolled_never_G12": {
+   "beta_uncontrolled": 0.09713716804271086,
+   "beta_controlled": 0.09752236449622156,
+   "R2_uncontrolled": 0.04177433582340362,
+   "R2_controlled": 0.1293548663735664,
+   "R_max": 0.16816132628563635,
+   "delta_for_beta_zero": -112.18076497487344,
+   "reading": "delta > 1: unobservables would need to be more important than observables to explain the result away"
+  }
+ },
+ "C12_E4_range": {
+  "raw_YC_minus_OC_at_22_pp": {
+   "all": 8.51558343881276,
+   "female": 10.520319473807845,
+   "male": 6.3271509211587365
+  },
+  "(a)_period_shift_at_29_common_age_profile_pp": {
+   "all": 20.772958336957963,
+   "female": 30.8673636498362,
+   "male": 11.973726630784283
+  },
+  "(a)_implied_period_share_of_raw_change_at_22": {
+   "all": 1.0,
+   "female": 1.0,
+   "male": 1.0
+  },
+  "(b)_pre_shock_check_ET_minus_INPE_19to22_pp": {
+   "all": -0.9,
+   "female": -1.1,
+   "male": -0.4
+  },
+  "(c)_ILOSTAT_15_24_change_2013_2021_pp": {
+   "all": 7.047000000000001,
+   "male": 4.2059999999999995,
+   "female": 9.748
+  },
+  "(c)_implied_period_share": {
+   "all": 0.8275416535619656,
+   "male": 0.6647541764705882,
+   "female": 0.9265878307469019
+  },
+  "caveat": "(a) assumes common 22->29 age profiles (validated only for 19->22 pre-shock); (c) compares different cohorts and different ages (15-24), excludes Tigray in 2021."
+ },
+ "C14_India_Peru": {
+  "India": {
+   "insurance_by_maths_tercile": [
+    {
+     "group": "high",
+     "n_yc": 600,
+     "E1_pp": -6.623660541698994,
+     "null_band_pp": [
+      -9.011930346043542,
+      8.61222543424991
+     ],
+     "outside_null": false
+    },
+    {
+     "group": "low",
+     "n_yc": 593,
+     "E1_pp": -1.6015362007244354,
+     "null_band_pp": [
+      -8.199446078333155,
+      8.747914482824093
+     ],
+     "outside_null": false
+    },
+    {
+     "group": "mid",
+     "n_yc": 607,
+     "E1_pp": -2.748947694497515,
+     "null_band_pp": [
+      -4.98452274704383,
+      7.6100355061246505
+     ],
+     "outside_null": false
+    }
+   ],
+   "trend_E1_on_maths_pct": {
+    "slope_pp_per_unit": -8.283787742176795,
+    "se_pp": 6.912794541932386,
+    "p_t": 0.2455241106321927
+   },
+   "NEET_given_not_enrolled": {
+    "divergence": -0.019453238188519018,
+    "se": 0.029591600906087753,
+    "ci": [
+     -0.08138917069341003,
+     0.042482694316372
+    ],
+    "oc_mean": 0.2875,
+    "yc_mean": 0.2838499184339315,
+    "n_oc": 640,
+    "n_yc": 1226,
+    "G": 20
+   }
+  },
+  "Peru": {
+   "insurance_by_maths_tercile": [
+    {
+     "group": "high",
+     "n_yc": 542,
+     "E1_pp": -1.3744998920055427,
+     "null_band_pp": [
+      -5.124220549810109,
+      4.368586918975222
+     ],
+     "outside_null": false
+    },
+    {
+     "group": "low",
+     "n_yc": 520,
+     "E1_pp": 2.2501737284047363,
+     "null_band_pp": [
+      -9.478416044235907,
+      5.617807484180193
+     ],
+     "outside_null": false
+    },
+    {
+     "group": "mid",
+     "n_yc": 546,
+     "E1_pp": -3.1867388233160954,
+     "null_band_pp": [
+      -4.260911054550707,
+      6.792874937887968
+     ],
+     "outside_null": false
+    }
+   ],
+   "trend_E1_on_maths_pct": {
+    "slope_pp_per_unit": -5.4448590661563845,
+    "se_pp": 4.335888302641784,
+    "p_t": 0.22442470193382297
+   },
+   "NEET_given_not_enrolled": {
+    "divergence": -0.010246387162843484,
+    "se": 0.024473788095963938,
+    "ci": [
+     -0.06147061435018661,
+     0.04097784002449964
+    ],
+    "oc_mean": 0.11898016997167139,
+    "yc_mean": 0.10888888888888888,
+    "n_oc": 353,
+    "n_yc": 900,
+    "G": 20
+   }
+  }
+ },
+ "C13_holm_family": {
+  "190 L2_ever_tertiary_given_reached_G12": {
+   "p_raw": 6.754641073326514e-05,
+   "p_holm": 0.0007430105180659166
+  },
+  "190 L3b_NEET_given_not_enrolled_and_never_reached_G12": {
+   "p_raw": 0.0006560647442856308,
+   "p_holm": 0.006560647442856308
+  },
+  "190 L3_NEET_given_not_enrolled_at_22": {
+   "p_raw": 0.001196020809985735,
+   "p_holm": 0.010764187289871616
+  },
+  "C3 ITT ever_tert": {
+   "p_raw": 0.025387529375202507,
+   "p_holm": 0.20310023500162006
+  },
+  "190 T3 tertiary adjusted": {
+   "p_raw": 0.059919814800057584,
+   "p_holm": 0.4194387036004031
+  },
+  "190 T6 conflict": {
+   "p_raw": 0.06450645064506451,
+   "p_holm": 0.4194387036004031
+  },
+  "190 CF head-teacher support": {
+   "p_raw": 0.1414141414141414,
+   "p_holm": 0.7070707070707071
+  },
+  "C1 trend maths": {
+   "p_raw": 0.15248565612474085,
+   "p_holm": 0.7070707070707071
+  },
+  "C3 ITT neet": {
+   "p_raw": 0.3223814976826187,
+   "p_holm": 0.9671444930478561
+  },
+  "C2 trend P(tertiary)": {
+   "p_raw": 0.5013613388959222,
+   "p_holm": 1.0
+  },
+  "190 T6 pre-war placebo": {
+   "p_raw": 0.6616661666166617,
+   "p_holm": 1.0
+  }
+ }
+}

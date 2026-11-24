@@ -1,0 +1,63 @@
+%% Schooled but Shut Out -- main file (Elsevier elsarticle, author-year citations).
+%% Target: Journal of Development Economics (fallback: World Development). See docs/SUBMISSION_PLAN_2026_11_23.md.
+%% Overleaf: compiler pdfLaTeX, main document main.tex. BibTeX style elsarticle-harv (name-year), shipped with elsarticle.
+\documentclass[preprint,review,12pt,authoryear]{elsarticle}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,threeparttable,multirow,makecell}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{siunitx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lineno}
+
+\graphicspath{{figures/}}
+\sisetup{group-separator={,}}
+\newcommand{\draft}[1]{\textcolor{blue}{[#1]}}       % drafting notes; remove before submission
+\newcommand{\pp}{\,pp}
+
+\input{numbers}                                     % headline numbers (to be generated from results/ by code)
+
+\journal{Journal of Development Economics}
+
+\begin{document}
+
+\begin{frontmatter}
+\input{frontmatter/title_abstract}
+\end{frontmatter}
+
+\linenumbers
+
+\input{sections/01_introduction}
+\input{sections/02_context}
+\input{sections/03_data}
+\input{sections/04_framework}
+\input{sections/05_strategy}
+\input{sections/06_results_divergence}
+\input{sections/07_results_period_demand}
+\input{sections/08_results_insurance}
+\input{sections/09_results_gates}
+\input{sections/10_national_external}
+\input{sections/11_conflict}
+\input{sections/12_discussion}
+\input{sections/13_conclusion}
+
+\input{declarations/declarations}   % JDE: acknowledgements and the generative-AI declaration go before the references
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{references}
+
+\clearpage
+\appendix
+\input{appendix/A_measurement}
+\input{appendix/B_inference}
+\input{appendix/C_robustness}
+\input{appendix/D_national_data}
+\input{appendix/E_conflict_diagnostics}
+\input{appendix/F_additional_results}
+\input{appendix/G_reproducibility}
+
+\end{document}

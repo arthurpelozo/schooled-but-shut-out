@@ -1,0 +1,106 @@
+{
+ "C1_YL_G12only": {
+  "n": 154,
+  "neet_pct": 29.22077922077922,
+  "by_first_G12_year": {
+   "2018": {
+    "n": 2,
+    "neet_pct": 0.0,
+    "g12_fail_pct": 0.0
+   },
+   "2019": {
+    "n": 11,
+    "neet_pct": 9.090909090909092,
+    "g12_fail_pct": 27.27272727272727
+   },
+   "2020": {
+    "n": 36,
+    "neet_pct": 22.22222222222222,
+    "g12_fail_pct": 55.55555555555556
+   },
+   "2021": {
+    "n": 42,
+    "neet_pct": 28.57142857142857,
+    "g12_fail_pct": 59.523809523809526
+   },
+   "2022": {
+    "n": 61,
+    "neet_pct": 39.34426229508197,
+    "g12_fail_pct": 47.540983606557376
+   },
+   "2023": {
+    "n": 2,
+    "neet_pct": 0.0,
+    "g12_fail_pct": 0.0
+   }
+  },
+  "NEET": {
+   "n": 45,
+   "would_have_worked_pct": 9.523809523809524,
+   "wants_return_pct": 66.66666666666666,
+   "able_to_return_pct_of_wanting": 100.0,
+   "female_pct": 66.66666666666666
+  },
+  "stratum_share_pct": {
+   "OC": 1.002865329512894,
+   "YC": 12.550937245313772
+  }
+ },
+ "C2_ESPS5_replication": {
+  "employment_7plus_pct": 57.44738144307687,
+  "by_sex": {
+   "men": 68.23776135312846,
+   "women": 46.65487828651589
+  },
+  "report_employment": 56,
+  "nfe_ownership_pct": 26.76466994007738,
+  "nfe_urban_pct": 47.71344198255807,
+  "report_nfe": 27,
+  "report_nfe_urban": 48
+ },
+ "C3_ESS3_ESPS5_comparability": {
+  "ESS3_atwork_7plus_pct": 50.053860411715135,
+  "ESS3_atwork_20_24_pct": 46.36817682517197,
+  "ESPS5_atwork_20_24_pct": 54.48687943610475,
+  "ILO_LFS_20_24": {
+   "2013": 77.6,
+   "2021": 59.9
+  },
+  "ESS3_interview_month_EC": {
+   "5.0": 14,
+   "6.0": 4465,
+   "7.0": 415,
+   "8.0": 31,
+   "9.0": 8,
+   "10.0": 5,
+   "11.0": 1,
+   "12.0": 1
+  },
+  "ESPS5_household_visit": "Apr-Jun 2022 (BID Table 4.1)"
+ },
+ "C4_Nigeria_checks": {
+  "W4": {
+   "households": 5025,
+   "weight_missing": 49,
+   "weight_missing_all_incomplete": true,
+   "interview_months": {
+    "2019-01": 4852,
+    "2019-02": 99,
+    "2019-04": 61
+   }
+  },
+  "W5": {
+   "households": 4771,
+   "weight_missing": 56,
+   "weight_missing_all_incomplete": true,
+   "interview_months": {
+    "2024-02": 4094,
+    "2024-03": 491,
+    "2024-04": 17,
+    "2024-05": 116
+   }
+  },
+  "W4_NEET_20_24_pct": 35.029102302641256,
+  "ILO_2019_NEET_20_24": 32.5
+ }
+}

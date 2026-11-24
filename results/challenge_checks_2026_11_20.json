@@ -1,0 +1,45 @@
+{
+ "F6b_pre_shock_job_loss_19_to_22": {
+  "Ethiopia_men": {
+   "n_working_at_19": 358,
+   "not_working_at_22_pct": 9.217877094972067
+  },
+  "Ethiopia_women": {
+   "n_working_at_19": 258,
+   "not_working_at_22_pct": 24.031007751937985
+  },
+  "India_men": {
+   "n_working_at_19": 331,
+   "not_working_at_22_pct": 9.365558912386707
+  },
+  "India_women": {
+   "n_working_at_19": 239,
+   "not_working_at_22_pct": 32.21757322175732
+  },
+  "Peru_men": {
+   "n_working_at_19": 237,
+   "not_working_at_22_pct": 8.016877637130802
+  },
+  "Peru_women": {
+   "n_working_at_19": 177,
+   "not_working_at_22_pct": 16.94915254237288
+  }
+ },
+ "F3b_hump_vs_OC": {
+  "YC_residual": {
+   "quad_pp": -64.86721424177362,
+   "se_pp": 18.79423712626765,
+   "p_t": 0.0026741743968476616
+  },
+  "OC_in_sample_residual": {
+   "quad_pp": -7.8459528951837605,
+   "se_pp": 10.981785907686351,
+   "p_t": 0.48363421104566284
+  },
+  "YC_minus_OC": {
+   "quad_pp": -57.02126134658986,
+   "se_pp": 23.08120102739335,
+   "p_t": 0.023134364863143353
+  }
+ }
+}

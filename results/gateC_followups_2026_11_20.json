@@ -1,0 +1,295 @@
+{
+ "F1_family_group_divergence_relative_to_OC_group": {
+  "men": {
+   "est_pp": 6.186255732841574,
+   "se_pp": 2.035396364960826,
+   "ci_pp": [
+    1.9261221807234261,
+    10.446389284959723
+   ],
+   "p_t": 0.0067468542048778396,
+   "n_oc": 365,
+   "n_yc": 621,
+   "raw_neet_oc_pct": 2.191780821917808,
+   "raw_neet_yc_pct": 8.373590982286634
+  },
+  "women no partner no child": {
+   "est_pp": 8.900577360894676,
+   "se_pp": 3.1482300803908894,
+   "ci_pp": [
+    2.3112560738248855,
+    15.489898647964468
+   ],
+   "p_t": 0.0107664042981704,
+   "n_oc": 219,
+   "n_yc": 480,
+   "raw_neet_oc_pct": 5.93607305936073,
+   "raw_neet_yc_pct": 15.416666666666668
+  },
+  "women partner or child": {
+   "est_pp": 23.054923750602786,
+   "se_pp": 7.340793551291486,
+   "ci_pp": [
+    7.6904662693046495,
+    38.419381231900914
+   ],
+   "p_t": 0.0053837742112204795,
+   "n_oc": 114,
+   "n_yc": 126,
+   "raw_neet_oc_pct": 22.807017543859647,
+   "raw_neet_yc_pct": 46.03174603174603
+  }
+ },
+ "F2_by_sex_OC22_YC22_OC29": {
+  "OC22_men": {
+   "n": 427,
+   "neet_pct": 2.107728337236534,
+   "work12_pct": 86.18266978922716,
+   "emp_lastweek_pct": 71.42857142857143,
+   "components_pp": {
+    "searched last week": 0.936768149882904,
+    "other": 0.702576112412178,
+    "student": 0.234192037470726,
+    "waiting": 0.234192037470726
+   }
+  },
+  "OC22_women": {
+   "n": 387,
+   "neet_pct": 12.661498708010335,
+   "work12_pct": 71.31782945736434,
+   "emp_lastweek_pct": 51.93798449612403,
+   "components_pp": {
+    "housewife/childcare": 7.235142118863048,
+    "searched last week": 3.1007751937984493,
+    "waiting": 0.7751937984496123,
+    "other": 0.7751937984496123,
+    "disabled/illness": 0.5167958656330749,
+    "student": 0.25839793281653745
+   }
+  },
+  "YC22_men": {
+   "n": 692,
+   "neet_pct": 8.38150289017341,
+   "work12_pct": 79.3628808864266,
+   "emp_lastweek_pct": 68.97506925207756,
+   "components_pp": {
+    "searched last week": 3.1791907514450863,
+    "other": 2.45664739884393,
+    "student": 1.4450867052023122,
+    "disabled/illness": 0.7225433526011561,
+    "waiting": 0.5780346820809248
+   }
+  },
+  "YC22_women": {
+   "n": 676,
+   "neet_pct": 23.076923076923077,
+   "work12_pct": 49.26900584795322,
+   "emp_lastweek_pct": 39.473684210526315,
+   "components_pp": {
+    "housewife/childcare": 10.059171597633137,
+    "searched last week": 5.621301775147929,
+    "other": 3.550295857988166,
+    "student": 1.6272189349112425,
+    "disabled/illness": 1.183431952662722,
+    "waiting": 1.0355029585798816
+   }
+  },
+  "OC29_men": {
+   "n": 320,
+   "neet_pct": 10.9375,
+   "work12_pct": 87.38738738738738,
+   "emp_lastweek_pct": 80.78078078078079,
+   "components_pp": {
+    "searched last week": 5.0,
+    "other": 3.125,
+    "waiting": 2.1875,
+    "student": 0.3125,
+    "disabled/illness": 0.3125
+   }
+  },
+  "OC29_women": {
+   "n": 289,
+   "neet_pct": 43.944636678200695,
+   "work12_pct": 53.51170568561873,
+   "emp_lastweek_pct": 44.481605351170565,
+   "components_pp": {
+    "housewife/childcare": 31.83391003460208,
+    "searched last week": 6.574394463667821,
+    "other": 3.8062283737024223,
+    "disabled/illness": 1.0380622837370244,
+    "waiting": 0.34602076124567477,
+    "student": 0.34602076124567477
+   }
+  }
+ },
+ "F3_hump_test": {
+  "linear_pp": -4.629191565599244,
+  "quad_pp": -64.86721424177362,
+  "quad_se_pp": 17.401661402634037,
+  "quad_p_t": 0.0014269101057466137,
+  "peak_at_rank": 0.4643179407370164,
+  "reading": "hump requires quad < 0 with peak in (0,1)"
+ },
+ "F4_written_contract_non_household_employees": {
+  "OC22_2016": {
+   "n": 248,
+   "contract_pct": 24.193548387096776,
+   "employer_mix": {
+    "1.0": 0.476,
+    "3.0": 0.399,
+    "4.0": 0.125
+   }
+  },
+  "YC22_2023": {
+   "n": 366,
+   "contract_pct": 19.94535519125683,
+   "employer_mix": {
+    "3.0": 0.478,
+    "1.0": 0.451,
+    "4.0": 0.071
+   }
+  },
+  "OC29_2023": {
+   "n": 207,
+   "contract_pct": 49.75845410628019
+  },
+  "caveat": "R5 refers to the main activity (most time) in the last 12 months; R7 to the last-week activity. Different reference periods; contract share is the comparable concept."
+ },
+ "F6_OC_NEET29_by_status_at_22": {
+  "Ethiopia_men": {
+   "n_panel": 295,
+   "share_enrolled_at_22": 0.38305084745762713,
+   "neet29_if_enrolled_at_22_pct": 13.274336283185843,
+   "neet29_if_not_enrolled_at_22_pct": 8.791208791208792,
+   "nonwork29_if_working_at_22_pct": 10.15625,
+   "neet29_pct": 10.508474576271185
+  },
+  "Ethiopia_women": {
+   "n_panel": 274,
+   "share_enrolled_at_22": 0.3102189781021898,
+   "neet29_if_enrolled_at_22_pct": 38.82352941176471,
+   "neet29_if_not_enrolled_at_22_pct": 46.03174603174603,
+   "nonwork29_if_working_at_22_pct": 47.263681592039795,
+   "neet29_pct": 43.79562043795621
+  },
+  "India_men": {
+   "n_panel": 405,
+   "share_enrolled_at_22": 0.2641975308641975,
+   "neet29_if_enrolled_at_22_pct": 3.7383177570093453,
+   "neet29_if_not_enrolled_at_22_pct": 2.013422818791946,
+   "nonwork29_if_working_at_22_pct": 2.9498525073746285,
+   "neet29_pct": 2.4691358024691357
+  },
+  "India_women": {
+   "n_panel": 435,
+   "share_enrolled_at_22": 0.1632183908045977,
+   "neet29_if_enrolled_at_22_pct": 40.845070422535215,
+   "neet29_if_not_enrolled_at_22_pct": 32.69230769230769,
+   "nonwork29_if_working_at_22_pct": 27.083333333333336,
+   "neet29_pct": 34.02298850574713
+  },
+  "Peru_men": {
+   "n_panel": 254,
+   "share_enrolled_at_22": 0.38976377952755903,
+   "neet29_if_enrolled_at_22_pct": 0.0,
+   "neet29_if_not_enrolled_at_22_pct": 0.6451612903225806,
+   "nonwork29_if_working_at_22_pct": 0.8849557522123908,
+   "neet29_pct": 0.39370078740157477
+  },
+  "Peru_women": {
+   "n_panel": 239,
+   "share_enrolled_at_22": 0.35564853556485354,
+   "neet29_if_enrolled_at_22_pct": 8.235294117647058,
+   "neet29_if_not_enrolled_at_22_pct": 18.181818181818183,
+   "nonwork29_if_working_at_22_pct": 12.834224598930478,
+   "neet29_pct": 14.644351464435147
+  }
+ },
+ "F7_divergence_by_attainment_at_22_relative_to_OC_same_band": {
+  "G8 or less": {
+   "est_pp": 8.254303760458475,
+   "se_pp": 3.420903461390264,
+   "ci_pp": [
+    1.0942705279601659,
+    15.414336992956784
+   ],
+   "p_t": 0.0260946981089292,
+   "n_oc": 289,
+   "n_yc": 346,
+   "raw_neet_oc_pct": 6.920415224913495,
+   "raw_neet_yc_pct": 15.31791907514451
+  },
+  "G9-11, not G12": {
+   "est_pp": 7.525065020690831,
+   "se_pp": 2.9742083820522223,
+   "ci_pp": [
+    1.2999753342328488,
+    13.750154707148814
+   ],
+   "p_t": 0.020401016014037425,
+   "n_oc": 318,
+   "n_yc": 491,
+   "raw_neet_oc_pct": 7.547169811320755,
+   "raw_neet_yc_pct": 14.663951120162933
+  },
+  "reached G12": {
+   "est_pp": 11.404015158111964,
+   "se_pp": 3.3661830225930713,
+   "ci_pp": [
+    4.358513120283951,
+    18.449517195939976
+   ],
+   "p_t": 0.0030883838324029427,
+   "n_oc": 91,
+   "n_yc": 390,
+   "raw_neet_oc_pct": 3.296703296703297,
+   "raw_neet_yc_pct": 15.128205128205128
+  }
+ },
+ "F7_note": "Attainment at 22 is post-15 (a mediator); this is a descriptive location of the divergence, not a causal split.",
+ "F5_holm_without_placebos": {
+  "m": 10,
+  "tests": {
+   "190 L2_ever_tertiary_given_reached_G12": {
+    "p_raw": 6.754641073326514e-05,
+    "p_holm": 0.0006754641073326514
+   },
+   "190 L3b_NEET_given_not_enrolled_and_never_reached_G12": {
+    "p_raw": 0.0006560647442856308,
+    "p_holm": 0.005904582698570677
+   },
+   "190 L3_NEET_given_not_enrolled_at_22": {
+    "p_raw": 0.001196020809985735,
+    "p_holm": 0.00956816647988588
+   },
+   "C3 ITT ever_tert": {
+    "p_raw": 0.025387529375202507,
+    "p_holm": 0.17771270562641756
+   },
+   "190 T3 tertiary adjusted": {
+    "p_raw": 0.059919814800057584,
+    "p_holm": 0.3595188888003455
+   },
+   "190 T6 conflict": {
+    "p_raw": 0.06450645064506451,
+    "p_holm": 0.3595188888003455
+   },
+   "190 CF head-teacher support": {
+    "p_raw": 0.1414141414141414,
+    "p_holm": 0.5656565656565656
+   },
+   "C1 trend maths": {
+    "p_raw": 0.15248565612474085,
+    "p_holm": 0.5656565656565656
+   },
+   "C3 ITT neet": {
+    "p_raw": 0.3223814976826187,
+    "p_holm": 0.6447629953652374
+   },
+   "C2 trend P(tertiary)": {
+    "p_raw": 0.5013613388959222,
+    "p_holm": 0.6447629953652374
+   }
+  }
+ }
+}

@@ -1,0 +1,556 @@
+{
+ "prespecified_in_docstring": true,
+ "N1_age20_24": {
+  "band_missing": 1,
+  "all": {
+   "pct": 25.223717081253227,
+   "ci": [
+    20.9593888991609,
+    29.48804526334555
+   ],
+   "n": 1896,
+   "clusters": 418
+  },
+  "band_share_pct": {
+   "none": 13.743547505102258,
+   "G1-8": 49.532909517376964,
+   "G9-11": 22.226512678127758,
+   "G12 no post-sec": 4.791803009393365,
+   "TVET/cert/diploma": 5.353763089755485,
+   "college/university": 4.349853229889427
+  },
+  "by_band": {
+   "none": {
+    "pct": 42.865384021238775,
+    "ci": [
+     30.743785793676143,
+     54.98698224880141
+    ],
+    "n": 291,
+    "clusters": 143
+   },
+   "G1-8": {
+    "pct": 23.28925946184455,
+    "ci": [
+     17.544106266851866,
+     29.034412656837233
+    ],
+    "n": 683,
+    "clusters": 313
+   },
+   "G9-11": {
+    "pct": 13.163530321443098,
+    "ci": [
+     8.065066494946935,
+     18.261994147939262
+    ],
+    "n": 484,
+    "clusters": 242
+   },
+   "G12 no post-sec": {
+    "pct": 38.17600481578383,
+    "ci": [
+     21.081520688302867,
+     55.27048894326478
+    ],
+    "n": 103,
+    "clusters": 81
+   },
+   "TVET/cert/diploma": {
+    "pct": 34.50329637308657,
+    "ci": [
+     19.96036696680698,
+     49.046225779366154
+    ],
+    "n": 141,
+    "clusters": 110
+   },
+   "college/university": {
+    "pct": 27.456269350785277,
+    "ci": [
+     12.516410353788052,
+     42.3961283477825
+    ],
+    "n": 193,
+    "clusters": 125
+   }
+  },
+  "by_band_women": {
+   "none": {
+    "pct": 45.669744456105484,
+    "ci": [
+     31.66046847155738,
+     59.67902044065359
+    ],
+    "n": 188,
+    "clusters": 122
+   },
+   "G1-8": {
+    "pct": 35.61731015756588,
+    "ci": [
+     27.289447667297466,
+     43.945172647834305
+    ],
+    "n": 349,
+    "clusters": 217
+   },
+   "G9-11": {
+    "pct": 18.87888911142685,
+    "ci": [
+     10.361376932983731,
+     27.396401289869978
+    ],
+    "n": 233,
+    "clusters": 158
+   },
+   "G12 no post-sec": {
+    "pct": 35.893862715123205,
+    "ci": [
+     14.03361794188784,
+     57.754107488358564
+    ],
+    "n": 52,
+    "clusters": 46
+   },
+   "TVET/cert/diploma": {
+    "pct": 35.512434578430714,
+    "ci": [
+     16.914384861123906,
+     54.110484295737514
+    ],
+    "n": 89,
+    "clusters": 76
+   },
+   "college/university": {
+    "pct": 31.500140616656346,
+    "ci": [
+     9.514245074339664,
+     53.48603615897303
+    ],
+    "n": 116,
+    "clusters": 87
+   }
+  },
+  "by_band_men": {
+   "none": {
+    "pct": 36.77797026672644,
+    "ci": [
+     19.002677317110763,
+     54.55326321634213
+    ],
+    "n": 103,
+    "clusters": 57
+   },
+   "G1-8": {
+    "pct": 11.878346862877676,
+    "ci": [
+     6.5941296939140495,
+     17.162564031841303
+    ],
+    "n": 334,
+    "clusters": 204
+   },
+   "G9-11": {
+    "pct": 9.33614185557162,
+    "ci": [
+     2.8816415943060987,
+     15.790642116837144
+    ],
+    "n": 251,
+    "clusters": 168
+   },
+   "G12 no post-sec": {
+    "pct": 40.06797405409173,
+    "ci": [
+     14.251299817822627,
+     65.88464829036083
+    ],
+    "n": 51,
+    "clusters": 43
+   },
+   "TVET/cert/diploma": {
+    "pct": 33.298093028003564,
+    "ci": [
+     10.736753928251726,
+     55.85943212775539
+    ],
+    "n": 52,
+    "clusters": 46
+   },
+   "college/university": {
+    "pct": 22.74214256634208,
+    "ci": [
+     5.357073261244624,
+     40.12721187143954
+    ],
+    "n": 77,
+    "clusters": 63
+   }
+  }
+ },
+ "N1_age21_23": {
+  "band_missing": 1,
+  "all": {
+   "pct": 25.596970987858814,
+   "ci": [
+    20.56179469316327,
+    30.632147282554357
+   ],
+   "n": 1145,
+   "clusters": 383
+  },
+  "band_share_pct": {
+   "none": 13.862762074807119,
+   "G1-8": 46.31015551706252,
+   "G9-11": 23.017297268624443,
+   "G12 no post-sec": 5.481677196113822,
+   "TVET/cert/diploma": 5.273528025144957,
+   "college/university": 6.051694242613484
+  },
+  "by_band": {
+   "none": {
+    "pct": 42.22831620965108,
+    "ci": [
+     26.05131651209022,
+     58.40531590721194
+    ],
+    "n": 170,
+    "clusters": 103
+   },
+   "G1-8": {
+    "pct": 23.070843240564724,
+    "ci": [
+     15.671707422153936,
+     30.46997905897551
+    ],
+    "n": 400,
+    "clusters": 238
+   },
+   "G9-11": {
+    "pct": 15.757570552596276,
+    "ci": [
+     8.14428493872988,
+     23.370856166462673
+    ],
+    "n": 282,
+    "clusters": 179
+   },
+   "G12 no post-sec": {
+    "pct": 34.835340329190146,
+    "ci": [
+     14.103619906232575,
+     55.56706075214771
+    ],
+    "n": 63,
+    "clusters": 57
+   },
+   "TVET/cert/diploma": {
+    "pct": 33.77572509909961,
+    "ci": [
+     15.183758629166604,
+     52.3676915690326
+    ],
+    "n": 95,
+    "clusters": 82
+   },
+   "college/university": {
+    "pct": 28.770728290255192,
+    "ci": [
+     10.552235435760423,
+     46.98922114474996
+    ],
+    "n": 134,
+    "clusters": 96
+   }
+  },
+  "by_band_women": {
+   "none": {
+    "pct": 43.575017915279005,
+    "ci": [
+     21.61542702318366,
+     65.53460880737434
+    ],
+    "n": 104,
+    "clusters": 79
+   },
+   "G1-8": {
+    "pct": 29.6592725953178,
+    "ci": [
+     17.967949880985095,
+     41.3505953096505
+    ],
+    "n": 210,
+    "clusters": 156
+   },
+   "G9-11": {
+    "pct": 26.375779691551298,
+    "ci": [
+     12.19258934669559,
+     40.558970036407004
+    ],
+    "n": 132,
+    "clusters": 106
+   },
+   "G12 no post-sec": {
+    "pct": 31.269526884893207,
+    "ci": [
+     8.682770195912887,
+     53.85628357387353
+    ],
+    "n": 34,
+    "clusters": 33
+   },
+   "TVET/cert/diploma": {
+    "pct": 35.27144892892305,
+    "ci": [
+     9.645982064133301,
+     60.89691579371279
+    ],
+    "n": 63,
+    "clusters": 57
+   },
+   "college/university": {
+    "pct": 35.45275035613921,
+    "ci": [
+     7.995010184230377,
+     62.910490528048044
+    ],
+    "n": 81,
+    "clusters": 65
+   }
+  },
+  "by_band_men": {
+   "none": {
+    "pct": 39.527987848867255,
+    "ci": [
+     21.104107083839132,
+     57.95186861389537
+    ],
+    "n": 66,
+    "clusters": 42
+   },
+   "G1-8": {
+    "pct": 16.118657321210353,
+    "ci": [
+     9.263397236403632,
+     22.973917406017076
+    ],
+    "n": 190,
+    "clusters": 140
+   },
+   "G9-11": {
+    "pct": 9.678461425568205,
+    "ci": [
+     0.8650649086209411,
+     18.49185794251547
+    ],
+    "n": 150,
+    "clusters": 116
+   },
+   "TVET/cert/diploma": {
+    "pct": 31.160512912464917,
+    "ci": [
+     6.501970519085417,
+     55.819055305844415
+    ],
+    "n": 32,
+    "clusters": 30
+   },
+   "college/university": {
+    "pct": 21.247334881068845,
+    "ci": [
+     1.5075356531501993,
+     40.98713410898749
+    ],
+    "n": 53,
+    "clusters": 46
+   }
+  }
+ },
+ "N2_G12_no_postsec_NEET": {
+  "n": 41,
+  "reason_not_in_school_wpct": {
+   "had enough schooling": 6.814207136631012,
+   "awaiting admission": 41.27281308174133,
+   "no school/teachers": 1.4303951524198055,
+   "no time/interest": 8.904244750738144,
+   "lack of money": 31.116941571235657,
+   "marital obligation": 6.595315039157867,
+   "sickness": 3.5431038588285446,
+   "domestic obligation": 0.19926978275179863,
+   "conflict": 0.02932164934463799,
+   "COVID worry": 0.09438899578526616
+  },
+  "plans_attend_next_year_asked_n": 41,
+  "plans_attend_next_year_wpct": 84.68516123420751
+ },
+ "N3_NEET_search_and_reasons_20_24": {
+  "none": {
+   "n": 151,
+   "searched_4wk_wpct": 0.4143870490867322,
+   "wants_work_wpct": 9.74993524116668,
+   "available_wpct": 0.4143870490867322,
+   "reason_not_searching_wpct": null
+  },
+  "G1-8": {
+   "n": 195,
+   "searched_4wk_wpct": 6.093514180321165,
+   "wants_work_wpct": 20.213832280681068,
+   "available_wpct": 6.093514180321165,
+   "reason_not_searching_wpct": {
+    "waiting results of search": 3.919205069541931,
+    "awaiting recall": 0.17910972237586975,
+    "waiting season": 16.30079299211502,
+    "waiting to start job/business": 3.8997504860162735,
+    "no jobs in area": 11.683782935142517,
+    "no jobs matching skills": 4.397665709257126,
+    "in studies/training": 3.9860356599092484,
+    "family responsibilities": 11.499777436256409,
+    "own-use agriculture": 30.057936906814575,
+    "illness/disability": 0.2500284695997834,
+    "other": 13.825923204421997
+   }
+  },
+  "G9-11": {
+   "n": 85,
+   "searched_4wk_wpct": 18.757103797948528,
+   "wants_work_wpct": 33.05659974805621,
+   "available_wpct": 12.550263267697995,
+   "reason_not_searching_wpct": {
+    "waiting results of search": 0.35537867806851864,
+    "awaiting recall": 0.7304443046450615,
+    "waiting season": 2.1259713917970657,
+    "waiting to start job/business": 22.674009203910828,
+    "no jobs in area": 3.0740592628717422,
+    "no jobs matching skills": 11.069279164075851,
+    "family responsibilities": 27.890026569366455,
+    "other": 32.08083510398865
+   }
+  },
+  "G12 no post-sec": {
+   "n": 41,
+   "searched_4wk_wpct": 33.3339879777262,
+   "wants_work_wpct": 13.079463231069946,
+   "available_wpct": 33.3339879777262,
+   "reason_not_searching_wpct": null
+  },
+  "TVET/cert/diploma": {
+   "n": 60,
+   "searched_4wk_wpct": 34.81391882391859,
+   "wants_work_wpct": 38.684053143666695,
+   "available_wpct": 34.81391882391859,
+   "reason_not_searching_wpct": null
+  },
+  "college/university": {
+   "n": 63,
+   "searched_4wk_wpct": 36.211934742945495,
+   "wants_work_wpct": 37.134592269486006,
+   "available_wpct": 35.948106780198366,
+   "reason_not_searching_wpct": null
+  },
+  "all": {
+   "n": 595,
+   "searched_4wk_wpct": 11.740947049236269,
+   "wants_work_wpct": 20.895980933683237,
+   "available_wpct": 11.00850040879071,
+   "reason_not_searching_wpct": {
+    "waiting results of search": 3.0416667461395264,
+    "awaiting recall": 0.34356212709099054,
+    "waiting season": 10.351952910423279,
+    "waiting to start job/business": 9.007666260004044,
+    "no jobs in area": 18.7935933470726,
+    "no jobs matching skills": 4.369655251502991,
+    "in studies/training": 6.526356190443039,
+    "family responsibilities": 11.74202561378479,
+    "own-use agriculture": 15.786197781562805,
+    "illness/disability": 0.11061544064432383,
+    "retired/other income": 4.502834752202034,
+    "other": 15.423867106437683
+   }
+  }
+ },
+ "N4_ownaccount_by_age": {
+  "15-19_rural": {
+   "ownacct_pct_of_all": 1.041926880872385,
+   "ownacct_pct_of_employed": 1.7945556650328178
+  },
+  "15-19_urban": {
+   "ownacct_pct_of_all": 5.757897405323816,
+   "ownacct_pct_of_employed": 22.636185265871404
+  },
+  "20-24_rural": {
+   "ownacct_pct_of_all": 3.820776397747437,
+   "ownacct_pct_of_employed": 5.957383894817653
+  },
+  "20-24_urban": {
+   "ownacct_pct_of_all": 12.100983775929274,
+   "ownacct_pct_of_employed": 27.49841228460444
+  },
+  "25-29_rural": {
+   "ownacct_pct_of_all": 6.784800483478827,
+   "ownacct_pct_of_employed": 9.690994895299026
+  },
+  "25-29_urban": {
+   "ownacct_pct_of_all": 20.32533836298287,
+   "ownacct_pct_of_employed": 34.287959046660696
+  },
+  "30-49_rural": {
+   "ownacct_pct_of_all": 6.721091700721252,
+   "ownacct_pct_of_employed": 9.60794860795631
+  },
+  "30-49_urban": {
+   "ownacct_pct_of_all": 22.30604721579828,
+   "ownacct_pct_of_employed": 34.66545837641918
+  },
+  "50+_rural": {
+   "ownacct_pct_of_all": 2.118576224418397,
+   "ownacct_pct_of_employed": 3.316047018450078
+  },
+  "50+_urban": {
+   "ownacct_pct_of_all": 14.208566933558384,
+   "ownacct_pct_of_employed": 29.422861126989353
+  }
+ },
+ "N6_region_20_24": {
+  "Amhara_Afar": {
+   "pct": 28.67709368094646,
+   "ci": [
+    20.600540127005612,
+    36.7536472348873
+   ],
+   "n": 295,
+   "clusters": 74
+  },
+  "other_regions": {
+   "pct": 24.03208684646994,
+   "ci": [
+    19.089936712599442,
+    28.97423698034044
+   ],
+   "n": 1601,
+   "clusters": 344
+  }
+ },
+ "N5_YoungLives_YC22_lastweek_NEET_pct": {
+  "G1-8 (+none)": {
+   "pct": 21.802325581395348,
+   "n": 344
+  },
+  "G9-11": {
+   "pct": 20.572916666666664,
+   "n": 384
+  },
+  "G12 no post-sec": {
+   "pct": 37.01298701298701,
+   "n": 154
+  },
+  "TVET/cert/diploma": {
+   "pct": 21.301775147928996,
+   "n": 169
+  },
+  "college/university": {
+   "pct": 5.681818181818182,
+   "n": 176
+  }
+ }
+}

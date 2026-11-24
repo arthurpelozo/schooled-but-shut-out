@@ -1,0 +1,191 @@
+{
+ "Addis Ababa": {
+  "n": 396,
+  "job_loss_pct": [
+   31.818181818181817,
+   396
+  ],
+  "conflict_attributed_pct_of_losses": [
+   24.369747899159663,
+   119
+  ],
+  "unable_to_work_or_find_work_pct": [
+   8.10126582278481,
+   395
+  ],
+  "serious_food_shortage_pct": [
+   5.808080808080808,
+   396
+  ],
+  "unable_to_continue_education_pct": [
+   6.313131313131313,
+   396
+  ]
+ },
+ "Amhara": {
+  "n": 229,
+  "job_loss_pct": [
+   44.052863436123346,
+   227
+  ],
+  "conflict_attributed_pct_of_losses": [
+   89.47368421052632,
+   95
+  ],
+  "unable_to_work_or_find_work_pct": [
+   42.79475982532751,
+   229
+  ],
+  "serious_food_shortage_pct": [
+   24.890829694323145,
+   229
+  ],
+  "unable_to_continue_education_pct": [
+   31.004366812227076,
+   229
+  ]
+ },
+ "Oromia": {
+  "n": 490,
+  "job_loss_pct": [
+   7.547169811320755,
+   477
+  ],
+  "conflict_attributed_pct_of_losses": [
+   11.11111111111111,
+   36
+  ],
+  "unable_to_work_or_find_work_pct": [
+   3.2653061224489797,
+   490
+  ],
+  "serious_food_shortage_pct": [
+   1.6326530612244898,
+   490
+  ],
+  "unable_to_continue_education_pct": [
+   2.044989775051125,
+   489
+  ]
+ },
+ "Other/unknown": {
+  "n": 12,
+  "job_loss_pct": [
+   50.0,
+   12
+  ],
+  "conflict_attributed_pct_of_losses": [
+   83.33333333333334,
+   6
+  ],
+  "unable_to_work_or_find_work_pct": [
+   50.0,
+   12
+  ],
+  "serious_food_shortage_pct": [
+   33.33333333333333,
+   12
+  ],
+  "unable_to_continue_education_pct": [
+   33.33333333333333,
+   12
+  ]
+ },
+ "SNNP": {
+  "n": 287,
+  "job_loss_pct": [
+   26.923076923076923,
+   286
+  ],
+  "conflict_attributed_pct_of_losses": [
+   16.883116883116884,
+   77
+  ],
+  "unable_to_work_or_find_work_pct": [
+   3.8327526132404177,
+   287
+  ],
+  "serious_food_shortage_pct": [
+   4.878048780487805,
+   287
+  ],
+  "unable_to_continue_education_pct": [
+   1.7421602787456445,
+   287
+  ]
+ },
+ "Sidama": {
+  "n": 211,
+  "job_loss_pct": [
+   20.379146919431278,
+   211
+  ],
+  "conflict_attributed_pct_of_losses": [
+   29.72972972972973,
+   37
+  ],
+  "unable_to_work_or_find_work_pct": [
+   7.109004739336493,
+   211
+  ],
+  "serious_food_shortage_pct": [
+   7.109004739336493,
+   211
+  ],
+  "unable_to_continue_education_pct": [
+   0.47393364928909953,
+   211
+  ]
+ },
+ "Tigray": {
+  "n": 413,
+  "job_loss_pct": [
+   66.34382566585957,
+   413
+  ],
+  "conflict_attributed_pct_of_losses": [
+   98.52941176470588,
+   272
+  ],
+  "unable_to_work_or_find_work_pct": [
+   86.40776699029125,
+   412
+  ],
+  "serious_food_shortage_pct": [
+   54.61165048543689,
+   412
+  ],
+  "unable_to_continue_education_pct": [
+   79.95110024449878,
+   409
+  ]
+ },
+ "_far_from_front_pooled": {
+  "conflict_attributed_pct_of_losses": [
+   21.189591078066915,
+   269
+  ],
+  "unable_to_work_or_find_work_pct": [
+   5.350686912509038,
+   1383
+  ],
+  "job_loss_pct": [
+   20.583941605839414,
+   1370
+  ]
+ },
+ "_near_front_pooled": {
+  "conflict_attributed_pct_of_losses": [
+   96.18528610354224,
+   367
+  ],
+  "unable_to_work_or_find_work_pct": [
+   70.82683307332293,
+   641
+  ],
+  "job_loss_pct": [
+   58.4375,
+   640
+  ]
+ }
+}

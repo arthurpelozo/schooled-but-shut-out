@@ -1,0 +1,466 @@
+{
+ "Ethiopia": {
+  "outcomes": {
+   "OC22": {
+    "n": 814,
+    "neet": 7.1,
+    "work_only": 56.8,
+    "work_study": 22.4,
+    "study_only": 13.8
+   },
+   "YC22": {
+    "n": 1368,
+    "neet": 15.6,
+    "work_only": 50.3,
+    "work_study": 14.3,
+    "study_only": 19.8,
+    "emp_lastweek": 54.3
+   },
+   "OC29": {
+    "n": 609,
+    "neet": 26.6,
+    "work_only": 68.5,
+    "work_study": 2.3,
+    "study_only": 2.6,
+    "emp_lastweek": 63.2
+   }
+  },
+  "flow": {
+   "OC22": {
+    "inround": 814,
+    "no_work_record": 0,
+    "phone": 0
+   },
+   "YC22": {
+    "inround": 1535,
+    "no_work_record": 0,
+    "phone": 129
+   },
+   "OC29": {
+    "inround": 696,
+    "no_work_record": 0,
+    "phone": 64
+   }
+  },
+  "A4_baseline_sites": {
+   "OC": 20,
+   "YC": 20
+  },
+  "A4_OC_distinct_clustid_codes_r15_r22": {
+   "3": 21,
+   "5": 21
+  },
+  "A4_OC_share_clustid_differs_from_r1": {
+   "3": 0.067,
+   "5": 0.29
+  },
+  "A10_OC_status_at_22_of_R1": {
+   "R1_n": 1000,
+   "Interview completed": 857,
+   "Refused": 12,
+   "Died": 11,
+   "Migrated abroad": 61,
+   "Not found": 56,
+   "Other": 3,
+   "not_in_file": 0
+  },
+  "A7_OC_interview_month_at_22": {
+   "1.0": 0.172,
+   "2.0": 0.002,
+   "9.0": 0.001,
+   "10.0": 0.175,
+   "11.0": 0.283,
+   "12.0": 0.367
+  },
+  "A7_OC_interview_years_at_22": {
+   "2016.0": 665,
+   "2017.0": 145
+  },
+  "A4_YC_distinct_clustid_codes_r15_r22": {
+   "5": 21,
+   "7": 20
+  },
+  "A4_YC_share_clustid_differs_from_r1": {
+   "5": 0.12,
+   "7": 0.405
+  },
+  "A10_YC_status_at_22_of_R1": {
+   "R1_n": 1999,
+   "Interview completed": 1555,
+   "Refused": 62,
+   "Died": 107,
+   "Migrated abroad": 110,
+   "Not found": 149,
+   "Other": 16,
+   "not_in_file": 0
+  },
+  "A7_YC_interview_month_at_22": {
+   "1": 0.001,
+   "2": 0.027,
+   "3": 0.006,
+   "4": 0.087,
+   "10": 0.323,
+   "11": 0.473,
+   "12": 0.083
+  },
+  "A7_YC_interview_years_at_22": {
+   "2023": 1350,
+   "2024": 185
+  },
+  "A2_education": {
+   "label_codes_shared": 36,
+   "label_mismatches_first25chars": [
+    26,
+    28,
+    29
+   ],
+   "OC22": {
+    "all": {
+     "n": 814,
+     "g12": 16.6,
+     "g12_or_tertiary": 20.4,
+     "univ": 16.8,
+     "tvet": 17.2
+    },
+    "also_in_R7": {
+     "n": 653,
+     "g12": 15.6,
+     "g12_or_tertiary": 19.1,
+     "univ": 15.3,
+     "tvet": 17.3
+    }
+   },
+   "YC22": {
+    "all": {
+     "n": 1535,
+     "g12": 22.1,
+     "g12_or_tertiary": 23.7,
+     "univ": 12.3,
+     "tvet": 13.6
+    }
+   },
+   "official": {
+    "g12": [
+     18.9,
+     25.7
+    ],
+    "univ": [
+     17.6,
+     13.6
+    ],
+    "tvet": [
+     18.3,
+     14.8
+    ]
+   }
+  },
+  "T3_censoring": {
+   "2018": {
+    "n": 38,
+    "univ_any_later_pct": 71.1,
+    "by_interview": {
+     "before_Dec2023": {
+      "n": 29,
+      "univ_pct": 72.4
+     },
+     "from_Dec2023": {
+      "n": 9,
+      "univ_pct": 66.7
+     }
+    }
+   },
+   "2019": {
+    "n": 82,
+    "univ_any_later_pct": 64.6,
+    "by_interview": {
+     "before_Dec2023": {
+      "n": 63,
+      "univ_pct": 58.7
+     },
+     "from_Dec2023": {
+      "n": 19,
+      "univ_pct": 84.2
+     }
+    }
+   },
+   "2020": {
+    "n": 128,
+    "univ_any_later_pct": 40.6,
+    "by_interview": {
+     "before_Dec2023": {
+      "n": 103,
+      "univ_pct": 36.9
+     },
+     "from_Dec2023": {
+      "n": 25,
+      "univ_pct": 56.0
+     }
+    }
+   },
+   "2021": {
+    "n": 106,
+    "univ_any_later_pct": 27.4,
+    "by_interview": {
+     "before_Dec2023": {
+      "n": 87,
+      "univ_pct": 31.0
+     },
+     "from_Dec2023": {
+      "n": 19,
+      "univ_pct": 10.5
+     }
+    }
+   },
+   "2022": {
+    "n": 88,
+    "univ_any_later_pct": 8.0,
+    "by_interview": {
+     "before_Dec2023": {
+      "n": 82,
+      "univ_pct": 6.1
+     },
+     "from_Dec2023": {
+      "n": 6,
+      "univ_pct": 33.3
+     }
+    }
+   },
+   "2023": {
+    "n": 72,
+    "univ_any_later_pct": 0.0,
+    "by_interview": {
+     "before_Dec2023": {
+      "n": 70,
+      "univ_pct": 0.0
+     },
+     "from_Dec2023": {
+      "n": 2,
+      "univ_pct": 0.0
+     }
+    }
+   }
+  }
+ },
+ "India": {
+  "outcomes": {
+   "OC22": {
+    "n": 922,
+    "neet": 21.5,
+    "work_only": 57.3,
+    "work_study": 10.0,
+    "study_only": 11.3
+   },
+   "YC22": {
+    "n": 1826,
+    "neet": 19.6,
+    "work_only": 48.7,
+    "work_study": 14.2,
+    "study_only": 17.5,
+    "emp_lastweek": 53.2
+   },
+   "OC29": {
+    "n": 847,
+    "neet": 18.8,
+    "work_only": 78.5,
+    "work_study": 1.7,
+    "study_only": 1.1,
+    "emp_lastweek": 75.6
+   }
+  },
+  "flow": {
+   "OC22": {
+    "inround": 922,
+    "no_work_record": 0,
+    "phone": 0
+   },
+   "YC22": {
+    "inround": 1826,
+    "no_work_record": 0,
+    "phone": 0
+   },
+   "OC29": {
+    "inround": 847,
+    "no_work_record": 0,
+    "phone": 0
+   }
+  },
+  "A4_baseline_sites": {
+   "OC": 20,
+   "YC": 20
+  },
+  "A4_OC_distinct_clustid_codes_r15_r22": {
+   "3": 21,
+   "5": 21
+  },
+  "A4_OC_share_clustid_differs_from_r1": {
+   "3": 0.043,
+   "5": 0.259
+  },
+  "A10_OC_status_at_22_of_R1": {
+   "R1_n": 1008,
+   "Interview completed": 922,
+   "Refused": 18,
+   "Died": 18,
+   "Migrated abroad": 4,
+   "Not found": 46,
+   "not_in_file": 0
+  },
+  "A7_OC_interview_month_at_22": {
+   "1.0": 0.047,
+   "2.0": 0.016,
+   "3.0": 0.004,
+   "8.0": 0.2,
+   "9.0": 0.169,
+   "10.0": 0.181,
+   "11.0": 0.161,
+   "12.0": 0.221
+  },
+  "A7_OC_interview_years_at_22": {
+   "2016.0": 859,
+   "2017.0": 62
+  },
+  "A4_YC_distinct_clustid_codes_r15_r22": {
+   "5": 21,
+   "7": 21
+  },
+  "A4_YC_share_clustid_differs_from_r1": {
+   "5": 0.136,
+   "7": 0.315
+  },
+  "A10_YC_status_at_22_of_R1": {
+   "R1_n": 2011,
+   "Interview completed": 1826,
+   "Refused": 32,
+   "Died": 59,
+   "Migrated abroad": 8,
+   "Not found": 82,
+   "Other": 4,
+   "not_in_file": 0
+  },
+  "A7_YC_interview_month_at_22": {
+   "1": 0.004,
+   "8": 0.303,
+   "9": 0.258,
+   "10": 0.222,
+   "11": 0.164,
+   "12": 0.048
+  },
+  "A7_YC_interview_years_at_22": {
+   "2023": 1818,
+   "2024": 8
+  }
+ },
+ "Peru": {
+  "outcomes": {
+   "OC22": {
+    "n": 608,
+    "neet": 8.6,
+    "work_only": 51.5,
+    "work_study": 31.2,
+    "study_only": 8.7
+   },
+   "YC22": {
+    "n": 1702,
+    "neet": 5.6,
+    "work_only": 46.9,
+    "work_study": 36.0,
+    "study_only": 11.5,
+    "emp_lastweek": 67.5
+   },
+   "OC29": {
+    "n": 517,
+    "neet": 7.5,
+    "work_only": 82.0,
+    "work_study": 9.5,
+    "study_only": 1.0,
+    "emp_lastweek": 84.7
+   }
+  },
+  "flow": {
+   "OC22": {
+    "inround": 608,
+    "no_work_record": 0,
+    "phone": 0
+   },
+   "YC22": {
+    "inround": 1702,
+    "no_work_record": 0,
+    "phone": 0
+   },
+   "OC29": {
+    "inround": 517,
+    "no_work_record": 0,
+    "phone": 0
+   }
+  },
+  "A4_baseline_sites": {
+   "OC": 20,
+   "YC": 20
+  },
+  "A4_OC_distinct_clustid_codes_r15_r22": {
+   "3": 21,
+   "5": 21
+  },
+  "A4_OC_share_clustid_differs_from_r1": {
+   "3": 0.001,
+   "5": 0.026
+  },
+  "A10_OC_status_at_22_of_R1": {
+   "R1_n": 714,
+   "Interview completed": 608,
+   "Refused": 42,
+   "Died": 6,
+   "Migrated abroad": 19,
+   "Not found": 39,
+   "not_in_file": 0
+  },
+  "A7_OC_interview_month_at_22": {
+   "1": 0.049,
+   "3": 0.002,
+   "4": 0.003,
+   "6": 0.13,
+   "7": 0.143,
+   "8": 0.227,
+   "9": 0.14,
+   "10": 0.113,
+   "11": 0.168,
+   "12": 0.025
+  },
+  "A7_OC_interview_years_at_22": {
+   "2016": 575,
+   "2017": 33
+  },
+  "A4_YC_distinct_clustid_codes_r15_r22": {
+   "5": 21,
+   "7": 21
+  },
+  "A4_YC_share_clustid_differs_from_r1": {
+   "5": 0.011,
+   "7": 0.469
+  },
+  "A10_YC_status_at_22_of_R1": {
+   "R1_n": 2052,
+   "Interview completed": 1702,
+   "Refused": 45,
+   "Died": 32,
+   "Migrated abroad": 44,
+   "Not found": 157,
+   "Other": 72,
+   "not_in_file": 0
+  },
+  "A7_YC_interview_month_at_22": {
+   "1": 0.02,
+   "6": 0.113,
+   "7": 0.17,
+   "8": 0.214,
+   "9": 0.187,
+   "10": 0.2,
+   "11": 0.093,
+   "12": 0.003
+  },
+  "A7_YC_interview_years_at_22": {
+   "2023": 1668,
+   "2024": 34
+  }
+ }
+}

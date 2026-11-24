@@ -1,0 +1,29 @@
+{
+ "seed": 20261119,
+ "permutations": 9999,
+ "prep": [
+  "math_z",
+  "enrol15",
+  "grade15",
+  "wi15",
+  "female",
+  "urban15",
+  "caredu_hi"
+ ],
+ "amhara_site_phone_shares": [
+  0.03,
+  0.05,
+  0.67,
+  0.84
+ ],
+ "exposure_coverage_yc": {
+  "conflict": 0.9992537313432835,
+  "violence": 0.9664179104477612,
+  "covid_edu": 0.7716417910447761,
+  "covid_inc": 0.9537313432835821,
+  "covid_job": 0.9544776119402985,
+  "drought": 0.8619402985074627,
+  "jobloss": 1.0
+ },
+ "status": "EXPLORATORY; aggregates only"
+}
