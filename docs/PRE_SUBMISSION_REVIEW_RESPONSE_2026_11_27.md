@@ -92,3 +92,28 @@ accurately (college graduates; heterogeneity by predicted earnings).
 The author's placeholders (affiliation, e-mail, funding, competing interests, acknowledgements, repository link); the
 2.2pt overfull box on the title page, which comes from the placeholder footnote; ESS microdata (FC-1); DHS publication
 copy (FC-4).
+
+## Second review (27 Nov 2026)
+
+A second reading recommended submission after a short list of fixes. Each was done, and the points it said referees would
+still raise were tested where data allow (script 243, analysis log #90).
+
+| Review | Response |
+|---|---|
+| "The war roughly tripled the divergence" is causal; conclusion says conflict "accounts for" the war sites | Now "about 2.7 times as large"; the contrast's Holm failure stated next to it; conclusion reworded. |
+| How do the Amhara phone sites enter the six-site figure? | Stated: Tigray's four sites carry 263 in-person members and a divergence of 17.1 [11.6, 22.5]; in the two Amhara sites 120 of 161 were phone-interviewed and excluded, leaving 41. |
+| "Created a group" (abstract, conclusion), "created a stock" (Discussion) | Removed everywhere, including the highlights: the share waiting grew from 2 to 13 percent; the data do not separate the reform from the growth in candidates. |
+| Intro says men's NEET "rose in every schooling band" | The intro no longer makes the claim; Section 8 states that the rise is significant in the lowest and highest bands. |
+| Abstract 236 words | 188 words. The reviewer's 180-word draft was used as a base, with one hedge restored (attrition) and "numeracy" replaced by "mathematics achievement", since the vocabulary test does not single out numeracy. |
+| Introduction 1,900 words, about fifteen numbers in one paragraph | About 1,480 words; one number per claim; the war-site and poverty results added. |
+| "Local" is an assumption | Tested. Among the poorest two-fifths of households nationally the men's period effect is 6.3 [1.1, 11.5], overlapping the Young Lives range; it is no larger in rural areas (0.2) or the five Young Lives regions (0.9). The text now says poverty fits the gap and that the check is post hoc. |
+| Round 7 measurement shift | On the separate last-week items the NEET divergence is 6.4 [2.5, 10.3]. A shift common to every Round 7 item is not testable within Ethiopia; the India and Peru comparisons use the same Round 7 instrument. Stated in Section 6. |
+| Last-week employment flat (62 -> 64) while 12-month NEET rose | Reconciled in Section 7: men's last-week employment rose (71 -> 81) and 12-month work was flat while enrolment fell 38 -> 4, so school leavers became NEET; women's employment fell on both measures. The pooled last-week rate averages the two. |
+| War accounts for part of the headline | Added to the introduction: 17 points in Tigray, 5.9 elsewhere. |
+| Schooling result is a bounded null | Kept as stated: the NEET bound is the tight one; work leaves room for some protection (introduction, Section 8, conclusion). |
+| Lower trimming bound equals the raw rate | A coincidence: across 50 random draws of the trimmed observations it ranges from 6.7 to 7.2. Stated in Section 6. |
+
+Going further than the review asked: the conclusion's comparison of a national cross-section with the Young Lives 22-29
+change was replaced by a like-for-like statement; the farm-work paragraph now distinguishes the main-activity view from
+the item view, which had read as contradictory; and long sentences and semicolons were cut throughout the main text
+(analysis log #90).
