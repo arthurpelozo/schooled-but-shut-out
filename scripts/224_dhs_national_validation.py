@@ -312,6 +312,8 @@ def main():
     rob["ages_15_24"] = p1(D, ages=(15, 24))
     rob["usual_residents"] = p1({k: D[k][D[k].usual == 1] for k in ("ET2016", "ET2024")})
     rob["exclude_JulAug_2024"] = p1({"ET2016": D["ET2016"], "ET2024": D["ET2024"][~((D["ET2024"].year == 2024) & D["ET2024"].month.isin([7, 8]))]})
+    # post hoc (24 Nov 2026, #86): the window compared in Appendix D is July-September, so drop the same window
+    rob["exclude_JulSep_2024_posthoc"] = p1({"ET2016": D["ET2016"], "ET2024": D["ET2024"][~((D["ET2024"].year == 2024) & D["ET2024"].month.isin([7, 8, 9]))]})
     unw = {k: D[k].assign(w=1.0) for k in ("ET2016", "ET2024")}
     rob["unweighted"] = p1(unw)
     rob["neet_with_current_work"] = p1(D, y="neet7")

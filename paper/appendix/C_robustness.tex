@@ -5,41 +5,47 @@
 \begin{table}[h]
 \centering
 \caption{NEET divergence in Ethiopia by specification and estimator (percentage points)}\label{tab:specs}
+\begin{threeparttable}
 \footnotesize
-\begin{tabular}{@{}lrr@{}}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
 \toprule
-\multicolumn{3}{@{}l}{\emph{A. Specifications}} \\
-& Oaxaca--Blinder & Doubly robust \\
+\multicolumn{4}{@{}l}{\emph{A. Specifications}} \\
+& $N$ (OC/YC) & Oaxaca--Blinder [95\% CI] & Doubly robust \\
 \midrule
-Main (pre-specified predictors, site fixed effects) & 7.9 & 8.0 \\
-Without mathematics & 8.7 & 8.5 \\
-Older cohort's mathematics at 15 interpolated from ages 12 and 19 & 8.0 & 8.6 \\
-Adding receptive vocabulary & 7.8 & 8.0 \\
-Adding height-for-age, household size and ethnicity & 8.9 & 9.1 \\
-Adding month of interview & 9.7 & 9.7 \\
+Main (pre-specified predictors, site fixed effects) & 698/1,227 & 7.9 [3.4, 12.4] & 8.0 \\
+Without mathematics & 725/1,320 & 8.7 [4.3, 13.1] & 8.5 \\
+Older cohort's mathematics at 15 interpolated & 684/1,227 & 8.0 [3.9, 12.2] & 8.6 \\
+Adding receptive vocabulary & 598/994 & 7.8 [2.5, 13.2] & 8.0 \\
+Adding height-for-age, household size, ethnicity & 693/1,219 & 8.9 [4.2, 13.7] & 9.1 \\
+Adding month of interview & 694/1,215 & 9.7 [3.7, 15.7] & 9.7 \\
 \midrule
-\multicolumn{3}{@{}l}{\emph{B. Estimators (main specification)}} \\
+\multicolumn{4}{@{}l}{\emph{B. Estimators (main specification, 698/1,227)}} \\
 \midrule
-Younger cohort as reference & \multicolumn{2}{r}{7.8} \\
-Pooled coefficients & \multicolumn{2}{r}{7.0} \\
-Logit & \multicolumn{2}{r}{7.7} \\
-Gradient boosting & \multicolumn{2}{r}{7.3} \\
-Cross-fitted doubly robust, boosted nuisance functions & \multicolumn{2}{r}{7.7} \\
-Reweighting & \multicolumn{2}{r}{7.9} \\
+Younger cohort as reference & & 7.8 [3.7, 11.9] & \\
+Pooled coefficients & & 7.0 [3.2, 10.8] & \\
+Logit & & 7.7 [3.3, 12.0] & \\
+Gradient boosting & & 7.3 [2.4, 12.1] & \\
+Cross-fitted doubly robust, boosted nuisance functions & & 7.7 [2.5, 12.9] & \\
+Reweighting & & 7.9 [3.2, 12.7] & \\
 \bottomrule
 \end{tabular}
+\begin{tablenotes}[flushleft]\scriptsize
+\item \emph{Notes:} Young Lives Ethiopia, NEET at 22. Samples change with the predictors because observations missing an added predictor are dropped; the interpolation uses the older cohort's scores at 12 and 19. Intervals: site jackknife, $t(19)$.
+\end{tablenotes}
+\end{threeparttable}
 \end{table}
 
-\paragraph{Doubly robust estimator} The doubly robust estimate adds to the Oaxaca--Blinder prediction the reweighted mean residual of the older cohort, $\hat\Delta_{\mathrm{DR}} = \bar Y_{\mathrm{YC}} - \big[\bar{\hat m}_{\mathrm{YC}} + \sum_{i\in\mathrm{OC}} \omega_i (Y_i - \hat m_i) / \sum_{i\in\mathrm{OC}} \omega_i\big]$, with $\hat m$ the older cohort's linear prediction and $\omega$ the reweighting factor of Section~\ref{sec:strategy}. It is consistent if either the outcome model or the propensity model is correctly specified.
+\paragraph{Doubly robust estimator} The doubly robust estimate adds to the Oaxaca--Blinder prediction of equation~\eqref{eq:ob} the reweighted mean residual of the older cohort, $\hat\Delta_{\mathrm{DR}} = \bar Y_{\mathrm{YC}} - \big[\bar{\hat m}_{\mathrm{YC}} + \sum_{i\in\mathrm{OC}} \omega_i (Y_i - \hat m_i) / \sum_{i\in\mathrm{OC}} \omega_i\big]$, with $\hat m$ the older cohort's linear prediction and $\omega$ the reweighting factor of Section~\ref{sec:strategy}. It is consistent if either the outcome model or the propensity model is correctly specified.
 
 \paragraph{Overlap} The estimated probability of belonging to the younger cohort, given preparation and site, ranges from 0.10 to 0.93 in the older cohort and from 0.17 to 0.93 in the younger; no observation lies outside $[0.05, 0.95]$, so trimming at those values leaves the estimates unchanged. The largest normalised reweighting weight is 0.6 percent, and the effective sample size of the reweighted older cohort is 487 of 698.
 
-\paragraph{Attrition and missing outcomes} Trimming bounds give $[6.7, 15.0]$ points. Adding the young people who migrated abroad and counting all of them as not NEET gives 7.2 points; counting all as NEET gives 10.0. The 126 younger-cohort members interviewed by phone in insecure Amhara sites have no 12-month work or enrolment data; counting all of them as not NEET gives 7.0 points and counting all as NEET gives 15.6.
+\paragraph{Attrition and missing outcomes} Trimming bounds, which drop the 12.5 percent of the older cohort by which its retention exceeded the younger cohort's, give $[6.7, 15.0]$ points; the upper bound drops every older-cohort NEET member, because 12.5 percent exceeds its NEET rate. Adding the young people who migrated abroad and counting all of them as not NEET gives 7.2 points; counting all as NEET gives 10.0. The 126 younger-cohort members interviewed by phone in insecure Amhara sites have no 12-month work or enrolment data; counting all of them as not NEET gives 7.0 points and counting all as NEET gives 15.6.
 
 \paragraph{Selection on unobservables} Coefficient-stability bounds imply that unobserved confounding would need to be 9.4 times as important as the observed predictors to explain the divergence away (11.6 with the \texttt{regsensitivity} implementation and $R^2_{\max} = 1.3 R^2$). The robustness value is 0.107 (0.066 at the 5 percent level), against a partial $R^2$ of 0.013 for the cohort indicator. Allowing the controls to be endogenous \citep{DiegertEtAl2022}, the breakdown value of relative selection on unobservables is 0.40 to 0.43; overturning the sign would require relative selection and outcome confounding of at least (0.5, 1.07) or (1.0, 0.62), and is impossible when relative selection is at most 0.25.
 
 \paragraph{Earnings} The fall in real pay of paid employees holds for hourly pay ($-0.20$ log points), the median ($-0.38$), winsorised pay ($-0.26$), excluding ambiguous pay-period records ($-0.26$), and for men ($-0.30$) and women ($-0.20$) separately, all with $p<0.02$.
 
-For own-account workers the 2016 activity table records, for each activity, the cash payment received or expected per pay period; the 2023 table records the net earnings from the activity per period. Both are converted to monthly amounts with the paid-employee rules and deflated in the same way. The 2016 questionnaire also asks the net earnings of the main activity after production costs, but the item is not in the released files. In 2023, 50 owners of a non-farm business also report its annual income after expenses; that income is a median 0.47 times twelve months of their activity earnings, 46 percent of the pairs lie within a factor of two, and the rank correlation is 0.57. Including farm own-account work, the share fell by 3.3 points (95 percent confidence interval $-6.6$ to 0.0) and the mean log gap is $+0.31$ ($-0.19$ to 0.82; trimming bounds $-0.36$ to 0.86). Across all cash earners the share fell by 6.6 points ($-11.1$ to $-2.2$), the median by 0.26 log points and the mean by 0.13 ($p=0.054$; trimming bounds $-0.38$ to 0.08). The analysis (script 235) was added in revision; its readings were written in the script header before the estimates were computed.
+For own-account workers the 2016 activity table records, for each activity, the cash payment received or expected per pay period; the 2023 table records the net earnings from the activity per period. Both are converted to monthly amounts with the paid-employee rules and deflated in the same way. The 2016 questionnaire also asks the net earnings of the main activity after production costs, but the item is not in the released files. In 2023, 50 owners of a non-farm business also report its annual income after expenses; that income is a median 0.47 times twelve months of their activity earnings, 46 percent of the pairs lie within a factor of two, and the rank correlation is 0.57. Including farm own-account work, the share fell by 3.3 points (95 percent confidence interval $-6.6$ to 0.0) and the mean log gap is $+0.31$ ($-0.19$ to 0.82; trimming bounds $-0.36$ to 0.86). Across all cash earners the share fell by 6.6 points ($-11.1$ to $-2.2$), the median by 0.26 log points and the mean by 0.13 ($p=0.054$; trimming bounds $-0.38$ to 0.08). The analysis is post hoc: it was added after the main results were seen, with its readings written down before the estimates were computed.
 
-\paragraph{Numeracy contrast} Within exact grades the contrast is $-9.95$ points ($p=0.059$); a continuous interaction of mathematics and grade gives $-4.6$ points ($p=0.035$); terciles give $-8.7$ points ($p=0.037$); receptive vocabulary gives $-4.4$ points (not significant). A hump-shaped profile of the divergence over predicted tertiary entry appears when ranking by one predicted outcome but not by another, so it is not used.
+\paragraph{Numeracy contrast} Within exact grades the contrast is $-9.95$ points ($p=0.059$); a continuous interaction of mathematics and grade gives $-4.6$ points ($p=0.035$); terciles give $-8.7$ points ($p=0.037$); receptive vocabulary gives $-4.4$ points (not significant), and the difference between the mathematics and vocabulary contrasts is not significant (Section~\ref{sec:insurance}). A hump-shaped profile of the divergence over predicted tertiary entry appears when ranking by one predicted outcome but not by another, so it is not used.
