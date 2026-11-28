@@ -123,7 +123,7 @@ def oster_delta(d, xc, y, cohort_col="yc", rmax_mult=1.3):
             "reading": "delta > 1: unobservables would need to be more important than observables to explain the result away"}
 
 
-def shapley_decomp(d, xc, rng, B=199):
+def shapley_decomp(d, xc, rng, B=999):  # 199 -> 999 draws on 24 Nov 2026 (#81): too few for stable 95% limits
     """Three-link sequential decomposition of the YC-OC predicted NEET difference."""
     links = ("R", "E", "N")
     def models(dd):

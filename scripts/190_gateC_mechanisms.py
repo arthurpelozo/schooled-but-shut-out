@@ -102,7 +102,19 @@ def ri_diff(site_vals: pd.Series, exposed: set, rng):
 
 
 def education_flags(df):
-    """reached end of G12 by 22 (codes 1,2,7 / R5 1,2 or highest grade 12), ever tertiary, first G12 class, G12 failure."""
+    """reached end of G12 by 22 (codes 1,2,7 / R5 1,2 or highest grade 12), ever tertiary, first G12 class, G12 failure.
+
+    Correction of 24 Nov 2026 (ANALYSIS_LOG #81, found in review): the Round 5 education history of the older cohort
+    covers only the four school years before the interview (about 2012/13-2015/16, ages 18-21), so older-cohort members
+    who finished grade 12 before 2012/13 were not flagged (58 university entrants had no grade-12 flag; 40 of the 51
+    missed had highest grade 12 already in Round 4). The 'highest grade 12' clause also read the grade at 15 (the
+    column passed in by gb.build), not at 22. Fixed: 'highest grade 12' now uses the constructed highest grade completed
+    at the age-22 round (Round 5 for the older cohort, Round 7 for the younger). The younger cohort is unaffected (its
+    Round 7 history covers 2016-2023 and already flags everyone with highest grade 12). University entry is not used as
+    a proxy, because some older-cohort entrants came through TVET without grade 12.
+    """
+    con = pd.read_stata(gb.CON / "ethiopia_constructed_r1r7.dta", convert_categoricals=False, columns=["childid", "yc", "round", "hghschoolgrade"])
+    hg22 = pd.concat([con[(con.yc == 0) & (con["round"] == 5)], con[(con.yc == 1) & (con["round"] == 7)]]).set_index("childid").hghschoolgrade
     e5 = pd.read_stata(E5, convert_categoricals=False)
     e5 = pd.DataFrame({"childid": e5.CHILDCODE.map(lambda x: "ET" + str(int(x)).zfill(6)), "code": e5.EDGRADER5, "comp": e5.CMPGRDR5, "year": np.nan})
     e7 = pd.read_stata(E7, convert_categoricals=False)
@@ -114,7 +126,7 @@ def education_flags(df):
         univ = set(e[e.code.isin(UNIV)].childid)
         fail = set(e[(e.code == 12) & (e.comp == 2)].childid)
         m = out.yc == yc
-        hg = out.loc[m, "hghschoolgrade"] == 12
+        hg = out.loc[m, "childid"].map(hg22) == 12
         out.loc[m, "reach_g12"] = (hg | out.loc[m, "childid"].isin(g12_end)).astype(float)
         out.loc[m, "ever_tert"] = out.loc[m, "childid"].isin(tert).astype(float)
         out.loc[m, "ever_univ"] = out.loc[m, "childid"].isin(univ).astype(float)

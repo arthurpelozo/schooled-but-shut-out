@@ -402,38 +402,38 @@
   }
  },
  "C10_shapley": {
-  "model_total_pp": 7.639132992036532,
+  "model_total_pp": 7.745161578056213,
   "model_total_ci_pp": [
-   2.9573652408046707,
-   11.152040365903837
+   3.1999786935050225,
+   11.487584564360759
   ],
   "shapley_pp": {
    "reach end of G12": {
-    "pp": -0.45525475248395414,
+    "pp": -0.24962084558727815,
     "ci_pp": [
-     -1.0450096384685075,
-     0.43591033296762743
+     -0.6456588714064954,
+     0.1886374832157326
     ],
-    "share_of_total": -0.05959508139975278
+    "share_of_total": -0.03222926249782964
    },
    "enrolled at 22 | R": {
-    "pp": 2.978865635752234,
+    "pp": 2.192378434028573,
     "ci_pp": [
-     1.0453136151099118,
-     5.895954017776807
+     0.48268607622440063,
+     4.638176022693232
     ],
-    "share_of_total": 0.38994813139888695
+    "share_of_total": 0.2830642604332587
    },
    "NEET | not enrolled, R": {
-    "pp": 5.1155221087682525,
+    "pp": 5.802403989614918,
     "ci_pp": [
-     0.0652133045252481,
-     8.821570011954092
+     0.9368517351764601,
+     9.709230205622521
     ],
-    "share_of_total": 0.6696469500008658
+    "share_of_total": 0.7491650020645709
    }
   },
-  "B": 199
+  "B": 999
  },
  "C11_oster": {
   "E1_NEET_pooled": {
@@ -446,21 +446,21 @@
    "reading": "delta > 1: unobservables would need to be more important than observables to explain the result away"
   },
   "tertiary_given_reached_G12": {
-   "beta_uncontrolled": -0.28156894517706665,
-   "beta_controlled": -0.3728967941794118,
-   "R2_uncontrolled": 0.25636891803122197,
-   "R2_controlled": 0.40997068360293987,
-   "R_max": 0.5329618886838219,
-   "delta_for_beta_zero": -3.26936395169858,
+   "beta_uncontrolled": -0.2528483890121568,
+   "beta_controlled": -0.2703072315792029,
+   "R2_uncontrolled": 0.2710004584775352,
+   "R2_controlled": 0.400523643780909,
+   "R_max": 0.5206807369151817,
+   "delta_for_beta_zero": -14.36296535073475,
    "reading": "delta > 1: unobservables would need to be more important than observables to explain the result away"
   },
   "NEET_given_not_enrolled_never_G12": {
-   "beta_uncontrolled": 0.09713716804271086,
-   "beta_controlled": 0.09752236449622156,
-   "R2_uncontrolled": 0.04177433582340362,
-   "R2_controlled": 0.1293548663735664,
-   "R_max": 0.16816132628563635,
-   "delta_for_beta_zero": -112.18076497487344,
+   "beta_uncontrolled": 0.1045554651926403,
+   "beta_controlled": 0.10334265803905272,
+   "R2_uncontrolled": 0.045724201405060394,
+   "R2_controlled": 0.13160303814077667,
+   "R_max": 0.17108394958300968,
+   "delta_for_beta_zero": 39.17318600740151,
    "reading": "delta > 1: unobservables would need to be more important than observables to explain the result away"
   }
  },
@@ -505,8 +505,8 @@
      "n_yc": 600,
      "E1_pp": -6.623660541698994,
      "null_band_pp": [
-      -9.011930346043542,
-      8.61222543424991
+      -9.941446430931174,
+      8.711197013424318
      ],
      "outside_null": false
     },
@@ -515,8 +515,8 @@
      "n_yc": 593,
      "E1_pp": -1.6015362007244354,
      "null_band_pp": [
-      -8.199446078333155,
-      8.747914482824093
+      -8.610431985482657,
+      7.243089392963917
      ],
      "outside_null": false
     },
@@ -525,8 +525,8 @@
      "n_yc": 607,
      "E1_pp": -2.748947694497515,
      "null_band_pp": [
-      -4.98452274704383,
-      7.6100355061246505
+      -4.864731797757589,
+      7.540178753656614
      ],
      "outside_null": false
     }
@@ -557,8 +557,8 @@
      "n_yc": 542,
      "E1_pp": -1.3744998920055427,
      "null_band_pp": [
-      -5.124220549810109,
-      4.368586918975222
+      -5.154007296662948,
+      4.734625234043324
      ],
      "outside_null": false
     },
@@ -567,8 +567,8 @@
      "n_yc": 520,
      "E1_pp": 2.2501737284047363,
      "null_band_pp": [
-      -9.478416044235907,
-      5.617807484180193
+      -8.762201335926658,
+      5.788747602195325
      ],
      "outside_null": false
     },
@@ -577,8 +577,8 @@
      "n_yc": 546,
      "E1_pp": -3.1867388233160954,
      "null_band_pp": [
-      -4.260911054550707,
-      6.792874937887968
+      -4.101923671134692,
+      7.412682108628801
      ],
      "outside_null": false
     }
@@ -604,13 +604,13 @@
   }
  },
  "C13_holm_family": {
-  "190 L2_ever_tertiary_given_reached_G12": {
-   "p_raw": 6.754641073326514e-05,
-   "p_holm": 0.0007430105180659166
-  },
   "190 L3b_NEET_given_not_enrolled_and_never_reached_G12": {
-   "p_raw": 0.0006560647442856308,
-   "p_holm": 0.006560647442856308
+   "p_raw": 0.00010571283093236348,
+   "p_holm": 0.0011628411402559982
+  },
+  "190 L2_ever_tertiary_given_reached_G12": {
+   "p_raw": 0.00011585062520048559,
+   "p_holm": 0.0011628411402559982
   },
   "190 L3_NEET_given_not_enrolled_at_22": {
    "p_raw": 0.001196020809985735,

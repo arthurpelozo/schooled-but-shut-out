@@ -1,0 +1,292 @@
+{
+ "prespecified_in_docstring": true,
+ "post_hoc": true,
+ "W1_pay": {
+  "adjusted_ob": {
+   "est": -0.3224149870299069,
+   "se": 0.08472369812097907,
+   "ci": [
+    -0.4997437251755402,
+    -0.14508624888427354
+   ],
+   "p": 0.0011947139772357062,
+   "G": 20
+  },
+  "raw": {
+   "est": -0.23647307512063165,
+   "se": 0.06982508150605422,
+   "ci": [
+    -0.3826186503138207,
+    -0.09032749992744263
+   ],
+   "p": 0.003096552894801974,
+   "G": 20
+  },
+  "n": [
+   228,
+   355
+  ]
+ },
+ "W2_deflator": {
+  "cpi_cumulative_2016_2023": 3.883785137239934,
+  "breakeven_cumulative_price_rise": 3.065887704776731,
+  "breakeven_annual_inflation_pct": 17.35673943044742,
+  "cpi_annual_inflation_pct": 21.388994383018755,
+  "gdp_deflator": "series not on disk"
+ },
+ "W3_site_pay_vs_job_loss": {
+  "slope_pp_per_unit": 0.39969606603022423,
+  "se_pp": 0.3756636976207977,
+  "p_hc2_t": 0.3014066907376436,
+  "p_ri": 0.2355,
+  "site_sd_of_x": 0.2564486029025814,
+  "slope_pp_per_site_sd": 0.10250149771910894,
+  "mde_pp_per_site_sd": 0.26974760516499985,
+  "G": 20,
+  "controls": [],
+  "units": "log points of pay per unit (share) of job loss, and per site SD",
+  "sites_with_employees_in_both": 20
+ },
+ "W4_reservation_wages_neet": {
+  "NEET": {
+   "n_all": [
+    27,
+    64
+   ],
+   "n_with_preparation": [
+    19,
+    55
+   ],
+   "median_oc_all": 1200.0,
+   "median_yc_all": 901.1827061286206,
+   "median_oc": 1500.0,
+   "median_yc_raw": 901.1827061286206,
+   "median_yc_reweighted": 772.4423195388175,
+   "mean_log_gap_raw": -0.3409728435922643,
+   "mean_log_gap_reweighted": -0.5419292193151088,
+   "kish_ess_yc": 30.839748436214574
+  },
+  "not_working_last_week": {
+   "n_all": [
+    90,
+    235
+   ],
+   "n_with_preparation": [
+    67,
+    211
+   ],
+   "median_oc_all": 1150.0,
+   "median_yc_all": 1029.9230927184235,
+   "median_oc": 1100.0,
+   "median_yc_raw": 1029.9230927184235,
+   "median_yc_reweighted": 1029.923092718423,
+   "mean_log_gap_raw": -0.02305151607387934,
+   "mean_log_gap_reweighted": -0.13359058357162024,
+   "kish_ess_yc": 116.38872301365016
+  }
+ },
+ "M1_work_item_labels": {
+  "Ethiopia": {
+   "R5": {
+    "WRMM12R5": "Worked on a farm owned or rented by you or any member of your household, (e.g. a",
+    "WRNO12R5": "Worked for someone who is NOT a member of your household  (e.g. a company, the g",
+    "WROW12R5": "Worked on your own account or in a business enterprise belonging to you or someo"
+   },
+   "R7": {
+    "lst12frmr7": "During last 12 months, worked on farm owned/rented by member of household",
+    "lst12nhsr7": "During last 12 months, worked for someone NOT member of household (company, gove",
+    "lst12bsnr7": "During last 12 months, worked on own account/business enterprise belonging to yo"
+   }
+  },
+  "India": {
+   "R5": {
+    "WRMM12R5": "Worked on a farm owned or rented by you or any member of your household, (e.g. c",
+    "WRNO12R5": "Worked for someone who is NOT a member of your household (e.g. a company, the go",
+    "WROW12R5": "Worked on your own account or in a business enterprise belonging to you or someo"
+   },
+   "R7": {
+    "lst12frmr7": "During last 12 months, worked on farm owned/rented by member of household",
+    "lst12nhsr7": "During last 12 months, worked for someone NOT member of household (company, gove",
+    "lst12bsnr7": "During last 12 months, worked on own account/business enterprise belonging to yo"
+   }
+  },
+  "Peru": {
+   "R5": {
+    "W12MEMR5": "Worked on a farm owned or rented by a member of your household, (e.g. cultivatin",
+    "W12NOMR5": "Worked for someone who is NOT a member of your household (e.g. a company, the go",
+    "W12OWNR5": "Worked on your own account or in a business enterprise belonging to you or someo"
+   },
+   "R7": {
+    "lst12frmr7": "SAY: Now I would like to ask you about your current and previous paid and unpaid",
+    "lst12nhsr7": "At any time during the last 12 months, have you done for at least one hour any o",
+    "lst12bsnr7": "At any time during the last 12 months, have you done for at least one hour any o"
+   }
+  }
+ },
+ "M2_divergence_by_work_item": {
+  "farm": {
+   "est": -5.359666105487659,
+   "se": 4.265850329635322,
+   "ci": [
+    -14.288193457919807,
+    3.568861246944488
+   ],
+   "p": 0.2241953928775614,
+   "G": 20,
+   "oc_mean": 0.3667621776504298,
+   "yc_mean": 0.2754686226568867
+  },
+  "nonhh": {
+   "est": -1.4851918965762156,
+   "se": 4.186092009933468,
+   "ci": [
+    -10.246783167333197,
+    7.276399374180766
+   ],
+   "p": 0.7266531132495657,
+   "G": 20,
+   "oc_mean": 0.38825214899713467,
+   "yc_mean": 0.3561532192339038
+  },
+  "own": {
+   "est": -7.4677041683476055,
+   "se": 3.4354921407248287,
+   "ci": [
+    -14.658271857615206,
+    -0.2771364790800021
+   ],
+   "p": 0.042575617645398994,
+   "G": 20,
+   "oc_mean": 0.2636103151862464,
+   "yc_mean": 0.19559902200489
+  },
+  "nonfarm_any": {
+   "est": -10.488426371337777,
+   "se": 3.5743880366970133,
+   "ci": [
+    -17.969706511933754,
+    -3.0071462307418044
+   ],
+   "p": 0.008510930285561224,
+   "G": 20,
+   "oc_mean": 0.6088825214899714,
+   "yc_mean": 0.5012224938875306
+  },
+  "work12": {
+   "est": -12.257199610026536,
+   "se": 3.527610449173772,
+   "ci": [
+    -19.640573134729177,
+    -4.873826085323894
+   ],
+   "p": 0.0025371493657940893,
+   "G": 20,
+   "oc_mean": 0.7879656160458453,
+   "yc_mean": 0.6479217603911981
+  }
+ },
+ "J_job_loss_men": {
+  "Ethiopia_19_22": {
+   "est": 9.217877094972067,
+   "se": 2.795732178912005,
+   "ci": [
+    3.366342394826016,
+    15.069411795118118
+   ],
+   "p": 0.003789818744797691,
+   "G": 20,
+   "n_working_at_start": 358
+  },
+  "Ethiopia_22_29": {
+   "est": 10.15625,
+   "se": 2.8456552072018417,
+   "ci": [
+    4.200225200774415,
+    16.112274799225585
+   ],
+   "p": 0.0020476854381366134,
+   "G": 20,
+   "n_working_at_start": 256
+  },
+  "India_19_22": {
+   "est": 9.365558912386707,
+   "se": 2.660630709951302,
+   "ci": [
+    3.796794836561297,
+    14.934322988212116
+   ],
+   "p": 0.002288759622424235,
+   "G": 20,
+   "n_working_at_start": 331
+  },
+  "India_22_29": {
+   "est": 2.949852507374631,
+   "se": 1.3197006306883547,
+   "ci": [
+    0.18768734272614918,
+    5.712017672023113
+   ],
+   "p": 0.03760336466517763,
+   "G": 20,
+   "n_working_at_start": 339
+  },
+  "Peru_19_22": {
+   "est": 8.016877637130802,
+   "se": 1.9745773986506987,
+   "ci": [
+    3.8840396444639955,
+    12.149715629797608
+   ],
+   "p": 0.0006679943181791401,
+   "G": 20,
+   "n_working_at_start": 237
+  },
+  "Peru_22_29": {
+   "est": 0.8849557522123894,
+   "se": 0.6073877600346378,
+   "ci": [
+    -0.3863214398932613,
+    2.15623294431804
+   ],
+   "p": 0.16144923318556206,
+   "G": 20,
+   "n_working_at_start": 226
+  },
+  "Ethiopia_minus_India_19_22": {
+   "est": -0.14768181741463948,
+   "se": 3.8594137107778477,
+   "ci": [
+    -7.712132690539221,
+    7.416769055709942
+   ],
+   "p": 0.9694761170343207
+  },
+  "Ethiopia_minus_Peru_19_22": {
+   "est": 1.2009994578412648,
+   "se": 3.422729074797803,
+   "ci": [
+    -5.5075495287624285,
+    7.909548444444958
+   ],
+   "p": 0.725671300758983
+  },
+  "Ethiopia_minus_India_22_29": {
+   "est": 7.206397492625369,
+   "se": 3.1367759424151096,
+   "ci": [
+    1.0583166454917539,
+    13.354478339758984
+   ],
+   "p": 0.021596535171554205
+  },
+  "Ethiopia_minus_Peru_22_29": {
+   "est": 9.27129424778761,
+   "se": 2.9097548778745694,
+   "ci": [
+    3.568174687153454,
+    14.974413808421765
+   ],
+   "p": 0.0014411496564345034
+  }
+ }
+}

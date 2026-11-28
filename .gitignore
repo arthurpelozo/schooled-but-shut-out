@@ -30,3 +30,6 @@ paper/*.synctex.gz
 paper/*.fls
 paper/*.fdb_latexmk
 paper/*.pdf
+
+# Pre-submission review reports (local working notes)
+paper/reviews/
