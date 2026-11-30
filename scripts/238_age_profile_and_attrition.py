@@ -145,9 +145,9 @@ def yl_attrition():
         slope = na / n
         o["D_OC_attritor_rate_line"] = {"intercept_pp": float(100 * base), "slope_pp_per_unit_q": float(100 * slope), "stayers_neet29_pct": float(100 * pan[~att].neet29.mean())}
         if lab == "men":
-            for A in (0.2, 0.1):
+            for A in (0.2, 0.1, 0.2 * 7 / 3):   # 0.2 x 7/3: the scaled upper bound adopted on 30 Nov 2026 (#91)
                 q_star = ((DELTA["men"] + A) / 100 - base) / slope   # C = Delta - D_OC + A = 0
-                o[f"breakdown_attritor_neet29_rate_for_C0_A{A}"] = float(100 * q_star)
+                o[f"breakdown_attritor_neet29_rate_for_C0_A{round(A, 3)}"] = float(100 * q_star)
         pan["tigray"] = pan.site.map(TIGRAY).fillna(False)
         for tg, nm in ((True, "tigray_sites"), (False, "other_sites")):
             sub = pan[(pan.tigray == tg) & ~att]

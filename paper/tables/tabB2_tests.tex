@@ -8,18 +8,18 @@
 \toprule
 Family & Test & Estimate (pp) & Raw $p$ & Adjusted $p$ & Correction \\
 \midrule
-Primary & NEET divergence, Ethiopia & +7.9 & 0.001 & -- & Wild bootstrap \\
-Secondary (Romano--Wolf) & NEET, women & +8.8 &  & 0.027 & Step-down \\
-Secondary (Romano--Wolf) & NEET, men & +7.0 &  & $<$0.001 & Step-down \\
-Secondary (Romano--Wolf) & Work, all & $-$12.3 &  & 0.002 & Step-down \\
-Secondary (Romano--Wolf) & Work, women & $-$17.5 &  & 0.002 & Step-down \\
-Secondary (Romano--Wolf) & Work, men & $-$7.8 &  & 0.076 & Step-down \\
-Secondary (Romano--Wolf) & Enrolment, all & $-$4.6 &  & 0.277 & Step-down \\
-Secondary (Romano--Wolf) & Enrolment, women & $-$0.6 &  & 0.896 & Step-down \\
-Secondary (Romano--Wolf) & Enrolment, men & $-$8.7 &  & 0.076 & Step-down \\
-Secondary (Romano--Wolf) & Any tertiary, all & $-$12.5 &  & $<$0.001 & Step-down \\
-Secondary (Romano--Wolf) & Any tertiary, women & $-$13.4 &  & 0.019 & Step-down \\
-Secondary (Romano--Wolf) & Any tertiary, men & $-$11.8 &  & 0.001 & Step-down \\
+Primary & NEET divergence, Ethiopia & +7.9 & 0.001 & -- & None (single test) \\
+Secondary (Romano--Wolf) & NEET, women & +8.8 & -- & 0.027 & Step-down \\
+Secondary (Romano--Wolf) & NEET, men & +7.0 & -- & $<$0.001 & Step-down \\
+Secondary (Romano--Wolf) & Work, all & $-$12.3 & -- & 0.002 & Step-down \\
+Secondary (Romano--Wolf) & Work, women & $-$17.5 & -- & 0.002 & Step-down \\
+Secondary (Romano--Wolf) & Work, men & $-$7.8 & -- & 0.076 & Step-down \\
+Secondary (Romano--Wolf) & Enrolment, all & $-$4.6 & -- & 0.277 & Step-down \\
+Secondary (Romano--Wolf) & Enrolment, women & $-$0.6 & -- & 0.896 & Step-down \\
+Secondary (Romano--Wolf) & Enrolment, men & $-$8.7 & -- & 0.076 & Step-down \\
+Secondary (Romano--Wolf) & Any tertiary, all & $-$12.5 & -- & $<$0.001 & Step-down \\
+Secondary (Romano--Wolf) & Any tertiary, women & $-$13.4 & -- & 0.019 & Step-down \\
+Secondary (Romano--Wolf) & Any tertiary, men & $-$11.8 & -- & 0.001 & Step-down \\
 Mechanisms (Holm, 10) & NEET, not enrolled, never grade 12 & +12.2 & $<$0.001 & 0.001 & Holm \\
 Mechanisms (Holm, 10) & Tertiary, given reaching grade 12 & $-$28.5 & $<$0.001 & 0.001 & Holm \\
 Mechanisms (Holm, 10) & NEET, given not enrolled & +11.4 & 0.001 & 0.010 & Holm \\
@@ -33,13 +33,13 @@ Mechanisms (Holm, 10) & Trend in predicted tertiary & $-$4.9 & 0.501 & 0.645 & H
 Exam reform, adjacent grades (Holm, 4) & Adjacent grades 6 vs 7: tertiary (primary) & +0.0 & 0.996 & 1.000 & Holm \\
 Exam reform, adjacent grades (Holm, 4) & Adjacent grades 6 vs 7: NEET & +0.8 & 0.880 & 1.000 & Holm \\
 Exam reform, adjacent grades (Holm, 4) & Adjacent grades 6 vs 7: enrolled & +8.3 & 0.262 & 0.785 & Holm \\
-Exam reform, adjacent grades (Holm, 4) & Adjacent grades 6 vs 7: reached grade 12$^{b}$ & +22.1 & $<$0.001 & 0.003 & Holm \\
+Exam reform, adjacent grades (Holm, 4) & Adjacent grades 6 vs 7: reached grade 12$^{a}$ & +22.1 & $<$0.001 & 0.003 & Holm \\
 Learning vs years (Holm, 4) & Maths contrast, high grade & $-$9.9 & 0.007 & 0.030 & Holm \\
 Learning vs years (Holm, 4) & Maths contrast, low grade & +0.9 & 0.817 & 0.817 & Holm \\
 Learning vs years (Holm, 4) & Grade contrast, low maths & +6.5 & 0.241 & 0.722 & Holm \\
 Learning vs years (Holm, 4) & Grade contrast, high maths & $-$4.3 & 0.364 & 0.729 & Holm \\
-Bumping (Holm, 2) & Salaried work, maths contrast &  &  & 0.212 & Holm \\
-Bumping (Holm, 2) & High achievers into lower tiers &  &  & 0.146 & Holm \\
+Bumping (Holm, 2) & Salaried work, maths contrast & -- & -- & 0.212 & Holm \\
+Bumping (Holm, 2) & High achievers into lower tiers & -- & -- & 0.146 & Holm \\
 DHS national (Holm, 6) & Men, change 2016--24 & +3.7 & $<$0.001 & $<$0.001 & Holm \\
 DHS national (Holm, 6) & Men, acceleration & +3.4 & 0.002 & 0.005 & Holm \\
 DHS national (Holm, 6) & Women, change 2016--24 & $-$2.0 & 0.403 & 0.807 & Holm \\
@@ -51,7 +51,7 @@ Conflict dose (Holm, 2) & Zone dose, work 15--29 & +0.94 & 0.415 & 0.831 & Holm 
 \bottomrule
 \end{tabular}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} All tests named in the design documents and script headers before the corresponding outcome was computed, grouped by family as specified. Tests that fail their correction are listed alongside those that pass. Estimates in percentage points (the conflict dose: per log point of fatalities; trends: per unit of the ranking variable; head-teacher support: per 10 points of pupils contacted). WCR: wild cluster restricted bootstrap. ITT: classes assigned to the reformed exam by grade at 15 (intention to treat). Romano--Wolf and bumping rows report only the adjusted $p$, which the step-down procedure computes directly; the bumping tests are reported as $p$-values in their script. $^{b}$Progression check: the reform cannot affect reaching grade 12, and the placebo comparison of grades 7 and 8 gives the same difference ($+22.1$). Analyses added after results were seen (for example the sector decomposition, the channel of the maths contrast, the schooling gradients of Table~\ref{tab:schooling}, Panel A) are not listed and are labelled post hoc in the text.
+\item \emph{Notes:} All tests named in the design documents and script headers before the corresponding outcome was computed, grouped by family as specified. Tests that fail their correction are listed alongside those that pass. Estimates in percentage points (the conflict dose: per unit of $\log(1+\text{fatalities})$; trends: per unit of the ranking variable; school support in closures: per 10 points of pupils contacted by their school). Raw $p$: wild cluster restricted bootstrap (WCR) for the primary test and the conflict dose; site jackknife, $t(G-1)$, for the Young Lives links, trends, exam and learning contrasts; randomisation over site labels for the conflict-site contrast (sites weighted equally) and for school support; survey-design standard errors for the DHS tests. Exam timing, tertiary adjusted: among younger-cohort members who reached the end of grade 12 in the classes of 2018--2022, tertiary entry of the 2021--22 classes minus the earlier classes, holding preparation at 15 and site fixed. A dash marks a value the procedure does not produce. ITT: classes assigned to the reformed exam by grade at 15 (intention to treat). Romano--Wolf and bumping rows report only the adjusted $p$, which the step-down procedure computes directly; the bumping tests are reported as $p$-values in their script. $^{a}$Progression check: the reform cannot affect reaching grade 12, and the placebo comparison of grades 7 and 8 gives the same difference ($+22.1$). Analyses added after results were seen (for example the sector decomposition, the channel of the maths contrast, the schooling gradients of Table~\ref{tab:schooling}, Panel A) are not listed and are labelled post hoc in the text.
 \end{tablenotes}
 \end{threeparttable}
 \end{table*}

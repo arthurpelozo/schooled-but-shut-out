@@ -18,7 +18,7 @@ import importlib.metadata as md
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results"
-TAG = "2026_11_27_final"
+TAG = "2026_11_30_third"
 BASE = OUT / f"_repro_baseline_{TAG}"
 LOGS = OUT / f"_repro_logs_{TAG}"
 PY = sys.executable
@@ -30,7 +30,7 @@ CHAIN = ["170_gateA_official_outcomes.py", "172_gateA_preparation_premise.py", "
          "200_ste_posthoc_sensitivity.py", "201_exam_did_welfare_hump.py", "202_household_enterprise_exposure.py",
          "203_education_storyline.py", "204_crosscountry_education_insurance.py", "205_esps5_national_education.py",
          "206_exposure_retest_and_model_checks.py", "207_ess3_vs_esps5_national_change.py", "208_crosscountry_sector_exposure.py", "208b_crosscountry_exposure_posthoc.py",
-         "209_nigeria_external_test.py", "210a_export_dmp_input.py", "210b_dmp_sensitivity.R", "210c_dmp_frontier_posthoc.R", "211_audit_netting_fixes.py", "212_documented_checks.py", "213_robustness_headlines.py", "214_expected_vs_realised_channels.py", "215_formal_model_validation.py", "216_interim_national_2013_2021.py", "217_crosscountry_series_break_robustness.py", "218_urban_series_2013_2022.py", "219_bumping_job_ladder.py", "220_entry_vs_separation.py", "221_time_reallocation_by_sex.py", "222_model_calibration_counterfactual.py", "223_dhs_ingest.py", "224_dhs_national_validation.py", "225_dhs_zone_conflict_did.py", "226_conflict_revision_diagnostics.py", "227_yl_conflict_attribution_by_region.py", "228_why_differ_from_literature.py", "229_final_audit_checks.py", "230_tigray_comparison_consistency.py", "232_calibration_bins.py", "233_tigray_levels_se.py", "234_referee_checks.py", "235_self_employment_earnings.py", "236_demand_vs_crowding.py", "237_protection_outside_gate.py", "238_age_profile_and_attrition.py", "239_numeracy_falsification.py", "240_pay_and_work_measurement.py", "241_divergence_by_war_exposure.py", "242_numeracy_older_cohort.py", "243_second_review_checks.py", "231_paper_exhibits.py"]
+         "209_nigeria_external_test.py", "210a_export_dmp_input.py", "210b_dmp_sensitivity.R", "210c_dmp_frontier_posthoc.R", "211_audit_netting_fixes.py", "212_documented_checks.py", "213_robustness_headlines.py", "214_expected_vs_realised_channels.py", "215_formal_model_validation.py", "216_interim_national_2013_2021.py", "217_crosscountry_series_break_robustness.py", "218_urban_series_2013_2022.py", "219_bumping_job_ladder.py", "220_entry_vs_separation.py", "221_time_reallocation_by_sex.py", "222_model_calibration_counterfactual.py", "223_dhs_ingest.py", "224_dhs_national_validation.py", "225_dhs_zone_conflict_did.py", "226_conflict_revision_diagnostics.py", "227_yl_conflict_attribution_by_region.py", "228_why_differ_from_literature.py", "229_final_audit_checks.py", "230_tigray_comparison_consistency.py", "232_calibration_bins.py", "233_tigray_levels_se.py", "234_referee_checks.py", "235_self_employment_earnings.py", "236_demand_vs_crowding.py", "237_protection_outside_gate.py", "238_age_profile_and_attrition.py", "239_numeracy_falsification.py", "240_pay_and_work_measurement.py", "241_divergence_by_war_exposure.py", "242_numeracy_older_cohort.py", "243_second_review_checks.py", "244_third_review_core.py", "245_third_review_extensions.py", "246_informality_interaction.py", "231_paper_exhibits.py"]
 TOL = 1e-9
 
 

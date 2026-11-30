@@ -633,12 +633,12 @@
  "Q5_women_split": {
   "D22_women_pp": 10.415424368912744,
   "P_men_bounds_pp": [
-   8.629771662763467,
+   8.3631049960968,
    14.229771662763467
   ],
   "ratio_Pw_over_Pm_at_which_women_cohort_component_is_zero": [
    0.7319459943386073,
-   1.2069177234264696
+   1.2454016030856716
   ],
   "reading": "the women's cohort component is <= 0 whenever the women's period effect is at least this fraction of the men's"
  }

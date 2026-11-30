@@ -117,3 +117,41 @@ Going further than the review asked: the conclusion's comparison of a national c
 change was replaced by a like-for-like statement; the farm-work paragraph now distinguishes the main-activity view from
 the item view, which had read as contradictory; and long sentences and semicolons were cut throughout the main text
 (analysis log #90).
+
+## Third review (30 Nov 2026)
+
+The third reading (3 critical, 11 major and 60 minor findings after verification) recommended revising before sending to
+referees, and rated the contribution significant. Every finding was acted on. The new analyses are in scripts 244-246
+(analysis log #91-#93); the text changes are logged as #94. All new analyses are post hoc, with their readings written into
+the script headers before the estimates were computed.
+
+### Critical
+
+| Finding | Response |
+|---|---|
+| The men's period bounds treat D_OC and Delta as known; the age bound comes from a different transition | Confidence sets added (Imbens-Manski, joint site jackknife, correlation 0.59). The period effect is positive at 95 percent (4.4 to 18.2) and accounts for at least about 60 percent of the men's divergence; the cohort component's set (-10.5 to 2.0) cannot be signed, and the paper now says so in the abstract, introduction and conclusion. The upper age bound is now scaled to seven years (0.47; the national profile was already scaled), which moves the bounds to [8.4, 14.2] and [-7.2, -1.3]. Age profiles for schooled men are flat or falling (9+ years -2.3; weighted to the older cohort's schooling -0.6), and within the older cohort the 22-29 rise appears among men already out of school at 22 (+6.0, against -7.4 in India), so the move out of school does not explain it. |
+| The insurance claim rests on the NEET margin, which the paper itself calls a poor measure | Claims are now margin-specific. NEET: protection above about half the gap ruled out. Work among the not enrolled: slope -0.30, protection above 6.9 points (60 percent of the shortfall) ruled out. Overall work: the protective point estimate (+1.66) comes from those still enrolled (+3.9); the more schooled were less often enrolled than predicted (-3.8). Incumbents: job loss 22-29 did not fall with grade more in Ethiopia than in India (-1.1, n.s., wide). Title kept; abstract and introduction state each margin. |
+| No results outside the war-exposed sites | New Appendix Table C.2 re-estimates everything on the 14 sites away from the war and the 16 outside Tigray. The divergence (5.9), the period set, job loss, pay and the waiting group hold. Three results weaken and the paper says so where each is discussed: the achievement contrast (-6.4, n.s.), the NEET-among-not-enrolled link, and the NEET slope, which falls to zero while the work slope becomes protective (+3.1, 0.03 to 6.25). |
+
+### Major
+
+| Finding | Response |
+|---|---|
+| Restructure around the insurance claim | Introduction opens with the question; old Sections 6-7 merged into one section that establishes the divergence and the period shock; old Sections 8-9 merged into one section on schooling, the gate and the waiting group, and achievement; the "second contribution" paragraph removed; the discussion closes on years against achievement and the cross-country informality test (script 246). |
+| Schooling-insurance wording overstates a reduced form | "The more schooled were hit no less"; slopes described with their intervals; sector exposure of the more schooled (51 to 88 percent non-farm) brought into the main text as the offsetting channel. |
+| Pay is not independent evidence for the period | Pay now presented as evidence on demand against queueing, conditional on the period. Added the older cohort's own pay growth 22-29 (Ethiopia 0.25, India 0.74, Peru 0.53) and producer-price deflators (non-farm value added: -0.13, n.s.; GDP deflator -0.22). Abstract and conclusion state the producer-price caveat; the conclusion now says crowding of a few points cannot be excluded. |
+| Exam-gate causation stated as fact | Removed ("shaped who waited", "examination design affects the labour market", "places did not expand"); now "post-secondary entry did not keep pace", and the exam-design point is labelled a hypothesis. |
+| Job-loss contrast rests on 26 men and a reworded item | Holds on the last-week items (15.7), in urban sites (17.3) and on non-farm work alone (19.2 against 7.5 in India and 3.2 in Peru). The Round 7 farm wording is identical in Ethiopia and India. No Ethiopian 22-29 job-loss benchmark exists in the data available, which the text states. |
+| Deflator and period isolation for pay | See above; reservation-wage intervals added (mean log gap -0.08, -0.28 to 0.13). |
+| 7-12 times gap with national data rests on one split | DHS reweighted to the older cohort's region, urban and schooling composition: 0.5, so composition alone does not explain it; within the poorest two-fifths: 8.4 (-0.3 to 17.2). Still post hoc; the text says the sites' wealth position cannot be measured directly. |
+| Achievement or broader capability | Agency and pride at 15 (same items in both cohorts) leave the contrast unchanged (-6.35 within sites) and show no contrast of their own. Round 7 business outcomes were not analysed. Incumbents' job loss falls with maths rank (-20.9; against Peru significant, against India not). |
+| A more powerful crowding test | A zone shift-share design was built; its first stage fails (-0.2, p 0.93), so it cannot test crowding. Reported in Appendix F. |
+| Waiting-group size misstated | Corrected everywhere: 12.6 percent reached grade 12 without a post-secondary place; its NEET members are 3.7 points, a quarter of NEET. |
+| Post-hoc labels missing | Section 7 states that the schooling slopes are post hoc and names the pre-specified tests; own-account earnings (Appendix C) and the July-September exclusion (Section 8) are labelled. |
+| War-site numbers do not fit together | Explained and replaced: in the headline model the six sites average 14.6 and the other 14 average 5.7, which average to 7.9; the 7.4 contrast weights sites equally (pre-specified); the earlier 15.7/5.9 came from refitted models. |
+
+### Minor (60) and notes on the reviewers' own claims
+
+All wrong numbers were corrected (men's interval now jackknife; phone respondents 126, 120 in Amhara, 115 with preparation data in the bound; trimming share explained; maths and vocabulary contrasts on the common sample; Table 4 sample and the residual category; Table 5 Holm row; Table 7 university route; Appendix A 22.7 vs 25.2; exact grade 6; randomisation p as 1/(R+1)). Tables 1 and D.1 have notes; Tables 5-7 and Figure 3(a) report N and intervals; Table D.2 gives the 2011 levels and DHS cell sizes; the pre-war conflict placebo (+0.35, p 0.72) and the dose regression without schooling-band controls (+0.04) are reported; Peru's national figures are given with their source. Notation: predictions renamed H1-H4, site index renamed, H1 and H2 restated, the simulation's fixed weights disclosed, the doubly robust estimator displayed. Style: numerals, units, hyphenation, signs on intervals and dangling participles fixed; "numeracy" labels replaced by "mathematics achievement". Literature: 21 references added after verification (Crossref, OpenAlex, RePEc), including the Young Lives report of the NEET rise, Endale et al. differentiated in the introduction, Oaxaca and Blinder for the estimator, and Imbens and Manski for the confidence sets.
+
+Not done: the zone-level food-price channel test (no zone-level price series is on disk; kept as future work in the conclusion); Mangal's work on government-job exam preparation (not cited because its details could not be verified); renaming the figure files to match their compiled numbers (done after the reproduction run, see the analysis log). Where a reviewer's claim was itself incomplete it is noted in the relevant row above (the conclusion already noted own-account withdrawal; the 19-22 benchmark existed; Section 7 already reported the older cohort's Ethiopian pay growth).

@@ -9,7 +9,7 @@
 \setlength{\tabcolsep}{2.5pt}
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
-\multicolumn{5}{@{}l}{\emph{A. Pipeline links}} \\
+\multicolumn{5}{@{}l}{\emph{A. Pipeline links (\%; $\hat\Delta$ in points)}} \\
 & OC & YC & $\hat\Delta$ & 95\% CI \\
 \midrule
 Reached end of grade 12 & 20.3 & 31.8 & +7.8 & [2.2, 13.4] \\
@@ -29,8 +29,8 @@ NEET, given not enrolled & 10.8 & 23.1 & +11.4 & [5.1, 17.7] \\
 \setlength{\tabcolsep}{2.5pt}
 \begin{tabular}{@{}lrrrrrc@{}}
 \toprule
-\multicolumn{7}{@{}l}{\emph{B. Attainment at 22}} \\
-& OC \% & YC \% & YC $N$ & YC NEET & $\hat\Delta$ & 95\% CI \\
+\multicolumn{7}{@{}l}{\emph{B. Attainment at 22 (shares and NEET in \%)}} \\
+& OC & YC & YC $N$ & YC NEET & $\hat\Delta$ & 95\% CI \\
 \midrule
 Grade 8 or less & 33.4 & 28.0 & 344 & 14.8 & +8.4 & [1.4, 15.4] \\
 Grades 9--11 & 30.7 & 31.3 & 384 & 14.6 & +6.3 & [$-$0.3, 13.0] \\
@@ -41,7 +41,7 @@ University & 18.6 & 14.3 & 176 & 4.5 & $-$2.4 & [$-$10.1, 5.3] \\
 \end{tabular}
 \end{minipage}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Young Lives Ethiopia, model of Table~\ref{tab:divergence}. Reached the end of grade 12: enrolled in grade 12 and completed the year, whether or not the exam was passed, from the education history or the highest grade completed at 22. Panel A: each link is a conditional outcome with its own older-cohort model; tertiary links use the 18 sites with grade-12 reachers in both cohorts. The Shapley decomposition attributes the NEET divergence of a three-link model (reaching grade 12, enrolment at 22, NEET among those not enrolled) to its links, with percentile intervals from a bootstrap that resamples the 20 sites (999 draws); its total differs from the headline $+7.9$ because the link model is estimated link by link rather than in one step. Panel B: highest attainment by 22, in this order: university (ever entered an undergraduate programme); TVET (ever entered other post-secondary education, including colleges and teacher training, which in the older cohort's time also admitted students after grade 10, so some older-cohort entrants did not reach grade 12); end of grade 12 without a post-secondary place; grades 9--11; grade 8 or less. Bands are realised by 22 and are themselves outcomes of the period, so $\hat\Delta$ by band, net of the older cohort's same-band residual, locates the divergence descriptively. CIs: site jackknife with $t(G-1)$, $G$ the number of sites in the sample (20, or 18 for the tertiary links).
+\item \emph{Notes:} Young Lives Ethiopia, model of Table~\ref{tab:divergence}. Reached the end of grade 12: enrolled in grade 12 and completed the year, whether or not the exam was passed, from the education history or the highest grade completed at 22. Panel A: each link is a conditional outcome with its own older-cohort model (samples, older/younger cohort: reached 698/1227; tertiary 142/364; not enrolled 436/798; never reached 412/612); tertiary links use the 18 sites with grade-12 reachers in both cohorts. The Shapley decomposition attributes the NEET divergence of a three-link model (reaching grade 12, enrolment at 22, NEET among those not enrolled) to its links, with percentile intervals from a bootstrap that resamples the 20 sites (999 draws); its total differs from the headline $+7.9$ because the link model is estimated link by link rather than in one step. Panel B: highest attainment by 22, in this order: university (ever entered an undergraduate programme); TVET (ever entered other post-secondary education, including colleges and teacher training, which in the older cohort's time also admitted students after grade 10, so some older-cohort entrants did not reach grade 12). University also includes 20 and 21 older- and younger-cohort members who entered after grade 10 through these routes without reaching grade 12, so University and End of grade 12 together can exceed the share that reached grade 12 in Panel A; end of grade 12 without a post-secondary place; grades 9--11; grade 8 or less. Bands are realised by 22 and are themselves outcomes of the period, so $\hat\Delta$ by band, net of the older cohort's same-band residual, locates the divergence descriptively. CIs: site jackknife with $t(G-1)$, $G$ the number of sites in the sample (20, or 18 for the tertiary links).
 \end{tablenotes}
 \end{threeparttable}
 \end{table*}

@@ -42,3 +42,8 @@ Source: https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_A&se
 - National/ILO unemployment ratio 2.00 (2013) vs 2.03 (2021); men 1.64 / 1.70; women 2.21 / 2.22. **[Corrected, #57: this ratio cannot detect a break that both series share.]**
 - ~~Definition break confirmed (#57)~~ **RETRACTED (#58):** the full 2021 statistical report (methodology pp. 40–41; questionnaire col. 301; 41% of the employed are subsistence farmers) uses the 13th-ICLS concept, like 2013. ILOSTAT 2021 EPR equals the report in all 12 age × sex cells. The 'comparability caveat' above (possible ICLS-19 use) is resolved: there is no break. **Remaining confound: season** (June 2013 vs Jan–Feb 2021; ESS §1.5).
 - Season differs: NLFS June 2013 vs LFMS Jan–Feb 2021 (ENA, 17 Aug 2021).
+
+# EMP_TEMP_SEX_STE_NB_A (employment by status in employment, thousands), all countries, both sexes (added 2026-11-30)
+File: EMP_TEMP_SEX_STE_NB_A_all.csv (SHA-256 first 16: 7efba420e9211509). Source: https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_STE_NB_A&sex=SEX_T&format=.csv
+Retrieved 2026-11-30; 299 reference areas, 1948-2025. Own-account share = STE_ICSE93_3 / STE_ICSE93_TOTAL. The percentage
+indicator EMP_2EMP_SEX_STE_RT_A is retired ("deprecated or invalid dataset id"). Used by script 246.

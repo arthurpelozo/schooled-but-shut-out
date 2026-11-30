@@ -34,7 +34,11 @@ def load(name, file):
 gb = load("gb", "180_gateB_divergence.py")
 s170 = load("s170", "170_gateA_official_outcomes.py")
 OUT = gb.OUT
-A_UPPER_MEN = 0.2     # pp, Ethiopia men 19->22 pre-shock change (script 191)
+# pp, Ethiopia men 19->22 pre-shock change (script 191: +0.2 over three years of age). Changed on 30 Nov 2026 (ANALYSIS_LOG
+# #91, third pre-submission review): scaled linearly to the seven-year span 22 -> 29 (x 7/3), the convention used for the
+# national synthetic-cohort profile (x 7/5, script 238). Before: 0.2 unscaled. More conservative for the period claim.
+A_UPPER_MEN_3YR = 0.2
+A_UPPER_MEN = A_UPPER_MEN_3YR * 7 / 3
 A_LOWER_MEN = -5.4    # pp, India men 22->29 (script 190 E4a / 193 F2)
 
 

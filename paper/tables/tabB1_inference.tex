@@ -12,11 +12,11 @@ Site jackknife, $t(19)$ (primary interval) & [3.4, 12.4] & 0.001 \\
 Site-pairs bootstrap, 999 draws & [3.7, 11.8] &  \\
 Wild cluster restricted bootstrap (primary $p$) &  & 0.001 \\
 Small-sample cluster-robust (CR2, Imbens--Koles\'ar df) &  & 0.001 \\
-Randomisation inference, labels permuted within sites &  & $<$0.0003 \\
+Randomisation inference, labels permuted within sites &  & 0.0003 \\
 \bottomrule
 \end{tabular}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Young Lives Ethiopia, NEET at 22, model of Table~\ref{tab:divergence}. The jackknife $p$ is from the jackknife $t$ with 19 degrees of freedom. The wild bootstrap, the CR2 standard errors and the randomisation test concern the cohort coefficient in the pooled regression of Table~\ref{tab:divergence}, so they give $p$-values only. Randomisation inference permutes cohort labels within sites 2,999 times; no permutation produced a coefficient as large as the observed one, so $p$ is below one over the number of permutations.
+\item \emph{Notes:} Young Lives Ethiopia, NEET at 22, model of Table~\ref{tab:divergence}. The jackknife $p$ is from the jackknife $t$ with 19 degrees of freedom. The wild bootstrap, the CR2 standard errors and the randomisation test concern the cohort coefficient in the pooled regression of Table~\ref{tab:divergence}, so they give $p$-values only. Randomisation inference permutes cohort labels within sites 2,999 times; no permutation produced a coefficient as large as the observed one, so the table reports $1/(R+1)$, the smallest value the test can give.
 \end{tablenotes}
 \end{threeparttable}
 \end{table}
