@@ -11,7 +11,7 @@ m_{\mathrm{OC}}(x, \ell) &= \mathbb{E}[Y_i \mid X_i = x,\, \ell_i = \ell,\, \mat
 \end{equation}
 It is zero if the mapping from preparation to outcomes is the same for both cohorts. Two assumptions give it this meaning.
 
-\emph{Assumption 1 (overlap).} Every younger-cohort profile of preparation has older-cohort counterparts in the same site. The younger cohort had completed half a grade more by 15 (6.1 against 5.5 grades on average; half of the younger cohort had reached grade 7 or above, against a third of the older), so the assumption has bite. In the data it holds comfortably (post-hoc diagnostics): the estimated probability of belonging to the younger cohort given preparation and site ranges from 0.10 to 0.93, no observation lies outside $[0.05, 0.95]$, the largest reweighting weight carries 0.6 percent of the older cohort's total, and the effective sample size of the reweighted older cohort is 487 of 698.
+\emph{Assumption 1 (overlap).} Every younger-cohort profile of preparation has older-cohort counterparts in the same site. The younger cohort had completed half a grade more by 15 (6.1 against 5.5 grades on average; half of the younger cohort had reached grade 7 or above, against a third of the older), so the assumption has bite. In the data it holds comfortably: the estimated probability of belonging to the younger cohort given preparation and site ranges from 0.10 to 0.93, no observation lies outside $[0.05, 0.95]$, the largest reweighting weight carries 0.6 percent of the older cohort's total, and the effective sample size of the reweighted older cohort is 487 of 698.
 
 \emph{Assumption 2 (measurement invariance).} Outcomes and preparation are measured the same way in both cohorts. Section~\ref{sec:data} shows the two places where this needed work, the mathematics scale and the farm question, and their effect on the estimates.
 
@@ -39,7 +39,7 @@ With 20 sites, conventional cluster-robust standard errors over-reject \citep{Ca
 
 \subsection{Pre-specification}
 
-Before their outcomes were computed, the tests reported as pre-specified were written into dated design documents and into the headers of the scripts that run them. These documents are part of the replication package, but they were not registered with a third party, so their timing cannot be verified independently. Appendix Table~\ref{tab:tests} lists every test they name, with its family, its correction and its result, including the tests that fail. Analyses added after seeing results are labelled post hoc where they appear.
+Before their outcomes were computed, the tests reported as pre-specified were written into dated design documents and into the headers of the scripts that run them. These documents are part of the replication package, but they were not registered with a third party, so their timing cannot be verified independently. Appendix Table~\ref{tab:tests} lists every test they name, with its family, its correction and its result, including the tests that fail. \ref{app:reproducibility} lists the analyses added after the main results were seen.
 
 \subsection{Selection and self-reports}
 
