@@ -47,7 +47,7 @@ def load(name, file):
 
 gb = load("gb", "180_gateB_divergence.py")
 gc = load("gc", "190_gateC_mechanisms.py")
-rc = load("rc", "234_referee_checks.py")
+rc = load("rc", "234_schooling_slopes_and_overlap.py")
 
 
 def pp(r):

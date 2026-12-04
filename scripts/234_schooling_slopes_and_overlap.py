@@ -1,4 +1,4 @@
-"""Checks requested in the 24 Nov 2026 review of the draft (ANALYSIS_LOG #79; written BEFORE it was run). Ethiopia only.
+"""Post-hoc checks added to the first full draft on 24 Nov 2026 (ANALYSIS_LOG #79; written BEFORE it was run). Ethiopia only.
 All use the main specification of script 180 (same build, prepare, OC linear probability model with baseline-site fixed
 effects). Readings are stated before running; none of these checks was pre-specified in the original design, so all are
 labelled post hoc in the paper.
@@ -162,7 +162,7 @@ def main():
         D[f"phone_neet_set_to_{int(val)}"] = 100 * e["ob"]
     res["D_phone_interviews"] = D
 
-    (OUT / "referee_checks_2026_11_24.json").write_text(json.dumps(res, indent=1, default=float))
+    (OUT / "schooling_slopes_and_overlap_2026_11_24.json").write_text(json.dumps(res, indent=1, default=float))
     print(json.dumps(res, indent=1, default=float))
 
 

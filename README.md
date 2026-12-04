@@ -8,15 +8,12 @@ Research repository for the paper (target: *Journal of Development Economics*; f
 
 | Folder | Contents |
 |---|---|
-| `scripts/` | The analysis chain (66 scripts, 170–247; 231 builds the paper's tables and figures from results/) and `run_all_reproduce.py` (re-runs the chain from raw data and compares every output) |
+| `scripts/` | The analysis chain (67 scripts, 170–247, ending with 231, which builds the paper's tables and figures from `results/`) and `run_all_reproduce.py` (re-runs the chain from raw data and compares every output) |
 | `data_raw/open_source/` | Provenance (`SOURCE.md`) for each open source; ILOSTAT and WDI extracts are included |
 | `data_raw/restricted/` | Licensed microdata, **not in the repository** (see below) |
 | `results/` | Aggregate outputs (JSON/CSV) written by the scripts; no microdata |
-| `docs/` | Research design and deviation log, findings registry, analysis log, audits, methodological revision, submission plan |
-| `paper_conflict/` | Material for a separate paper on conflict and youth activity (moved out of the main paper after review) |
+| `docs/` | Research design and deviation log, findings registry, analysis log, audits, gate results, conceptual model, data notes |
 | `paper/` | Full draft in LaTeX (Elsevier `elsarticle`, two-column, author-year) for Overleaf, with generated exhibits and the verified bibliography |
-
-Historical documents refer to results at `output/research_discovery/young_lives/`; that folder is now split into `results/` (outputs) and `docs/` (documents).
 
 ## Data access
 
@@ -25,7 +22,7 @@ Restricted data must be obtained under each provider's licence and placed under 
 - **DHS** (The DHS Program, registration): Ethiopia 2011, 2016, 2024–25 (with GPS); Nigeria 2018, 2023–24, 2025.
 - **World Bank LSMS-ISA**: Ethiopia ESS 2015/16 (ESS3), ESPS-5 2021/22; Nigeria GHS-Panel.
 
-Open sources (ACLED, OCHA boundaries, ESS/DHS reports, literature) are documented in each `SOURCE.md` with URL, retrieval date and file hash.
+Open sources (ACLED, OCHA boundaries, WFP market prices, FAOSTAT and WDI price series, ILOSTAT, ESS and DHS reports) are documented in each `SOURCE.md` with URL, retrieval date and file hash.
 
 ## Reproduce
 

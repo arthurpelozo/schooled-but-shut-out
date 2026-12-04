@@ -1,4 +1,4 @@
-"""Two follow-ups to the third review (ANALYSIS_LOG #95; written 3 Dec 2026 BEFORE any estimate below was computed). Post hoc.
+"""Two post-hoc follow-ups (ANALYSIS_LOG #95; written 3 Dec 2026 BEFORE any estimate below was computed). Post hoc.
 
 F. Local food prices and casual wages (the channel the conclusion lists as future work). WFP market prices (data_raw/open_source/
    wfp): markets are placed in the OCHA zones with their coordinates and pooled into the 67 exposure units of script 225.
@@ -55,7 +55,7 @@ gc = load("gc", "190_gateC_mechanisms.py")
 v191 = load("v191", "191_E4_age_profile_validation.py")
 m224 = load("m224", "224_dhs_national_validation.py")
 m225 = load("m225", "225_dhs_zone_conflict_did.py")
-c244 = load("c244", "244_third_review_core.py")
+c244 = load("c244", "244_confidence_sets_and_margins.py")
 
 
 # ----------------------------------------------------------------------------- F

@@ -1,4 +1,4 @@
-"""Third pre-submission review: the period bounds with sampling error, insurance on the labour-market margin, the results
+"""Post-hoc analyses: the period bounds with sampling error, insurance on the labour-market margin, the results
 outside the war-exposed sites, and the war-site arithmetic (ANALYSIS_LOG #91; written 30 Nov 2026 BEFORE any estimate below
 was computed). All post hoc relative to the original design. Main specification of script 180 (OC linear probability
 model with baseline-site fixed effects), Ethiopia unless stated; site jackknife, t(G-1).
@@ -9,7 +9,7 @@ Section 7 scales the national synthetic-cohort profile linearly (7/5). Here A_U 
 This widens the identified set (more conservative for the period claim); the lower bound A_L = -5.4 (India's 22 -> 29
 change, already seven years) is unchanged.
 
-R1. Men's age-period-cohort bounds with sampling error (review: required analysis 1).
+R1. Men's age-period-cohort bounds with sampling error (confidence sets).
   (a) Joint site jackknife of Delta_men (Table 3 model fitted on men) and D_OC_men (older-cohort men's NEET change 22 -> 29,
       in-person cross-sections as in script 197): theta = Delta - D_OC, with the same site dropped from both. Identified sets
       C in [theta + A_L, theta + A_U] and P in [D_OC - A_U, D_OC - A_L]; 95 percent confidence sets for each set by the
@@ -29,7 +29,7 @@ R1. Men's age-period-cohort bounds with sampling error (review: required analysi
       India and Peru show what this transition does to NEET without the shocks. Reading: if Ethiopia's enrolled-at-22 men
       rise far more than India's and Peru's, the transition out of school does not by itself explain the rise.
 
-R2. Insurance on the labour-market margin (review: required analysis 2).
+R2. Insurance on the labour-market margin.
   (a) Incumbents: among older-cohort members working at 22, the share not working at 29 regressed on schooling (grade
       completed at 15 where the older cohort has it, Ethiopia and India; years completed at 22 in all three countries), with
       site fixed effects, men and women pooled and men only; Ethiopia minus India and minus Peru. Also job loss for those
@@ -43,7 +43,7 @@ R2. Insurance on the labour-market margin (review: required analysis 2).
       divergence on that margin. Reading: the title's claim is supported on a margin only where the largest protection
       the data allow is well below the mean divergence on that margin.
 
-R3. The results outside the war-exposed sites (14 sites) and without Tigray (16 sites) (review: required analysis 3).
+R3. The results outside the war-exposed sites (14 sites) and without Tigray (16 sites).
   Re-estimated on each subset, with the older cohort's model refitted on it: the NEET and work divergences; the men's
   bounds (Delta_men, D_OC_men, identified sets and confidence sets as in R1a); older-cohort men's job loss 22 -> 29
   against India and Peru; employees' log real pay (raw gap and with preparation held fixed, as script 240 W1); the
@@ -52,7 +52,7 @@ R3. The results outside the war-exposed sites (14 sites) and without Tigray (16 
   Reading: if the results keep sign and rough size, they do not depend on the siege; if they shrink to zero, the paper's
   claims hold only with the war sites included and must be restated as such.
 
-R4. War-site arithmetic (review: Agents 2 and 4). The paper reports 15.7 (six exposed sites) and 5.9 (other 14) from
+R4. War-site arithmetic. An earlier draft reported 15.7 (six exposed sites) and 5.9 (other 14) from
   models refitted within each group, and a pre-specified contrast of 7.4 that weights each site equally. Here, from the
   headline model fitted on all 20 sites: the younger cohort's mean residual in the exposed sites, in the other sites and
   in Tigray, which average (person-weighted) to the headline 7.9 by construction (older-cohort residuals have zero mean
@@ -93,10 +93,10 @@ ed = load("ed", "203_education_storyline.py")
 s170 = load("s170", "170_gateA_official_outcomes.py")
 v191 = load("v191", "191_E4_age_profile_validation.py")
 e4 = load("e4", "197_E4_bounds.py")
-r234 = load("r234", "234_referee_checks.py")
+r234 = load("r234", "234_schooling_slopes_and_overlap.py")
 r239 = load("r239", "239_numeracy_falsification.py")
 g192 = load("g192", "192_gateC_completion.py")
-m243 = load("m243", "243_second_review_checks.py")
+m243 = load("m243", "243_period_size_and_last_week_items.py")
 m224 = load("m224", "224_dhs_national_validation.py")
 
 
@@ -435,7 +435,7 @@ def main():
     print("R2 done", flush=True)
     res["R3_outside_war_sites"] = r3(df, d_ed, xc, sp, rng)
     print("R3 done", flush=True)
-    (OUT / "third_review_core_2026_11_30.json").write_text(json.dumps(res, indent=1, default=float))
+    (OUT / "confidence_sets_and_margins_2026_11_30.json").write_text(json.dumps(res, indent=1, default=float))
     print(json.dumps(res, indent=1, default=float)[:12000])
 
 

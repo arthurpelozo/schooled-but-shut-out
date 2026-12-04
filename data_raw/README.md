@@ -11,4 +11,4 @@ Licensed microdata. Obtain under each provider's terms and place them here with 
 | `lsms_nga_ghsp/` | Nigeria General Household Survey-Panel | World Bank Microdata Library |
 
 ## `open_source/`
-Each folder has a `SOURCE.md` with the URL, retrieval date, file hash and licence. Committed data: the ILOSTAT and WDI extracts (open licences; the vintage used matters). Not committed: ACLED (redistribution restricted by its terms of use), OCHA boundaries (download per `SOURCE.md`), statistical reports and literature PDFs (copyright).
+Each folder has a `SOURCE.md` with the URL, retrieval date, file hash and licence. Committed data: the ILOSTAT, WDI, FAOSTAT and WFP extracts (open licences; the vintage used matters). Not committed: ACLED (redistribution restricted by its terms of use), OCHA boundaries (download per `SOURCE.md`) and statistical reports (copyright).

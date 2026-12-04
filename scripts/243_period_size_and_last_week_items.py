@@ -1,4 +1,4 @@
-"""Checks requested in the second pre-submission review (ANALYSIS_LOG #90; written 27 Nov 2026 BEFORE the estimates were
+"""Post-hoc checks on the size of the period effect, the Round 7 items and the war-exposed sites (ANALYSIS_LOG #90; written 27 Nov 2026 BEFORE the estimates were
 computed). All post hoc. Readings are stated here, before running.
 
 L. Is the period effect 'local'? The Young Lives bounds put the men's period effect at 8.6-14.2 points; the national DHS
@@ -17,7 +17,7 @@ M. A measurement shift in Round 7? A shift common to Round 7 cancels from the co
    every Round 7 item, against which the India and Peru comparisons (same Round 7 instrument) are the evidence.
 T. Last-week employment against 12-month NEET for the older cohort, 22 -> 29, by sex: 12-month work, last-week work,
    enrolment, 12-month NEET and last-week NEET at each age (in-person cross-sections, as in Table 3), and the identity
-   NEET = 1 - work - (enrolled and not working). Reading: the review notes last-week employment was flat (62.2 -> 63.6)
+   NEET = 1 - work - (enrolled and not working). Reading: last-week employment was flat (62.2 -> 63.6)
    while 12-month NEET rose; the decomposition shows which components moved.
 W. War-exposed sites: the divergence in the four Tigray sites and in the two Amhara phone sites separately, with the
    number of younger-cohort members interviewed in person and by phone in each.
@@ -180,7 +180,7 @@ def main():
     res["T_older_cohort_22_29"] = part_t()
     res["M_last_week_measures"] = part_m()
     res["L_local_period_effect_men"] = part_l(dhs())
-    (OUT / "second_review_checks_2026_11_27.json").write_text(json.dumps(res, indent=1, default=float))
+    (OUT / "period_size_and_last_week_items_2026_11_27.json").write_text(json.dumps(res, indent=1, default=float))
     print(json.dumps(res, indent=1, default=float))
 
 

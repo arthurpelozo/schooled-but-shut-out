@@ -1,15 +1,15 @@
-"""Third pre-submission review, part 2: job-loss validation, prices, national reweighting, broader capability, crowding,
+"""Post-hoc analyses, part 2 (after script 244): job-loss validation, prices, national reweighting, broader capability, crowding,
 the top schooling band, and table documentation (ANALYSIS_LOG #92; written 30 Nov 2026 BEFORE any estimate below was
 computed). All post hoc. Ethiopia unless stated; site jackknife, t(G-1), for Young Lives; survey-design standard errors for
 DHS (script 224 svy); zone regressions as script 225 (unit-clustered, wild cluster bootstrap for the coefficient of interest).
 
-J. Job loss among older-cohort men working at 22 (review: suggested analysis 1). (a) The last-week measure: men working in
+J. Job loss among older-cohort men working at 22 (validation). (a) The last-week measure: men working in
    the week before the interview at 22 who were not working in the week before the interview at 29 (separate items from
    the 12-month ones). (b) Urban and rural sites (urban at 15). (c) Non-farm work only, which the reworded farm item cannot
    touch: men with any non-farm 12-month work at 22 who had none at 29, in Ethiopia, India and Peru. (d) Whether the
    Round 7 farm wording is common to the three countries (variable labels, script 240 M1). Reading: job loss that stays
    high on the last-week and non-farm measures and in urban sites does not hinge on the farm item.
-P. Prices (review: suggested analysis 2). (a) Employees' log pay gap (raw and with preparation held fixed) under other
+P. Prices. (a) Employees' log pay gap (raw and with preparation held fixed) under other
    price indices for 2016 -> 2023: the GDP deflator, implicit value-added deflators (agriculture; industry; services;
    industry and services together, a non-farm product price) and the FAOSTAT food and general consumer price indices.
    (b) Reservation wages: site-bootstrap intervals (1,999 draws) for the medians and the mean log gap. (c) The older
@@ -18,12 +18,12 @@ P. Prices (review: suggested analysis 2). (a) Employees' log pay gap (raw and wi
    Reading: if the fall survives a product-price deflator, the demand reading for employees does not rest on the consumer
    price index; if Ethiopia's 22 -> 29 growth is below India's and Peru's for a cohort of fixed composition, the pay fall
    is not only a cohort difference.
-N. National period effect reweighted to the Young Lives older cohort (review: suggested analysis 3). DHS men reweighted, in
+N. National period effect reweighted to the Young Lives older cohort. DHS men reweighted, in
    every cell of the synthetic-cohort calculation of script 238, to the older cohort's men's joint distribution at 22 of
    region (the five Young Lives regions), urban residence and schooling band; then the same within the poorest two-fifths.
    The sample's national wealth position cannot be measured directly. Reading: if the reweighted national period effect
    approaches the Young Lives bounds, the composition of the sites explains the gap in size; if it stays near 1.2, it does not.
-K. Broader capability at 15 (review: suggested analysis 4). Agency (two items: effort improves my situation; I plan my
+K. Broader capability at 15. Agency (two items: effort improves my situation; I plan my
    future studies and work) and pride (four items: clothes, shoes, work, never embarrassed by lacking school things), both
    asked at 15 in both cohorts on a five-point scale; each index is the mean of valid items, ranked within cohort. (a) The
    maths contrast within the more schooled half holding the agency and pride halves fixed (residual on all three
@@ -31,16 +31,16 @@ K. Broader capability at 15 (review: suggested analysis 4). Agency (two items: e
    (c) Incumbents: older-cohort job loss 22 -> 29 among those working at 22, by maths rank at 15 (slope), Ethiopia
    against India and Peru. Reading: if the maths contrast survives the two indices and they show no contrast of their own,
    the result is not a proxy for these traits; anything else weakens it.
-C. Crowding with a zone shift-share measure (review: suggested analysis 5). Pipeline_u: share of 13-16-year-olds attending
+C. Crowding with a zone shift-share measure. Pipeline_u: share of 13-16-year-olds attending
    school in 2016 (DHS household roster) in each of the 67 exposure units of script 225; these are 20-24 in 2024-25.
    (a) First stage: the change 2016 -> 2024-25 in the share of 20-24-year-olds with 12 or more years on the pipeline.
    (b) Reduced form: NEET at 20-24 and 12-month work at 20-29 on post x pipeline (standardised) with post x conflict
    exposure, unit, round and single-year-of-age fixed effects, sex and urban controls, both sexes; no schooling controls.
    (c) Placebo: the same with 2011 -> 2016 and the 2011 pipeline. Reading: crowding predicts more NEET where the pipeline
    was larger; a null with a first stage means crowding of this kind is not detected.
-   Also (review, Agent 4): the pre-specified conflict dose regression of script 225 without the schooling-band fixed
+   Also: the pre-specified conflict dose regression of script 225 without the schooling-band fixed
    effects, which exposure itself can move.
-T. The top schooling band (review: Agent 3). DHS NEET at 20-24 and 12-month work at 25-29, 2016 -> 2024-25, by sex, for
+T. The top schooling band. DHS NEET at 20-24 and 12-month work at 25-29, 2016 -> 2024-25, by sex, for
    12+ years with any higher education against 12+ years with secondary only. Reading: if the rise is in the secondary-only
    group, the top-band rise in Table 6 is the waiting group, not lost work among graduates.
 D. Documentation: unweighted cell sizes and 2011 levels for Table 6 (NEET 20-24 by band and sex, three rounds; the
@@ -76,14 +76,14 @@ cw = load("cw", "198_causal_why.py")
 ed = load("ed", "203_education_storyline.py")
 s170 = load("s170", "170_gateA_official_outcomes.py")
 v191 = load("v191", "191_E4_age_profile_validation.py")
-r234 = load("r234", "234_referee_checks.py")
+r234 = load("r234", "234_schooling_slopes_and_overlap.py")
 r239 = load("r239", "239_numeracy_falsification.py")
 m195 = load("m195", "195_new_analyses_literature.py")
 m224 = load("m224", "224_dhs_national_validation.py")
 m225 = load("m225", "225_dhs_zone_conflict_did.py")
 m236 = load("m236", "236_demand_vs_crowding.py")
-m243 = load("m243", "243_second_review_checks.py")
-c244 = load("c244", "244_third_review_core.py")
+m243 = load("m243", "243_period_size_and_last_week_items.py")
+c244 = load("c244", "244_confidence_sets_and_margins.py")
 
 
 def jk_df(d, f):
@@ -210,7 +210,7 @@ def cpi_ratio(iso):
 def part_p(rng):
     out = {}
     R = price_ratios(); out["price_ratios_2016_2023"] = R
-    core = json.loads((OUT / "third_review_core_2026_11_30.json").read_text())["R3_outside_war_sites"]["all_20"]["pay_log_gap"]
+    core = json.loads((OUT / "confidence_sets_and_margins_2026_11_30.json").read_text())["R3_outside_war_sites"]["all_20"]["pay_log_gap"]
     base = np.log(R["cpi_wdi"])
     out["a_pay_gap_by_deflator"] = {k: {"raw": core["raw"]["est"] + base - np.log(v), "adjusted": core["adjusted"]["est"] + base - np.log(v),
                                         "adjusted_ci": [x + base - np.log(v) for x in core["adjusted"]["ci"]]} for k, v in R.items()}
@@ -499,7 +499,7 @@ def main():
                    ("K_broader_capability", part_k), ("C_crowding_and_dose", part_c), ("T_top_band_split", part_t), ("D_documentation", part_d)):
         res[lab] = f()
         print(lab, "done", flush=True)
-        (OUT / "third_review_extensions_2026_11_30.json").write_text(json.dumps(res, indent=1, default=float))
+        (OUT / "prices_reweighting_and_capability_2026_11_30.json").write_text(json.dumps(res, indent=1, default=float))
     print(json.dumps(res, indent=1, default=float)[:3000])
 
 
