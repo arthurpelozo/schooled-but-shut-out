@@ -109,6 +109,7 @@ gCc = J("gateC_completion_2026_11_20.json")
 gCf = J("gateC_followups_2026_11_20.json")
 chk = J("challenge_checks_2026_11_20.json")
 bnd = J("E4_bounds_2026_11_20.json")
+T248 = J("incidence_robustness_and_benchmark_2026_12_07.json")
 cw = J("causal_why_2026_11_20.json")
 ed = J("education_storyline_2026_11_20.json")
 net = J("audit_netting_fixes_2026_11_20.json")
@@ -457,23 +458,24 @@ body = r"""\begin{table*}[t]
 \midrule
 """ + pa + r"""
 \midrule
-\multicolumn{5}{@{}l}{\emph{B. Bounds on the NEET divergence, Ethiopia (percentage points)}} \\
+\multicolumn{5}{@{}l}{\emph{B. Period effect and cohort component of the NEET divergence, Ethiopia (percentage points)}} \\
 & \multicolumn{2}{r}{Men} & \multicolumn{2}{r}{Women} \\
 \midrule
-Observed change 22$\to$29, $D_{\mathrm{OC}}$ & \multicolumn{2}{r}{""" + f"{obs['DOC_men'][0]:+.1f} {br(R1['D_OC_men']['ci'])}" + r"""} & \multicolumn{2}{r}{""" + f"{obs['DOC_women'][0]:+.1f} {br(docw_ci)}" + r"""} \\
-Divergence at 22, $\Delta$ & \multicolumn{2}{r}{""" + f"{mc['E1_pp']:+.1f} {br(R1['Delta_men']['ci'])}" + r"""} & \multicolumn{2}{r}{""" + f"{wc['E1_pp']:+.1f} {br(WD['ci'])}" + r"""} \\
-Period effect $P$: identified set & \multicolumn{2}{r}{""" + ci(*m["period_P_bounds_pp"]) + r"""} & \multicolumn{2}{r}{""" + ci(*w["period_P_bounds_pp"]) + r"""} \\
-\quad 95\% confidence set & \multicolumn{2}{r}{""" + ci(*R1["P_confidence_set_IM95"]) + r"""} & & \\
+Observed change 22$\to$29, $\hat D_{\mathrm{OC}}$ & \multicolumn{2}{r}{""" + f"{obs['DOC_men'][0]:+.1f} {br(R1['D_OC_men']['ci'])}" + r"""} & \multicolumn{2}{r}{""" + f"{obs['DOC_women'][0]:+.1f} {br(docw_ci)}" + r"""} \\
+Divergence at 22, $\hat\Delta$ & \multicolumn{2}{r}{""" + f"{mc['E1_pp']:+.1f} {br(R1['Delta_men']['ci'])}" + r"""} & \multicolumn{2}{r}{""" + f"{wc['E1_pp']:+.1f} {br(WD['ci'])}" + r"""} \\
+Period effect $P$: identified set & \multicolumn{2}{r}{""" + ci(*m["period_P_bounds_pp"]) + r"""} & \multicolumn{2}{r}{""" + ci(*w["period_P_bounds_pp"]) + r"""$^{a}$} \\
+\quad 95\% confidence interval & \multicolumn{2}{r}{""" + ci(*R1["P_confidence_set_IM95"]) + r"""} & & \\
 Cohort component $C$: identified set & \multicolumn{2}{r}{""" + ci(*mc["cohort_component_bounds_pp"]) + r"""} & \multicolumn{2}{r}{""" + ci(*wc["cohort_component_bounds_pp"]) + r"""} \\
-\quad 95\% confidence set & \multicolumn{2}{r}{""" + ci(*R1["C_confidence_set_IM95"]) + r"""} & & \\
+\quad 95\% confidence interval & \multicolumn{2}{r}{""" + ci(*R1["C_confidence_set_IM95"]) + r"""} & & \\
 $C>0$ only if the age effect $A$ exceeds & \multicolumn{2}{r}{""" + f"{thr_m:.1f} {ci(*R1['breakdown_A_star']['ci'])}" + r"""} & \multicolumn{2}{r}{""" + f"{thr_w:.1f}" + r"""} \\
 $A$ in national surveys before the shocks & \multicolumn{2}{r}{""" + f"{f1(Am['est_pp'])} {ci(*Am['ci_pp'])}" + r"""} & \multicolumn{2}{r}{""" + f"{f1(Aw['est_pp'])} {ci(*Aw['ci_pp'])}" + r"""} \\
 \quad men with 9 or more years of schooling & \multicolumn{2}{r}{""" + f"{f1(NB['years_9plus']['A_7yr'])} {ci(*NB['years_9plus']['ci'])}" + r"""} & & \\
+\quad men in the poorest two-fifths of households & \multicolumn{2}{r}{""" + f"{f1(NB['poorest_two_fifths']['A_7yr'])} {ci(*NB['poorest_two_fifths']['ci'])}" + r"""} & & \\
 $C>0$ only if the men lost by 29 had NEET below & \multicolumn{2}{r}{""" + f"{qstar:.1f}" + r"""} & & \\
 \bottomrule
 \end{tabular}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Young Lives older cohort. Panel A: men interviewed in person at both ages; share of men working (any work in the last 12 months) at the first age who were not working at the second; $N$: men working at the first age; 95\% site-jackknife intervals, $t(19)$, and, for the differences, independent-country standard errors. Panel B: outcome NEET at 22 and 29; $D_{\mathrm{OC}}$ from men and women interviewed in person at each age; $\Delta$ from Table~\ref{tab:divergence}'s model fitted separately by sex. Additive age--period--cohort model, $D_{\mathrm{OC}} = A + P$ and $\Delta = C + P$, so $C = \Delta - D_{\mathrm{OC}} + A$. Bounds on $A$ for men: from $-5.4$ (India's change in men's NEET between 22 and 29, the steepest fall among the comparison countries) to $+0.47$ (Ethiopian men's change between 19 and 22 before the shocks, $+0.2$ over three years of age, scaled to seven). For women the bounds assume the same period effect $P$ as men. Identified sets are at the point estimates. The 95\% confidence sets cover the identified set \citep{ImbensManski2004}; they use a site jackknife in which each site is dropped from both $D_{\mathrm{OC}}$ and $\Delta$ (correlation of the replicates """ + f"{R1['corr_jk_reps']:.2f}" + r"""). Intervals for $D_{\mathrm{OC}}$, $\Delta$ and the breakdown value: site jackknife, $t(19)$. National age effect: DHS synthetic cohorts 2011 to 2016, NEET at 21--23 to non-work at 26--28, scaled to seven years (Section~\ref{sec:period}). Last row: the NEET rate at 29 of the men interviewed at 22 but not in person at 29 below which the cohort component (at $A=+0.47$) turns positive; the rate among those interviewed is """ + f"{stay29:.1f}" + r""".
+\item \emph{Notes:} Young Lives older cohort. Panel A: men interviewed in person at both ages; share of men working (any work in the last 12 months) at the first age who were not working at the second; $N$: men working at the first age; 95\% site-jackknife intervals, $t(19)$, and, for the differences, independent-country standard errors. Panel B: outcome NEET at 22 and 29; $\hat D_{\mathrm{OC}}$ from men and women interviewed in person at each age (""" + f"{gCf['F2_by_sex_OC22_YC22_OC29']['OC22_men']['n']} and {gCf['F2_by_sex_OC22_YC22_OC29']['OC29_men']['n']} men, {gCf['F2_by_sex_OC22_YC22_OC29']['OC22_women']['n']} and {gCf['F2_by_sex_OC22_YC22_OC29']['OC29_women']['n']} women" + r"""); $\hat\Delta$ on """ + f"{T248['S_by_sex']['n_yc']['men']} younger-cohort men and {T248['S_by_sex']['n_yc']['women']} women" + r""", from Table~\ref{tab:divergence}'s model fitted separately by sex. Additive age--period--cohort model, $D_{\mathrm{OC}} = A + P$ and $\Delta = C + P$, so $C = \Delta - D_{\mathrm{OC}} + A$. Bounds on $A$ for men: from $-5.4$ (India's change in men's NEET between 22 and 29, the steepest fall among the comparison countries) to $+0.47$ (Ethiopian men's change between 19 and 22 before the shocks, $+0.2$ over three years of age, scaled to seven). $^{a}$For women the bounds assume the same period effect $P$ as men. Identified sets are at the point estimates. The 95\% confidence intervals cover the true $P$ or $C$, not the whole identified set \citep{ImbensManski2004}, and take the bounds on $A$ as given; they use a site jackknife in which each site is dropped from both $D_{\mathrm{OC}}$ and $\Delta$ (correlation of the replicates """ + f"{R1['corr_jk_reps']:.2f}" + r"""). Intervals for $D_{\mathrm{OC}}$, $\Delta$ and the breakdown value: site jackknife, $t(19)$. National age effect: DHS synthetic cohorts 2011 to 2016, NEET at 21--23 to non-work at 26--28, scaled to seven years (Section~\ref{sec:period}). Last row: the NEET rate at 29 of the men interviewed at 22 but not in person at 29 below which the cohort component (at $A=+0.47$) turns positive; the rate among those interviewed is """ + f"{stay29:.1f}" + r""".
 \end{tablenotes}
 \end{threeparttable}
 \end{table*}
@@ -491,26 +493,29 @@ sect = [("nonfarm_self", "Non-farm self-employment"), ("salaried", "Salaried emp
 assert set(k for k, _ in sect) | {"code_missing"} == set(S2), set(S2)
 pd_rows = "\n".join(f"{lab} & \\multicolumn{{2}}{{r}}{{{S2[k]['est_pp']:+.1f}}} & {ci(*S2[k]['ci_pp'])} \\\\" for k, lab in sect)
 nonfarm = sum(S2[k]["est_pp"] for k in ("nonfarm_self", "salaried", "irregular_wage", "other", "domestic"))
-body = r"""\begin{table}[t]
+body = r"""\begin{table*}[t]
 \centering
 \caption{Prices and quantities: earnings, employment and sector, Ethiopia}\label{tab:demand}
 \begin{threeparttable}
 \footnotesize
 \setlength{\tabcolsep}{2.4pt}
-\begin{tabular}{@{}lrrr@{}}
+\begin{tabular*}{0.8\textwidth}{@{\extracolsep{\fill}}lrrr@{}}
 \toprule
-\multicolumn{4}{@{}l}{\emph{A. Paid employees at 22}} \\
+\multicolumn{4}{@{}l}{\emph{A. Paid employees}} \\
 & OC & YC & 95\% CI \\
 \midrule
+\multicolumn{4}{@{}l}{\emph{Pay at 22}} \\
 Median monthly pay, 2016 birr & """ + f"{S3['OC22_2016']['median_monthly']:,.0f} & {S3['YC22_2023_in_2016_Birr']['median_monthly']:,.0f}" + r""" & \\
 Mean log pay, YC $-$ OC & \multicolumn{2}{r}{""" + f"{lg['est_pp']:+.2f}" + r"""} & """ + f"[{lg['ci_pp'][0]:.2f}, {lg['ci_pp'][1]:.2f}]" + r""" \\
 \quad trimming bounds & \multicolumn{2}{r}{""" + f"[{lee[0]:.2f}, {lee[1]:.2f}]" + r"""} & \\
 \quad preparation at 15 held fixed & \multicolumn{2}{r}{""" + f"{PW['W1_pay']['adjusted_ob']['est']:+.2f}" + r"""} & """ + f"[{PW['W1_pay']['adjusted_ob']['ci'][0]:.2f}, {PW['W1_pay']['adjusted_ob']['ci'][1]:.2f}]" + r""" \\
 \quad same, non-farm product prices$^{c}$ & \multicolumn{2}{r}{""" + f"{T3X['P_prices']['a_pay_gap_by_deflator']['va_nonfarm']['adjusted']:+.2f}" + r"""} & """ + f"[{T3X['P_prices']['a_pay_gap_by_deflator']['va_nonfarm']['adjusted_ci'][0]:.2f}, {T3X['P_prices']['a_pay_gap_by_deflator']['va_nonfarm']['adjusted_ci'][1]:.2f}]" + r""" \\
-Older cohort, pay growth 22$\to$29$^{d}$ & \multicolumn{2}{r}{""" + f"{T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia']['est']:+.2f}" + r"""} & """ + f"[{T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia']['ci'][0]:.2f}, {T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia']['ci'][1]:.2f}]" + r""" \\
+\quad employees with pay, $N$ & """ + f"{S3['OC22_2016']['n_with_earnings']} & {S3['YC22_2023_in_2016_Birr']['n_with_earnings']}" + r""" & \\
+\multicolumn{4}{@{}l}{\emph{Older cohort's employees, 2016$\to$2023}} \\
+Ethiopia, pay growth 22$\to$29$^{d}$ & \multicolumn{2}{r}{""" + f"{T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia']['est']:+.2f}" + r"""} & """ + f"[{T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia']['ci'][0]:.2f}, {T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia']['ci'][1]:.2f}]" + r""" \\
 \quad Ethiopia $-$ India & \multicolumn{2}{r}{""" + f"{T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia_minus_India']['est']:+.2f}" + r"""} & """ + f"[{T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia_minus_India']['ci'][0]:.2f}, {T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia_minus_India']['ci'][1]:.2f}]" + r""" \\
 \quad Ethiopia $-$ Peru & \multicolumn{2}{r}{""" + f"{T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia_minus_Peru']['est']:+.2f}" + r"""} & """ + f"[{T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia_minus_Peru']['ci'][0]:.2f}, {T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia_minus_Peru']['ci'][1]:.2f}]" + r""" \\
-Employees with pay, $N$ & """ + f"{S3['OC22_2016']['n_with_earnings']} & {S3['YC22_2023_in_2016_Birr']['n_with_earnings']}" + r""" & \\
+\multicolumn{4}{@{}l}{\emph{Reservation wages and paid employment at 22}} \\
 Reservation wage, median$^{a}$ & """ + f"{PW['W4_reservation_wages_neet']['not_working_last_week']['median_oc_all']:,.0f} & {PW['W4_reservation_wages_neet']['not_working_last_week']['median_yc_all']:,.0f}" + r""" & \\
 Paid-employee share (\%)$^{b}$ & """ + f"{S3['OC22_2016']['paid_employee_share_pct']:.1f} & {S3['YC22_2023_in_2016_Birr']['paid_employee_share_pct']:.1f}" + r""" & """ + ci(*es["ci_pp"]) + r""" \\
 \midrule
@@ -531,12 +536,12 @@ All cash earners: mean log earnings & \multicolumn{2}{r}{""" + f"{SE3['mean_log_
 All non-farm activities & \multicolumn{2}{r}{""" + f"{nonfarm:+.1f}" + r"""} & \\
 Total & \multicolumn{2}{r}{""" + f"{cw['S2_sector_decomposition_Ethiopia']['sum_of_sector_E1_pp']:+.1f}" + r"""} & """ + ci(*cw["S2_sector_decomposition_Ethiopia"]["E1_work12_total"]["ci_pp"]) + r""" \\
 \bottomrule
-\end{tabular}
+\end{tabular*}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Young Lives Ethiopia. Panels A--B use everyone interviewed in person at 22 with outcomes (""" + f"{cw['S3_price_quantity_Ethiopia']['OC22_2016']['n_observed']:,} and {cw['S3_price_quantity_Ethiopia']['YC22_2023_in_2016_Birr']['n_observed']:,}" + r"""), whether or not their preparation data are complete; the rows holding preparation fixed use the sample of Table~\ref{tab:divergence} (""" + f"{T3R['R3_outside_war_sites']['all_20']['pay_log_gap']['n'][0]} and {T3R['R3_outside_war_sites']['all_20']['pay_log_gap']['n'][1]}" + r""" employees with pay). Panel A: monthly cash pay of paid employees in their main activity of the last 12 months, deflated by the national consumer price index (2016 prices); the paid-employee share is the share of the sample whose main activity was paid employment with cash pay; the log gap is the raw difference in mean log pay between cohorts; trimming bounds \citep{Lee2009} trim the cohort with the larger share in the group. Panel B: the same for young people whose main activity is non-farm self-employment on their own account with cash earnings; the 2016 question asks the cash payment received from the activity, the 2023 question its net earnings, so the two are not strictly comparable (Section~\ref{sec:period}); all cash earners pools employees, own-account and other workers. $^{a}$Young people who did not work in the week before the interview and reported the lowest monthly pay they would accept (""" + f"{PW['W4_reservation_wages_neet']['not_working_last_week']['n_all'][0]} and {PW['W4_reservation_wages_neet']['not_working_last_week']['n_all'][1]}" + r""" respondents), 2016 birr; mean log gap """ + f"{T3X['P_prices']['b_reservation_wages']['not_working_last_week']['mean_log_gap']:+.2f} ({T3X['P_prices']['b_reservation_wages']['not_working_last_week']['ci_mean_log_gap'][0]:.2f} to {T3X['P_prices']['b_reservation_wages']['not_working_last_week']['ci_mean_log_gap'][1]:.2f}, site bootstrap)" + r""". $^{b}$The interval is for the younger-minus-older difference. $^{c}$Deflated by the implicit value-added deflator of industry and services, which rose """ + f"{T3X['P_prices']['price_ratios_2016_2023']['va_nonfarm']:.2f}" + r"""-fold between 2016 and 2023 against """ + f"{T3X['P_prices']['price_ratios_2016_2023']['cpi_wdi']:.2f}" + r""" for the consumer price index \citep{WorldBank2026WDI}. $^{d}$Mean log real pay of the older cohort's employees at 29 (2023) minus at 22 (2016): the highest-paying cash employee activity at 22 and paid employees at 29, each country deflated by its own consumer price index; differences use independent-country standard errors. Panel C: divergence, from the model of Table~\ref{tab:divergence}, in the probability that the main activity in the last 12 months is in each sector; the seven sectors and a residual for missing activity codes ($+0.0$) sum to the total; all non-farm activities is the sum of the four non-farm rows and domestic work. Estimated on the 1,195 younger-cohort respondents who also answered the counterfactual module, so the total differs slightly from Table~\ref{tab:divergence} ($-12.3$ on 1,227). Main-activity codes are the same in both rounds except two own-account farm codes added in 2023, which are grouped with farm work. CIs: site jackknife, $t(19)$.
+\item \emph{Notes:} Young Lives Ethiopia. Panels A--B use everyone interviewed in person at 22 with outcomes (""" + f"{cw['S3_price_quantity_Ethiopia']['OC22_2016']['n_observed']:,} and {cw['S3_price_quantity_Ethiopia']['YC22_2023_in_2016_Birr']['n_observed']:,}" + r"""), whether or not their preparation data are complete; the rows holding preparation fixed use the sample of Table~\ref{tab:divergence} (""" + f"{T3R['R3_outside_war_sites']['all_20']['pay_log_gap']['n'][0]} and {T3R['R3_outside_war_sites']['all_20']['pay_log_gap']['n'][1]}" + r""" employees with pay). Panel A: monthly cash pay of paid employees in their main activity of the last 12 months, deflated by the national consumer price index (2016 prices); the paid-employee share is the share of the sample whose main activity was paid employment with cash pay; the log gap is the raw difference in mean log pay between cohorts; trimming bounds \citep{Lee2009} trim the cohort with the larger share in the group. Panel B: the same for young people whose main activity is non-farm self-employment on their own account with cash earnings; the 2016 question asks the cash payment received from the activity, the 2023 question its net earnings, so the two are not strictly comparable (Section~\ref{sec:demand}); all cash earners pools employees, own-account and other workers. $^{a}$Young people who did not work in the week before the interview and reported the lowest monthly pay they would accept (""" + f"{PW['W4_reservation_wages_neet']['not_working_last_week']['n_all'][0]} and {PW['W4_reservation_wages_neet']['not_working_last_week']['n_all'][1]}" + r""" respondents), 2016 birr; mean log gap """ + f"{T3X['P_prices']['b_reservation_wages']['not_working_last_week']['mean_log_gap']:+.2f} ({T3X['P_prices']['b_reservation_wages']['not_working_last_week']['ci_mean_log_gap'][0]:.2f} to {T3X['P_prices']['b_reservation_wages']['not_working_last_week']['ci_mean_log_gap'][1]:.2f}, site bootstrap)" + r""". $^{b}$The interval is for the younger-minus-older difference. $^{c}$Deflated by the implicit value-added deflator of industry and services, which rose """ + f"{T3X['P_prices']['price_ratios_2016_2023']['va_nonfarm']:.2f}" + r"""-fold between 2016 and 2023 against """ + f"{T3X['P_prices']['price_ratios_2016_2023']['cpi_wdi']:.2f}" + r""" for the consumer price index \citep{WorldBank2026WDI}. $^{d}$Mean log real pay of the older cohort's employees at 29 (2023) minus at 22 (2016) (""" + f"{T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia']['n'][0]} and {T3X['P_prices']['c_oc_pay_22_to_29']['Ethiopia']['n'][1]} employees in Ethiopia" + r"""): the highest-paying cash employee activity at 22 and paid employees at 29, each country deflated by its own consumer price index; differences use independent-country standard errors. Panel C: divergence, from the model of Table~\ref{tab:divergence}, in the probability that the main activity in the last 12 months is in each sector; the seven sectors and a residual for missing activity codes ($+0.0$) sum to the total; all non-farm activities is the sum of the four non-farm rows and domestic work. Estimated on the 1,195 younger-cohort respondents who also answered the counterfactual module, so the total differs slightly from Table~\ref{tab:divergence} ($-12.3$ on 1,227). Main-activity codes are the same in both rounds except two own-account farm codes added in 2023, which are grouped with farm work. CIs: site jackknife, $t(19)$.
 \end{tablenotes}
 \end{threeparttable}
-\end{table}
+\end{table*}
 """
 write_tab("tab4_demand.tex", body)
 
@@ -581,11 +586,11 @@ body = r"""\begin{table*}[t]
 \begin{tabular}{@{}lccc@{}}
 \toprule
 \multicolumn{4}{@{}l}{\emph{A. Schooling gradients, pp per grade completed at 15}} \\
-& OC, 2016 & YC, 2023 & Slope of $\Delta$ \\
+& OC, 2016 & YC, 2023 & Slope of $\hat\Delta$ \\
 \midrule
 NEET & """ + gcell(A["neet"]["OC_2016"]) + " & " + gcell(A["neet"]["YC_2023"]) + " & " + gcell(B["neet"]) + r""" \\
 Worked, 12 months & """ + gcell(A["work12"]["OC_2016"]) + " & " + gcell(A["work12"]["YC_2023"]) + " & " + gcell(B["work12"]) + r""" \\
-Enrolled & & & """ + gcell(T3X["D_documentation"]["slope_enrolled_divergence"]) + r""" \\
+Outcome: enrolled at 22 & & & """ + gcell(T3X["D_documentation"]["slope_enrolled_divergence"]) + r""" \\
 Not enrolled: worked & """ + gcell(A["work_notenrol"]["OC_2016"]) + " & " + gcell(A["work_notenrol"]["YC_2023"]) + " & " + gcell(T3R["R2_insurance_margins"]["b_not_enrolled_work"]["slope_pp_per_grade"]) + r""" \\
 Enrolled: worked & & & """ + gcell(T3X["D_documentation"]["slope_work12_enrolled"]) + r""" \\
 No grade 12: NEET & & & """ + gcell(P237["A_never_reached_g12"]["neet"]) + r""" \\
@@ -622,6 +627,77 @@ No waiting group: NEET & & & """ + gcell(P237["B_excluding_waiting_group"]["neet
 \end{table*}
 """
 write_tab("tab5_schooling.tex", body)
+
+# ----------------------------------------------------------------------------------------------- Table 6: who was protected (script 248)
+W8, S8, S28, B8, J8 = (T248[k] for k in ("W_war_exposure", "S_by_sex", "S2_by_sex_followup_post_results", "B_benchmark", "J_placebo_span"))
+M8 = T248["M_measurement_of_maths"]
+
+
+def stk(d):     # estimate over interval, same precision
+    return (f"{d['est']:+.2f}", f"[{d['ci'][0]:.2f}, {d['ci'][1]:.2f}]")
+
+
+def stkrow(lab, ds):
+    a = [stk(d) if d is not None else ("", "") for d in ds]
+    return lab + " & " + " & ".join(x[0] for x in a) + r" \\" + "\n" + " & " + " & ".join(x[1] for x in a) + r" \\[2pt]"
+
+
+hrows = [("NEET", "slope_neet", S8["slope_neet"]["men"], S8["slope_neet"]["women"], S8["slope_neet"]["women_minus_men"]),
+         ("Worked, 12 months", "slope_work12", S8["slope_work12"]["men"], S8["slope_work12"]["women"], S8["slope_work12"]["women_minus_men"]),
+         ("Not enrolled at 22: worked", "slope_work12_not_enrolled", S28["men"]["slope_work12_not_enrolled"], S28["women"]["slope_work12_not_enrolled"], None),
+         ("Predicted leavers: NEET", "slope_neet_predicted_leavers", S28["men"]["slope_neet_predicted_leavers"], S28["women"]["slope_neet_predicted_leavers"], None),
+         ("Predicted leavers: worked", "slope_work12_predicted_leavers", S28["men"]["slope_work12_predicted_leavers"], S28["women"]["slope_work12_predicted_leavers"], None)]
+panelA = "\n".join(stkrow(lab, [W8[k]["all_20"], m_, w_, d_, W8[k]["other_14"], W8[k]["exposed_6"], W8[k]["other_minus_exposed"]]) for lab, k, m_, w_, d_ in hrows)
+mc8 = "maths_contrast_high_grade"
+panelB = stkrow("Maths contrast, NEET", [W8[mc8]["all_20"], S8[mc8]["men"], S8[mc8]["women"], S8[mc8]["women_minus_men"], W8[mc8]["other_14"], W8[mc8]["exposed_6"], W8[mc8]["other_minus_exposed"]])
+bk = (("NEET", "neet_all_20"), ("Worked, 12 months", "work12_all_20"), ("Not enrolled at 22: worked", "work12_not_enrolled_all_20"),
+      ("Predicted leavers: NEET", "neet_predicted_leavers_all_20"), ("Predicted leavers: worked", "work12_predicted_leavers_all_20"))
+HMS, HIC = "HMS2012_employment_2007_09", "HIC_youth_unemployment_panel"
+pf8 = lambda v: "$<$0.001" if v < 0.001 else f"{v:.3f}"
+panelC = "\n".join(f"{lab} & {B8[k]['slope']:+.2f} & {B8[k]['mean_divergence']:+.1f} & {B8[k][HMS]['benchmark_slope']:+.2f} & {pf8(B8[k][HMS]['p_two_sided'])} & {B8[k][HMS]['largest_multiple_allowed']:.1f} & {B8[k][HIC]['benchmark_slope']:+.2f} & {pf8(B8[k][HIC]['p_two_sided'])} \\\\" for lab, k in bk)
+jrows = []
+for x, lab in (("math_pct", "Maths rank at 15 (0--1)"), ("grade15", "Grade at 15")):
+    e, i_ = J8["Ethiopia"][x], J8["India"][x]
+    dd = J8[f"Ethiopia_minus_India_{x}"]["change_22_29_minus_19_22"]
+    jrows.append(stkrow(lab, [e["19_22"], e["22_29"], e["change_22_29_minus_19_22"], i_["19_22"], i_["22_29"], i_["change_22_29_minus_19_22"], dd]))
+panelD = "\n".join(jrows)
+body = r"""\begin{table*}[t]
+\centering
+\caption{Who was protected? Grade and mathematics at 15 by sex and war exposure, against high-income benchmarks and a pre-shock span}\label{tab:who}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+\multicolumn{8}{@{}l}{\emph{A. Slope of $\hat\Delta$ in grade completed at 15, pp per grade}} \\
+& All & Men & Women & Women $-$ men & 14 sites & 6 war sites & 14 $-$ 6 \\
+\midrule
+""" + panelA + r"""
+\midrule
+\multicolumn{8}{@{}l}{\emph{B. Mathematics contrast within the more schooled half, NEET, pp}} \\
+\midrule
+""" + panelB + r"""
+\midrule
+\multicolumn{8}{@{}l}{\emph{C. Slopes against high-income benchmarks, all 20 sites, pp per grade}} \\
+& Slope & Mean $\hat\Delta$ & US benchmark & $p$ & Max. multiple & HIC youth benchmark & $p$ \\
+\midrule
+""" + panelC + r"""
+\midrule
+\multicolumn{8}{@{}l}{\emph{D. Older cohort: job loss on preparation at 15, before and during the shocks, pp per unit}} \\
+& \multicolumn{3}{c}{Ethiopia} & \multicolumn{3}{c}{India} & Ethiopia $-$ India \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+& 19$\to$22 & 22$\to$29 & Change & 19$\to$22 & 22$\to$29 & Change & Change \\
+\midrule
+""" + panelD + r"""
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\scriptsize
+\item \emph{Notes:} Young Lives Ethiopia, model of Table~\ref{tab:divergence}, refitted on each subsample (younger cohort: """ + f"{S8['n_yc']['men']} men, {S8['n_yc']['women']} women; {W8['slope_neet']['n_yc'][0]} in the 14 sites, {W8['slope_neet']['n_yc'][1]} in the six war-exposed sites" + r"""). Intervals in brackets: site jackknife, $t(G-1)$ with $G$ the sites in the sample; differences use a joint jackknife over all 20 sites. Protection is a negative slope for NEET and a positive one for work. Predicted leavers: the bottom two-thirds of the predicted chance of reaching the end of grade 12, from the older cohort's model on preparation at 15, a split that conditions on nothing after 15. Panel B: the contrast of Table~\ref{tab:schooling}, Panel B, with the halves of the whole cohort. Panel C: benchmark slope $= -(1-r)/6 \times$ mean $\hat\Delta$, where $r$ is the response of the more educated relative to the less educated and 6 years separates the groups; US: $r = """ + f"{B8['ratios'][HMS]:.2f}" + r"""$, the fall in the employment rate of college graduates ($-2.15$ points) against those without high school ($-8.72$) between May 2007 and October 2009 \citep[Table 2]{HoynesEtAl2012WP}; HIC youth: $r = """ + f"{B8['ratios'][HIC]:.2f}" + r"""$, the response of youth unemployment to growth shortfalls among the advanced- against the basic-educated in high-income countries (\ref{app:additional}). $p$: test of the slope against the benchmark, $t(19)$; max. multiple: the largest multiple of the US benchmark inside the 95\% interval (0 if the interval lies wholly on the unprotective side). Panel D: older-cohort members working at the first age (men and women; Ethiopia """ + f"{J8['Ethiopia']['n_19_22']} and {J8['Ethiopia']['n_22_29']}, India {J8['India']['n_19_22']} and {J8['India']['n_22_29']}" + r"""); slope of not working at the second age on the maths rank (per unit, bottom to top) or grade at 15, with site fixed effects; change: 22$\to$29 minus 19$\to$22, joint jackknife; Ethiopia $-$ India: independent-country standard errors, normal critical values. All post hoc.
+\end{tablenotes}
+\end{threeparttable}
+\end{table*}
+"""
+write_tab("tab5b_who.tex", body)
 
 # ----------------------------------------------------------------------------------------------- Table 6: DHS by schooling
 P2 = dhs["P2_by_band"]
@@ -728,7 +804,7 @@ body = r"""\begin{table*}[t]
 \end{tabular}
 \end{minipage}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} Young Lives Ethiopia, model of Table~\ref{tab:divergence}. Reached the end of grade 12: enrolled in grade 12 and completed the year, whether or not the exam was passed, from the education history or the highest grade completed at 22. Panel A: each link is a conditional outcome with its own older-cohort model (samples, older/younger cohort: """ + "; ".join(f"{nm} {lk[k]['n_oc']}/{lk[k]['n_yc']}" for k, nm in (("L1_reach_end_of_G12", "reached"), ("L2_ever_tertiary_given_reached_G12", "tertiary"), ("L3_NEET_given_not_enrolled_at_22", "not enrolled"), ("L3b_NEET_given_not_enrolled_and_never_reached_G12", "never reached"))) + r"""); tertiary links use the 18 sites with grade-12 reachers in both cohorts. The Shapley decomposition attributes the NEET divergence of a three-link model (reaching grade 12, enrolment at 22, NEET among those not enrolled) to its links, with percentile intervals from a bootstrap that resamples the 20 sites (999 draws); its total differs from the headline $+7.9$ because the link model is estimated link by link rather than in one step. Panel B: highest attainment by 22, in this order: university (ever entered an undergraduate programme); TVET (ever entered other post-secondary education, including colleges and teacher training, which in the older cohort's time also admitted students after grade 10, so some older-cohort entrants did not reach grade 12). University also includes """ + " and ".join(str(x) for x in T3X["D_documentation"]["yl_cell_sizes"]["univ_without_g12_flag"]) + r""" older- and younger-cohort members who entered after grade 10 through these routes without reaching grade 12, so University and End of grade 12 together can exceed the share that reached grade 12 in Panel A; end of grade 12 without a post-secondary place; grades 9--11; grade 8 or less. Bands are realised by 22 and are themselves outcomes of the period, so $\hat\Delta$ by band, net of the older cohort's same-band residual, locates the divergence descriptively. CIs: site jackknife with $t(G-1)$, $G$ the number of sites in the sample (20, or 18 for the tertiary links).
+\item \emph{Notes:} Young Lives Ethiopia, model of Table~\ref{tab:divergence}. Reached the end of grade 12: enrolled in grade 12 and completed the year, whether or not the exam was passed, from the education history or the highest grade completed at 22. Panel A: each link is a conditional outcome with its own older-cohort model (samples, older/younger cohort: """ + "; ".join(f"{nm} {lk[k]['n_oc']}/{lk[k]['n_yc']}" for k, nm in (("L1_reach_end_of_G12", "reached"), ("L2_ever_tertiary_given_reached_G12", "tertiary"), ("L3_NEET_given_not_enrolled_at_22", "not enrolled"), ("L3b_NEET_given_not_enrolled_and_never_reached_G12", "never reached"))) + r"""); tertiary links use the 18 sites with grade-12 reachers in both cohorts. The Shapley decomposition attributes the NEET divergence of a three-link model (reaching grade 12, enrolment at 22, NEET among those not enrolled) to its links, with percentile intervals from a bootstrap that resamples the 20 sites (999 draws); its total differs from the headline $+7.9$ because the link model is estimated link by link rather than in one step. Panel B: highest attainment by 22, in this order: university (ever entered an undergraduate programme); TVET (ever entered other post-secondary education, including colleges and teacher training, which in the older cohort's time also admitted students after grade 10, so some older-cohort entrants did not reach grade 12); end of grade 12 without a post-secondary place; grades 9--11; grade 8 or less. University also includes """ + " and ".join(str(x) for x in T3X["D_documentation"]["yl_cell_sizes"]["univ_without_g12_flag"]) + r""" older- and younger-cohort members who entered after grade 10 through these routes without reaching grade 12, so University and End of grade 12 together can exceed the share that reached grade 12 in Panel A. Bands are realised by 22 and are themselves outcomes of the period, so $\hat\Delta$ by band, net of the older cohort's same-band residual, locates the divergence descriptively. CIs: site jackknife with $t(G-1)$, $G$ the number of sites in the sample (20, or 18 for the tertiary links).
 \end{tablenotes}
 \end{threeparttable}
 \end{table*}
@@ -819,7 +895,7 @@ Family & Test & Estimate (pp) & Raw $p$ & Adjusted $p$ & Correction \\
 \bottomrule
 \end{tabular}
 \begin{tablenotes}[flushleft]\scriptsize
-\item \emph{Notes:} All tests named in the design documents and script headers before the corresponding outcome was computed, grouped by family as specified. Tests that fail their correction are listed alongside those that pass. Estimates in percentage points (the conflict dose: per unit of $\log(1+\text{fatalities})$; trends: per unit of the ranking variable; school support in closures: per 10 points of pupils contacted by their school). Raw $p$: wild cluster restricted bootstrap (WCR) for the primary test and the conflict dose; site jackknife, $t(G-1)$, for the Young Lives links, trends, exam and learning contrasts; randomisation over site labels for the conflict-site contrast (sites weighted equally) and for school support; survey-design standard errors for the DHS tests. Exam timing, tertiary adjusted: among younger-cohort members who reached the end of grade 12 in the classes of 2018--2022, tertiary entry of the 2021--22 classes minus the earlier classes, holding preparation at 15 and site fixed. A dash marks a value the procedure does not produce. ITT: classes assigned to the reformed exam by grade at 15 (intention to treat). Romano--Wolf and bumping rows report only the adjusted $p$, which the step-down procedure computes directly; the bumping tests are reported as $p$-values in their script. $^{a}$Progression check: the reform cannot affect reaching grade 12, and the placebo comparison of grades 7 and 8 gives the same difference ($+22.1$). Analyses added after results were seen (for example the sector decomposition, the channel of the maths contrast, the schooling gradients of Table~\ref{tab:schooling}, Panel A) are not listed and are labelled post hoc in the text.
+\item \emph{Notes:} All tests named in the design documents and script headers before the corresponding outcome was computed, grouped by family as specified. Tests that fail their correction are listed alongside those that pass. Estimates in percentage points (the conflict dose: per unit of $\log(1+\text{fatalities})$; trends: per unit of the ranking variable; school support in closures: per 10 points of pupils contacted by their school). Raw $p$: wild cluster restricted bootstrap (WCR) for the primary test and the conflict dose; site jackknife, $t(G-1)$, for the Young Lives links, trends, exam and learning contrasts; randomisation over site labels for the conflict-site contrast (sites weighted equally) and for school support; survey-design standard errors for the DHS tests. Exam timing, tertiary adjusted: among younger-cohort members who reached the end of grade 12 in the classes of 2018--2022, tertiary entry of the 2021--22 classes minus the earlier classes, holding preparation at 15 and site fixed. A dash marks a value the procedure does not produce. ITT: classes assigned to the reformed exam by grade at 15 (intention to treat). Romano--Wolf and bumping rows report only the adjusted $p$, which the step-down procedure computes directly; the bumping tests are reported as $p$-values in their script. $^{a}$Progression check: the reform cannot affect reaching grade 12, and the placebo comparison of grades 7 and 8 gives the same difference ($+22.1$). Analyses added after results were seen (for example the sector decomposition, the channel of the maths contrast, the schooling gradients of Table~\ref{tab:schooling}, Panel A) are not listed here; \ref{app:reproducibility} lists them.
 \end{tablenotes}
 \end{threeparttable}
 \end{table*}
@@ -845,10 +921,10 @@ shk = "NEET | not enrolled, R"
 JLi = PW["J_job_loss_men"]["Ethiopia_minus_India_22_29"]
 rows_nw = [
     ("Divergence, NEET", c3(lambda o: ec(o["Delta_neet"]))),
-    ("\\quad younger-cohort members", c3(lambda o: f"{o['Delta_neet']['n_yc']:,}")),
+    ("\\quad $N$, older / younger cohort", " & ".join(f"{W8['n_neet_by_site_set'][k][0]:,} / {W8['n_neet_by_site_set'][k][1]:,}" for k in cols3)),
     ("Divergence, 12-month work", c3(lambda o: ec(o["Delta_work12"]))),
-    ("Men: period effect $P$, 95\\% confidence set", c3(lambda o: ci(*o["men_apc"]["P_confidence_set_IM95"]))),
-    ("Men: cohort component $C$, 95\\% confidence set", c3(lambda o: ci(*o["men_apc"]["C_confidence_set_IM95"]))),
+    ("Men: period effect $P$, 95\\% confidence interval", c3(lambda o: ci(*o["men_apc"]["P_confidence_set_IM95"]))),
+    ("Men: cohort component $C$, 95\\% confidence interval", c3(lambda o: ci(*o["men_apc"]["C_confidence_set_IM95"]))),
     ("Men's job loss 22$\\to$29 (\\%)", c3(lambda o: f"{o['job_loss_men_22_29']['est']:.1f} {ci(*o['job_loss_men_22_29']['ci'])}")),
     ("\\quad minus India", " & ".join([f"{JLi['est']:+.1f} {ci(*JLi['ci'])}"] + [f"{R3W[k]['job_loss_minus_India']['est']:+.1f} {ci(*R3W[k]['job_loss_minus_India']['ci'])}" for k in cols3[1:]])),
     ("Employees' log pay, preparation fixed", c3(lambda o: ec(o["pay_log_gap"]["adjusted"], 2))),

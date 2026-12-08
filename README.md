@@ -8,7 +8,7 @@ Research repository for the paper (target: *Journal of Development Economics*; f
 
 | Folder | Contents |
 |---|---|
-| `scripts/` | The analysis chain (67 scripts, 170–247, ending with 231, which builds the paper's tables and figures from `results/`) and `run_all_reproduce.py` (re-runs the chain from raw data and compares every output) |
+| `scripts/` | The analysis chain (68 scripts, 170–248, ending with 231, which builds the paper's tables and figures from `results/`) and `run_all_reproduce.py` (re-runs the chain from raw data and compares every output) |
 | `data_raw/open_source/` | Provenance (`SOURCE.md`) for each open source; ILOSTAT and WDI extracts are included |
 | `data_raw/restricted/` | Licensed microdata, **not in the repository** (see below) |
 | `results/` | Aggregate outputs (JSON/CSV) written by the scripts; no microdata |
