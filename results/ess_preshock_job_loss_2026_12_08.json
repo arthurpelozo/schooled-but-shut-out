@@ -1,0 +1,7801 @@
+{
+ "prespecified_in_docstring": true,
+ "post_hoc": true,
+ "gates": {
+  "w1": {
+   "cells": [
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "rural",
+     "ages": "all",
+     "computed": 68.13152678886816,
+     "published": 68.1,
+     "gap": 0.03152678886816318,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "rural",
+     "ages": "7_14",
+     "computed": 61.26690860839097,
+     "published": 61.3,
+     "gap": -0.033091391609026743,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "rural",
+     "ages": "15_64",
+     "computed": 72.5997550868834,
+     "published": 72.6,
+     "gap": -0.00024491311658891846,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "rural",
+     "ages": "65_plus",
+     "computed": 61.01319193721378,
+     "published": 61.0,
+     "gap": 0.013191937213782978,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "rural",
+     "ages": "all",
+     "computed": 48.75051654651258,
+     "published": 48.8,
+     "gap": -0.04948345348741867,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "rural",
+     "ages": "7_14",
+     "computed": 43.5822794972256,
+     "published": 43.6,
+     "gap": -0.01772050277440229,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "rural",
+     "ages": "15_64",
+     "computed": 52.49037813434197,
+     "published": 52.5,
+     "gap": -0.009621865658033357,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "rural",
+     "ages": "65_plus",
+     "computed": 30.2679777884536,
+     "published": 30.3,
+     "gap": -0.03202221154640128,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "rural",
+     "ages": "all",
+     "computed": 16.42816801915091,
+     "published": 16.4,
+     "gap": 0.02816801915091105,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "rural",
+     "ages": "7_14",
+     "computed": 9.335568851528887,
+     "published": 9.3,
+     "gap": 0.035568851528886114,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "rural",
+     "ages": "15_64",
+     "computed": 20.19534803600194,
+     "published": 20.2,
+     "gap": -0.004651963998060893,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "rural",
+     "ages": "65_plus",
+     "computed": 18.380295709448774,
+     "published": 18.4,
+     "gap": -0.0197042905512248,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "rural",
+     "ages": "all",
+     "computed": 22.24159405416128,
+     "published": 22.2,
+     "gap": 0.041594054161279814,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "rural",
+     "ages": "7_14",
+     "computed": 13.272675194466585,
+     "published": 13.3,
+     "gap": -0.027324805533416097,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "rural",
+     "ages": "15_64",
+     "computed": 26.65651092253948,
+     "published": 26.7,
+     "gap": -0.043489077460520775,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "rural",
+     "ages": "65_plus",
+     "computed": 25.35386434016129,
+     "published": 25.4,
+     "gap": -0.04613565983870771,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "small town",
+     "ages": "all",
+     "computed": 22.01725833821912,
+     "published": 19.4,
+     "gap": 2.61725833821912,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "small town",
+     "ages": "7_14",
+     "computed": 20.17236355798706,
+     "published": 15.5,
+     "gap": 4.672363557987062,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "small town",
+     "ages": "15_64",
+     "computed": 22.792342150299906,
+     "published": 20.6,
+     "gap": 2.192342150299904,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "small town",
+     "ages": "65_plus",
+     "computed": 21.88885418014335,
+     "published": 26.6,
+     "gap": -4.71114581985665,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "small town",
+     "ages": "all",
+     "computed": 16.009246205988056,
+     "published": 13.8,
+     "gap": 2.2092462059880553,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "small town",
+     "ages": "7_14",
+     "computed": 8.030947441531715,
+     "published": 4.7,
+     "gap": 3.3309474415317153,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "small town",
+     "ages": "15_64",
+     "computed": 18.728553469088855,
+     "published": 17.1,
+     "gap": 1.6285534690888532,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "small town",
+     "ages": "65_plus",
+     "computed": 22.13372539724032,
+     "published": 22.1,
+     "gap": 0.033725397240317534,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "small town",
+     "ages": "all",
+     "computed": 33.85489091641936,
+     "published": 37.1,
+     "gap": -3.245109083580644,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "small town",
+     "ages": "7_14",
+     "computed": 20.352232017158475,
+     "published": 19.6,
+     "gap": 0.7522320171584731,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "small town",
+     "ages": "15_64",
+     "computed": 39.07525147483353,
+     "published": 44.0,
+     "gap": -4.924748525166471,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "small town",
+     "ages": "65_plus",
+     "computed": 41.42982708808473,
+     "published": 37.8,
+     "gap": 3.629827088084731,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "small town",
+     "ages": "all",
+     "computed": 52.278366406834294,
+     "published": 51.4,
+     "gap": 0.8783664068342958,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "small town",
+     "ages": "7_14",
+     "computed": 38.62438217728495,
+     "published": 36.1,
+     "gap": 2.5243821772849486,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "small town",
+     "ages": "15_64",
+     "computed": 58.82315743462734,
+     "published": 58.5,
+     "gap": 0.3231574346273405,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "small town",
+     "ages": "65_plus",
+     "computed": 36.66551862186545,
+     "published": 38.1,
+     "gap": -1.4344813781345493,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "all",
+     "ages": "all",
+     "computed": 65.92206125853704,
+     "published": 67.7,
+     "gap": -1.777938741462961,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "all",
+     "ages": "7_14",
+     "computed": 59.601589718467466,
+     "published": 61.0,
+     "gap": -1.3984102815325343,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "all",
+     "ages": "15_64",
+     "computed": 69.93976415769758,
+     "published": 72.1,
+     "gap": -2.160235842302413,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "all",
+     "ages": "65_plus",
+     "computed": 59.76902138388609,
+     "published": 60.8,
+     "gap": -1.0309786161139058,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "all",
+     "ages": "all",
+     "computed": 46.98960758502921,
+     "published": 48.4,
+     "gap": -1.4103924149707865,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "all",
+     "ages": "7_14",
+     "computed": 41.98549418940025,
+     "published": 43.3,
+     "gap": -1.3145058105997478,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "all",
+     "ages": "15_64",
+     "computed": 50.554846230840866,
+     "published": 52.1,
+     "gap": -1.5451537691591355,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "all",
+     "ages": "65_plus",
+     "computed": 29.7023946051891,
+     "published": 30.2,
+     "gap": -0.4976053948109005,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "all",
+     "ages": "all",
+     "computed": 17.263131791575336,
+     "published": 16.6,
+     "gap": 0.663131791575335,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "all",
+     "ages": "7_14",
+     "computed": 9.782009060348457,
+     "published": 9.4,
+     "gap": 0.38200906034845694,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "all",
+     "ages": "15_64",
+     "computed": 21.20363915032138,
+     "published": 20.4,
+     "gap": 0.8036391503213807,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "all",
+     "ages": "65_plus",
+     "computed": 19.11328059439086,
+     "published": 18.5,
+     "gap": 0.6132805943908615,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "all",
+     "ages": "all",
+     "computed": 23.857048221325712,
+     "published": 22.5,
+     "gap": 1.3570482213257122,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "all",
+     "ages": "7_14",
+     "computed": 14.411345137270434,
+     "published": 13.5,
+     "gap": 0.911345137270434,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "all",
+     "ages": "15_64",
+     "computed": 28.50059284554242,
+     "published": 27.0,
+     "gap": 1.5005928455424211,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "all",
+     "ages": "65_plus",
+     "computed": 26.14037564186919,
+     "published": 25.5,
+     "gap": 0.6403756418691913,
+     "asserted": false,
+     "ok": false
+    }
+   ],
+   "rural_cells_ok": true,
+   "max_abs_gap_rural": 0.04948345348741867,
+   "max_abs_gap_towns_and_all": 4.924748525166471,
+   "town_share_released_weights": 0.050847034557852
+  },
+  "w2": {
+   "cells": [
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "rural",
+     "ages": "all",
+     "computed": 63.44887987689594,
+     "published": 63.4,
+     "gap": 0.04887987689593842,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "rural",
+     "ages": "7_14",
+     "computed": 56.1158509205889,
+     "published": 56.0,
+     "gap": 0.11585092058889757,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "rural",
+     "ages": "15_64",
+     "computed": 68.13743013916178,
+     "published": 68.1,
+     "gap": 0.03743013916178484,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "rural",
+     "ages": "65_plus",
+     "computed": 59.349331490912625,
+     "published": 59.4,
+     "gap": -0.05066850908737308,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "rural",
+     "ages": "all",
+     "computed": 43.69445777987255,
+     "published": 43.6,
+     "gap": 0.094457779872549,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "rural",
+     "ages": "7_14",
+     "computed": 39.654416297566094,
+     "published": 39.6,
+     "gap": 0.05441629756609245,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "rural",
+     "ages": "15_64",
+     "computed": 47.05597215219492,
+     "published": 47.0,
+     "gap": 0.05597215219491858,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "rural",
+     "ages": "65_plus",
+     "computed": 25.30017306996456,
+     "published": 25.4,
+     "gap": -0.0998269300354373,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "rural",
+     "ages": "all",
+     "computed": 5.2244266134775,
+     "published": 5.2,
+     "gap": 0.02442661347749997,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "rural",
+     "ages": "7_14",
+     "computed": 1.794731670858853,
+     "published": 1.8,
+     "gap": -0.0052683291411470545,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "rural",
+     "ages": "15_64",
+     "computed": 7.4537248915277505,
+     "published": 7.5,
+     "gap": -0.04627510847224947,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "rural",
+     "ages": "65_plus",
+     "computed": 2.9130557177192826,
+     "published": 2.9,
+     "gap": 0.013055717719282711,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "rural",
+     "ages": "all",
+     "computed": 5.5562638780602605,
+     "published": 5.6,
+     "gap": -0.04373612193973919,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "rural",
+     "ages": "7_14",
+     "computed": 2.0180420852426852,
+     "published": 2.0,
+     "gap": 0.018042085242685246,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "rural",
+     "ages": "15_64",
+     "computed": 7.474436591720146,
+     "published": 7.5,
+     "gap": -0.02556340827985437,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "rural",
+     "ages": "65_plus",
+     "computed": 4.615033480708002,
+     "published": 4.6,
+     "gap": 0.015033480708002145,
+     "asserted": true,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "small town",
+     "ages": "all",
+     "computed": 18.025806085588542,
+     "published": 16.7,
+     "gap": 1.3258060855885425,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "small town",
+     "ages": "7_14",
+     "computed": 19.916657769896595,
+     "published": 20.5,
+     "gap": -0.5833422301034048,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "small town",
+     "ages": "15_64",
+     "computed": 16.891117185564045,
+     "published": 14.9,
+     "gap": 1.991117185564045,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "small town",
+     "ages": "65_plus",
+     "computed": 23.306684926441378,
+     "published": 21.0,
+     "gap": 2.3066849264413776,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "small town",
+     "ages": "all",
+     "computed": 17.171392295844893,
+     "published": 17.6,
+     "gap": -0.42860770415510885,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "small town",
+     "ages": "7_14",
+     "computed": 14.559125118843735,
+     "published": 13.8,
+     "gap": 0.759125118843734,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "small town",
+     "ages": "15_64",
+     "computed": 18.13371466354841,
+     "published": 19.1,
+     "gap": -0.9662853364515911,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "small town",
+     "ages": "65_plus",
+     "computed": 19.56440409847018,
+     "published": 20.1,
+     "gap": -0.5355959015298204,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "small town",
+     "ages": "all",
+     "computed": 21.55717843777825,
+     "published": 21.0,
+     "gap": 0.5571784377782514,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "small town",
+     "ages": "7_14",
+     "computed": 5.725894350397528,
+     "published": 5.8,
+     "gap": -0.07410564960247168,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "small town",
+     "ages": "15_64",
+     "computed": 27.607825170282148,
+     "published": 26.5,
+     "gap": 1.1078251702821476,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "small town",
+     "ages": "65_plus",
+     "computed": 29.152505594196747,
+     "published": 28.2,
+     "gap": 0.9525055941967473,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "small town",
+     "ages": "all",
+     "computed": 22.991724509372542,
+     "published": 23.5,
+     "gap": -0.508275490627458,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "small town",
+     "ages": "7_14",
+     "computed": 4.862365678094562,
+     "published": 7.2,
+     "gap": -2.337634321905438,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "small town",
+     "ages": "15_64",
+     "computed": 31.009663795046276,
+     "published": 30.2,
+     "gap": 0.8096637950462764,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "small town",
+     "ages": "65_plus",
+     "computed": 18.190141690492908,
+     "published": 22.8,
+     "gap": -4.609858309507093,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "large town",
+     "ages": "all",
+     "computed": 6.214248998335007,
+     "published": 6.3,
+     "gap": -0.08575100166499272,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "large town",
+     "ages": "7_14",
+     "computed": 5.699522955070716,
+     "published": 6.1,
+     "gap": -0.4004770449292838,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "large town",
+     "ages": "15_64",
+     "computed": 6.221739610109419,
+     "published": 6.3,
+     "gap": -0.07826038989058048,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "large town",
+     "ages": "65_plus",
+     "computed": 9.32480130966126,
+     "published": 7.6,
+     "gap": 1.7248013096612596,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "large town",
+     "ages": "all",
+     "computed": 4.270482950048428,
+     "published": 4.0,
+     "gap": 0.2704829500484278,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "large town",
+     "ages": "7_14",
+     "computed": 3.12475775859118,
+     "published": 3.1,
+     "gap": 0.02475775859117979,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "large town",
+     "ages": "15_64",
+     "computed": 4.36140056295479,
+     "published": 4.1,
+     "gap": 0.2614005629547904,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "large town",
+     "ages": "65_plus",
+     "computed": 7.264667808416575,
+     "published": 6.0,
+     "gap": 1.2646678084165748,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "large town",
+     "ages": "all",
+     "computed": 15.807271380405002,
+     "published": 14.9,
+     "gap": 0.9072713804050014,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "large town",
+     "ages": "7_14",
+     "computed": 2.663112179321152,
+     "published": 2.2,
+     "gap": 0.4631121793211519,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "large town",
+     "ages": "15_64",
+     "computed": 19.126265539080407,
+     "published": 17.9,
+     "gap": 1.2262655390804085,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "large town",
+     "ages": "65_plus",
+     "computed": 10.51389970196662,
+     "published": 10.9,
+     "gap": -0.3861002980333801,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "large town",
+     "ages": "all",
+     "computed": 12.67816699253445,
+     "published": 11.6,
+     "gap": 1.0781669925344506,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "large town",
+     "ages": "7_14",
+     "computed": 4.152768152575783,
+     "published": 3.4,
+     "gap": 0.7527681525757832,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "large town",
+     "ages": "15_64",
+     "computed": 14.830287139847847,
+     "published": 13.6,
+     "gap": 1.2302871398478477,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "large town",
+     "ages": "65_plus",
+     "computed": 6.92361195537783,
+     "published": 5.6,
+     "gap": 1.3236119553778307,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "all",
+     "ages": "all",
+     "computed": 53.216549235077004,
+     "published": 56.2,
+     "gap": -2.983450764922999,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "all",
+     "ages": "7_14",
+     "computed": 50.49897833772834,
+     "published": 52.5,
+     "gap": -2.0010216622716612,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "all",
+     "ages": "15_64",
+     "computed": 54.5763526778681,
+     "published": 58.2,
+     "gap": -3.6236473221319017,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "M",
+     "area": "all",
+     "ages": "65_plus",
+     "computed": 53.787020609949934,
+     "published": 55.7,
+     "gap": -1.9129793900500687,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "all",
+     "ages": "all",
+     "computed": 35.70629607429316,
+     "published": 37.7,
+     "gap": -1.9937039257068463,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "all",
+     "ages": "7_14",
+     "computed": 34.86800284788266,
+     "published": 36.5,
+     "gap": -1.6319971521173429,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "all",
+     "ages": "15_64",
+     "computed": 36.967606366396524,
+     "published": 39.3,
+     "gap": -2.3323936336034734,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "ag",
+     "sex": "F",
+     "area": "all",
+     "ages": "65_plus",
+     "computed": 22.082972337291753,
+     "published": 22.7,
+     "gap": -0.6170276627082458,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "all",
+     "ages": "all",
+     "computed": 7.525299550759784,
+     "published": 6.5,
+     "gap": 1.025299550759784,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "all",
+     "ages": "7_14",
+     "computed": 2.0387930179723077,
+     "published": 1.9,
+     "gap": 0.1387930179723078,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "all",
+     "ages": "15_64",
+     "computed": 10.594235722694558,
+     "published": 9.2,
+     "gap": 1.3942357226945585,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "M",
+     "area": "all",
+     "ages": "65_plus",
+     "computed": 4.702932705749778,
+     "published": 3.6,
+     "gap": 1.1029327057497782,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "all",
+     "ages": "all",
+     "computed": 7.744938416601184,
+     "published": 6.6,
+     "gap": 1.1449384166011844,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "all",
+     "ages": "7_14",
+     "computed": 2.3749825016469295,
+     "published": 2.2,
+     "gap": 0.1749825016469293,
+     "asserted": false,
+     "ok": true
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "all",
+     "ages": "15_64",
+     "computed": 10.331797041475141,
+     "published": 8.8,
+     "gap": 1.5317970414751407,
+     "asserted": false,
+     "ok": false
+    },
+    {
+     "activity": "nfe",
+     "sex": "F",
+     "area": "all",
+     "ages": "65_plus",
+     "computed": 5.77946115230805,
+     "published": 4.9,
+     "gap": 0.8794611523080498,
+     "asserted": false,
+     "ok": false
+    }
+   ],
+   "rural_cells_ok": true,
+   "max_abs_gap_rural": 0.11585092058889757,
+   "max_abs_gap_towns_and_all": 4.609858309507093,
+   "town_share_released_weights": 0.20581952078848098
+  }
+ },
+ "job_loss": {
+  "S13": {
+   "covered": {
+    "A_men_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 14.59956275102704,
+       "n": 264,
+       "clusters": 176,
+       "unweighted_pct": 16.28787878787879,
+       "se": 2.993702557421271,
+       "ci": [
+        8.731905738481348,
+        20.46721976357273
+       ]
+      },
+      "status_counts": {
+       "observed": 264,
+       "left": 130,
+       "household lost": 25,
+       "died": 2,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 44.36414454506243,
+       "n": 394,
+       "clusters": 219,
+       "unweighted_pct": 43.90862944162436,
+       "se": 4.154408507083109,
+       "ci": [
+        36.221503871179536,
+        52.50678521894532
+       ]
+      },
+      "leavers_working": {
+       "pct": 9.511182718577937,
+       "n": 394,
+       "clusters": 219,
+       "unweighted_pct": 10.913705583756345,
+       "se": 1.9571647070818674,
+       "ci": [
+        5.675139892697476,
+        13.347225544458396
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 17.49359511951111,
+       "n": 379,
+       "clusters": 216,
+       "unweighted_pct": 19.788918205804748,
+       "se": 2.816310171040731,
+       "ci": [
+        11.973627184271276,
+        23.013563054750943
+       ],
+       "leavers_with_item": 115,
+       "leavers": 130
+      },
+      "leaver_reasons": {
+       "7": 45,
+       "3": 43,
+       "10": 14,
+       "2": 7,
+       "8": 6,
+       "4": 4,
+       "12": 4,
+       "1": 3,
+       "9": 2
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 19.1702055598685,
+       "n": 242,
+       "clusters": 162,
+       "unweighted_pct": 21.074380165289256,
+       "se": 3.2426132996379033,
+       "ci": [
+        12.81468349257821,
+        25.52572762715879
+       ]
+      },
+      "status_counts": {
+       "observed": 242,
+       "left": 119,
+       "household lost": 22,
+       "member, no labour module": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.77021443422525,
+       "n": 361,
+       "clusters": 206,
+       "unweighted_pct": 47.091412742382275,
+       "se": 4.171040227283937,
+       "ci": [
+        39.59497558874873,
+        55.94545327970176
+       ]
+      },
+      "leavers_working": {
+       "pct": 12.387211084464136,
+       "n": 361,
+       "clusters": 206,
+       "unweighted_pct": 14.127423822714682,
+       "se": 2.1293565190423625,
+       "ci": [
+        8.213672307141106,
+        16.560749861787166
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 20.468468713575035,
+       "n": 347,
+       "clusters": 202,
+       "unweighted_pct": 23.054755043227665,
+       "se": 2.930384613299884,
+       "ci": [
+        14.724914871507263,
+        26.21202255564281
+       ],
+       "leavers_with_item": 105,
+       "leavers": 119
+      },
+      "leaver_reasons": {
+       "7": 42,
+       "3": 41,
+       "10": 11,
+       "2": 7,
+       "8": 5,
+       "12": 4,
+       "4": 3,
+       "1": 3,
+       "9": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 17.513306792584928,
+       "n": 243,
+       "clusters": 167,
+       "unweighted_pct": 19.34156378600823,
+       "se": 3.214884692453078,
+       "ci": [
+        11.212132795376894,
+        23.81448078979296
+       ]
+      },
+      "status_counts": {
+       "observed": 243,
+       "left": 113,
+       "household lost": 23,
+       "died": 2,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 45.331620789666204,
+       "n": 356,
+       "clusters": 207,
+       "unweighted_pct": 44.9438202247191,
+       "se": 4.296241652562992,
+       "ci": [
+        36.91098715064274,
+        53.752254428689675
+       ]
+      },
+      "leavers_working": {
+       "pct": 11.607012716056856,
+       "n": 356,
+       "clusters": 207,
+       "unweighted_pct": 13.202247191011235,
+       "se": 2.172284808537934,
+       "ci": [
+        7.349334491322505,
+        15.864690940791204
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 19.0829006270897,
+       "n": 343,
+       "clusters": 204,
+       "unweighted_pct": 22.157434402332363,
+       "se": 2.9984975245595447,
+       "ci": [
+        13.205845478952993,
+        24.959955775226405
+       ],
+       "leavers_with_item": 100,
+       "leavers": 113
+      },
+      "leaver_reasons": {
+       "3": 39,
+       "7": 38,
+       "10": 12,
+       "2": 6,
+       "8": 5,
+       "4": 4,
+       "12": 4,
+       "1": 2,
+       "9": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 21.78287920243406,
+       "n": 214,
+       "clusters": 148,
+       "unweighted_pct": 22.897196261682243,
+       "se": 3.6072425396394574,
+       "ci": [
+        14.712683824740724,
+        28.853074580127398
+       ]
+      },
+      "status_counts": {
+       "observed": 214,
+       "left": 95,
+       "household lost": 15,
+       "member, no labour module": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.69599551594916,
+       "n": 309,
+       "clusters": 190,
+       "unweighted_pct": 46.601941747572816,
+       "se": 4.556449203415467,
+       "ci": [
+        38.765355077254846,
+        56.626635954643476
+       ]
+      },
+      "leavers_working": {
+       "pct": 14.56627142321383,
+       "n": 309,
+       "clusters": 190,
+       "unweighted_pct": 15.857605177993527,
+       "se": 2.461469828095238,
+       "ci": [
+        9.741790560147164,
+        19.390752286280495
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 22.3313531093414,
+       "n": 298,
+       "clusters": 186,
+       "unweighted_pct": 25.16778523489933,
+       "se": 3.246828259059849,
+       "ci": [
+        15.967569721584097,
+        28.695136497098705
+       ],
+       "leavers_with_item": 84,
+       "leavers": 95
+      },
+      "leaver_reasons": {
+       "7": 35,
+       "3": 34,
+       "10": 8,
+       "2": 6,
+       "8": 4,
+       "12": 4,
+       "1": 1,
+       "4": 1
+      }
+     },
+     "n_base": 533
+    },
+    "men_18_20": {
+     "wb": {
+      "observed": {
+       "pct": 40.18841122462305,
+       "n": 211,
+       "clusters": 139,
+       "unweighted_pct": 34.12322274881517,
+       "se": 5.7954813688065165,
+       "ci": [
+        28.829267741762283,
+        51.547554707483826
+       ]
+      },
+      "status_counts": {
+       "observed": 211,
+       "left": 176,
+       "household lost": 13,
+       "died": 3,
+       "missing from roster": 2
+      },
+      "leavers_not_working": {
+       "pct": 67.91944096689527,
+       "n": 387,
+       "clusters": 216,
+       "unweighted_pct": 64.08268733850129,
+       "se": 3.5721689391247153,
+       "ci": [
+        60.91798984621083,
+        74.92089208757972
+       ]
+      },
+      "leavers_working": {
+       "pct": 21.555466509676965,
+       "n": 387,
+       "clusters": 216,
+       "unweighted_pct": 18.6046511627907,
+       "se": 3.8305068814547036,
+       "ci": [
+        14.047673022025748,
+        29.063259997328185
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 40.00191413596388,
+       "n": 368,
+       "clusters": 211,
+       "unweighted_pct": 36.95652173913043,
+       "se": 4.083724765961119,
+       "ci": [
+        31.997813594680085,
+        48.00601467724767
+       ],
+       "leavers_with_item": 157,
+       "leavers": 176
+      },
+      "leaver_reasons": {
+       "3": 57,
+       "7": 38,
+       "2": 34,
+       "8": 17,
+       "10": 13,
+       "12": 6,
+       "9": 4,
+       "1": 3,
+       "4": 2,
+       "5": 1,
+       "6": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 42.098824916417264,
+       "n": 201,
+       "clusters": 134,
+       "unweighted_pct": 37.81094527363184,
+       "se": 5.4241322237502,
+       "ci": [
+        31.467525757866877,
+        52.730124074967655
+       ]
+      },
+      "status_counts": {
+       "observed": 201,
+       "left": 162,
+       "household lost": 12,
+       "died": 3,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 68.90746522143635,
+       "n": 363,
+       "clusters": 206,
+       "unweighted_pct": 65.56473829201101,
+       "se": 3.473991266968028,
+       "ci": [
+        62.09844233817902,
+        75.71648810469368
+       ]
+      },
+      "leavers_working": {
+       "pct": 22.6067808807132,
+       "n": 363,
+       "clusters": 206,
+       "unweighted_pct": 20.9366391184573,
+       "se": 3.6775020358596007,
+       "ci": [
+        15.398876890428381,
+        29.814684870998015
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 40.73401012247099,
+       "n": 348,
+       "clusters": 202,
+       "unweighted_pct": 39.08045977011494,
+       "se": 3.978275126714083,
+       "ci": [
+        32.936590874111396,
+        48.531429370830594
+       ],
+       "leavers_with_item": 147,
+       "leavers": 162
+      },
+      "leaver_reasons": {
+       "3": 49,
+       "2": 34,
+       "7": 34,
+       "8": 15,
+       "10": 13,
+       "12": 6,
+       "9": 4,
+       "1": 3,
+       "4": 2,
+       "5": 1,
+       "6": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 42.12873222977331,
+       "n": 191,
+       "clusters": 129,
+       "unweighted_pct": 36.12565445026178,
+       "se": 6.091944020346199,
+       "ci": [
+        30.188521949894763,
+        54.06894250965186
+       ]
+      },
+      "status_counts": {
+       "observed": 191,
+       "left": 159,
+       "household lost": 8,
+       "died": 3,
+       "missing from roster": 2
+      },
+      "leavers_not_working": {
+       "pct": 68.49382430200274,
+       "n": 350,
+       "clusters": 199,
+       "unweighted_pct": 65.14285714285715,
+       "se": 3.6324878395145013,
+       "ci": [
+        61.37414813655432,
+        75.61350046745116
+       ]
+      },
+      "leavers_working": {
+       "pct": 22.935651674940296,
+       "n": 350,
+       "clusters": 199,
+       "unweighted_pct": 19.714285714285715,
+       "se": 4.077724872684488,
+       "ci": [
+        14.943310924478698,
+        30.927992425401897
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 40.6132665999356,
+       "n": 334,
+       "clusters": 194,
+       "unweighted_pct": 37.12574850299401,
+       "se": 4.21609391446155,
+       "ci": [
+        32.34972252759096,
+        48.876810672280236
+       ],
+       "leavers_with_item": 143,
+       "leavers": 159
+      },
+      "leaver_reasons": {
+       "3": 53,
+       "7": 35,
+       "2": 28,
+       "8": 15,
+       "10": 13,
+       "12": 5,
+       "9": 4,
+       "1": 3,
+       "5": 1,
+       "4": 1,
+       "6": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 44.22135570707579,
+       "n": 176,
+       "clusters": 121,
+       "unweighted_pct": 40.340909090909086,
+       "se": 5.812102950972461,
+       "ci": [
+        32.829633923169766,
+        55.61307749098181
+       ]
+      },
+      "status_counts": {
+       "observed": 176,
+       "left": 140,
+       "household lost": 7,
+       "died": 3,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 69.41103959463956,
+       "n": 316,
+       "clusters": 183,
+       "unweighted_pct": 66.77215189873418,
+       "se": 3.5994096913403113,
+       "ci": [
+        62.356196599612545,
+        76.46588258966656
+       ]
+      },
+      "leavers_working": {
+       "pct": 24.25095331631601,
+       "n": 316,
+       "clusters": 183,
+       "unweighted_pct": 22.468354430379748,
+       "se": 3.9824211720954543,
+       "ci": [
+        16.445407819008917,
+        32.0564988136231
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 41.57086489386499,
+       "n": 305,
+       "clusters": 180,
+       "unweighted_pct": 39.67213114754099,
+       "se": 4.167919346668827,
+       "ci": [
+        33.40174297439409,
+        49.73998681333589
+       ],
+       "leavers_with_item": 129,
+       "leavers": 140
+      },
+      "leaver_reasons": {
+       "3": 44,
+       "7": 30,
+       "2": 27,
+       "8": 13,
+       "10": 12,
+       "12": 4,
+       "9": 4,
+       "1": 3,
+       "5": 1,
+       "4": 1,
+       "6": 1
+      }
+     },
+     "n_base": 578
+    },
+    "women_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 39.21630027186122,
+       "n": 294,
+       "clusters": 194,
+       "unweighted_pct": 38.435374149659864,
+       "se": 4.108415826952292,
+       "ci": [
+        31.163805251034727,
+        47.26879529268771
+       ]
+      },
+      "status_counts": {
+       "observed": 294,
+       "left": 79,
+       "household lost": 28,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 50.54169659688511,
+       "n": 373,
+       "clusters": 223,
+       "unweighted_pct": 51.474530831099194,
+       "se": 3.7416025495780896,
+       "ci": [
+        43.20815559971206,
+        57.87523759405817
+       ]
+      },
+      "leavers_working": {
+       "pct": 31.909404756016812,
+       "n": 373,
+       "clusters": 223,
+       "unweighted_pct": 30.29490616621984,
+       "se": 3.4931306594789406,
+       "ci": [
+        25.06286866343809,
+        38.755940848595536
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 41.56416293408166,
+       "n": 361,
+       "clusters": 222,
+       "unweighted_pct": 40.7202216066482,
+       "se": 3.8201642451122333,
+       "ci": [
+        34.076641013661686,
+        49.05168485450164
+       ],
+       "leavers_with_item": 67,
+       "leavers": 79
+      },
+      "leaver_reasons": {
+       "7": 30,
+       "3": 21,
+       "1": 15,
+       "10": 4,
+       "8": 4,
+       "2": 2,
+       "9": 2,
+       "5": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 41.966975465997315,
+       "n": 276,
+       "clusters": 184,
+       "unweighted_pct": 43.11594202898551,
+       "se": 4.333392188293646,
+       "ci": [
+        33.47352677694177,
+        50.46042415505286
+       ]
+      },
+      "status_counts": {
+       "observed": 276,
+       "left": 73,
+       "household lost": 24,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 52.68108865890956,
+       "n": 349,
+       "clusters": 212,
+       "unweighted_pct": 55.014326647564474,
+       "se": 3.9128365167264367,
+       "ci": [
+        45.01192908612575,
+        60.35024823169337
+       ]
+      },
+      "leavers_working": {
+       "pct": 34.21899181156252,
+       "n": 349,
+       "clusters": 212,
+       "unweighted_pct": 34.097421203438394,
+       "se": 3.6879248656507215,
+       "ci": [
+        26.990659074887102,
+        41.44732454823793
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 44.03444055777111,
+       "n": 340,
+       "clusters": 211,
+       "unweighted_pct": 44.70588235294118,
+       "se": 4.013587195599805,
+       "ci": [
+        36.16780965439549,
+        51.90107146114673
+       ],
+       "leavers_with_item": 64,
+       "leavers": 73
+      },
+      "leaver_reasons": {
+       "7": 30,
+       "3": 17,
+       "1": 13,
+       "10": 4,
+       "8": 4,
+       "2": 2,
+       "9": 2,
+       "5": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 41.553167167450134,
+       "n": 244,
+       "clusters": 169,
+       "unweighted_pct": 41.39344262295082,
+       "se": 4.701728979184136,
+       "ci": [
+        32.337778368249225,
+        50.76855596665104
+       ]
+      },
+      "status_counts": {
+       "observed": 244,
+       "left": 58,
+       "household lost": 18,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 51.097545327726124,
+       "n": 302,
+       "clusters": 196,
+       "unweighted_pct": 52.64900662251656,
+       "se": 4.3029121545704285,
+       "ci": [
+        42.66383750476809,
+        59.53125315068416
+       ]
+      },
+      "leavers_working": {
+       "pct": 34.76752760440376,
+       "n": 302,
+       "clusters": 196,
+       "unweighted_pct": 33.443708609271525,
+       "se": 4.0759034495018085,
+       "ci": [
+        26.778756843380215,
+        42.756298365427305
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 42.958892320470845,
+       "n": 291,
+       "clusters": 194,
+       "unweighted_pct": 43.29896907216495,
+       "se": 4.3588737296714735,
+       "ci": [
+        34.415499810314756,
+        51.502284830626934
+       ],
+       "leavers_with_item": 47,
+       "leavers": 58
+      },
+      "leaver_reasons": {
+       "7": 22,
+       "3": 14,
+       "1": 11,
+       "8": 4,
+       "10": 3,
+       "2": 2,
+       "9": 2
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 44.96301100819796,
+       "n": 222,
+       "clusters": 156,
+       "unweighted_pct": 47.2972972972973,
+       "se": 5.020441475102666,
+       "ci": [
+        35.12294571699673,
+        54.80307629939918
+       ]
+      },
+      "status_counts": {
+       "observed": 222,
+       "left": 47,
+       "household lost": 11,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 53.34547203848538,
+       "n": 269,
+       "clusters": 179,
+       "unweighted_pct": 56.50557620817844,
+       "se": 4.5990238502547705,
+       "ci": [
+        44.33138529198604,
+        62.359558784984735
+       ]
+      },
+      "leavers_working": {
+       "pct": 38.11487679001344,
+       "n": 269,
+       "clusters": 179,
+       "unweighted_pct": 39.03345724907063,
+       "se": 4.40081945257379,
+       "ci": [
+        29.489270662968813,
+        46.74048291705807
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 46.22555910130079,
+       "n": 262,
+       "clusters": 178,
+       "unweighted_pct": 48.473282442748086,
+       "se": 4.670699685498839,
+       "ci": [
+        37.070987717723064,
+        55.38013048487851
+       ],
+       "leavers_with_item": 40,
+       "leavers": 47
+      },
+      "leaver_reasons": {
+       "7": 19,
+       "3": 10,
+       "1": 9,
+       "8": 3,
+       "2": 2,
+       "10": 2,
+       "9": 2
+      }
+     },
+     "n_base": 590
+    },
+    "both_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 27.736311992439905,
+       "n": 558,
+       "clusters": 267,
+       "unweighted_pct": 27.956989247311824,
+       "se": 2.6909694113131244,
+       "ci": [
+        22.46201194626618,
+        33.01061203861363
+       ]
+      },
+      "status_counts": {
+       "observed": 558,
+       "left": 209,
+       "household lost": 53,
+       "died": 4,
+       "member, no labour module": 1,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.31783665734673,
+       "n": 767,
+       "clusters": 293,
+       "unweighted_pct": 47.58800521512386,
+       "se": 2.6354731974103593,
+       "ci": [
+        42.15230919042243,
+        52.483364124271034
+       ]
+      },
+      "leavers_working": {
+       "pct": 20.220514053415638,
+       "n": 767,
+       "clusters": 293,
+       "unweighted_pct": 20.33898305084746,
+       "se": 2.1136474084690744,
+       "ci": [
+        16.077765132816253,
+        24.363262974015022
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 29.055482087960044,
+       "n": 740,
+       "clusters": 292,
+       "unweighted_pct": 30.0,
+       "se": 2.4674986851422496,
+       "ci": [
+        24.219184665081233,
+        33.89177951083885
+       ],
+       "leavers_with_item": 182,
+       "leavers": 209
+      },
+      "leaver_reasons": {
+       "7": 75,
+       "3": 64,
+       "1": 18,
+       "10": 18,
+       "8": 10,
+       "2": 9,
+       "4": 4,
+       "12": 4,
+       "9": 4,
+       "5": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 31.426945164992976,
+       "n": 518,
+       "clusters": 253,
+       "unweighted_pct": 32.818532818532816,
+       "se": 2.9051661421327926,
+       "ci": [
+        25.732819526412705,
+        37.12107080357325
+       ]
+      },
+      "status_counts": {
+       "observed": 518,
+       "left": 192,
+       "household lost": 46,
+       "died": 3,
+       "member, no labour module": 1,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 50.12540887459897,
+       "n": 710,
+       "clusters": 280,
+       "unweighted_pct": 50.985915492957744,
+       "se": 2.6857451131618655,
+       "ci": [
+        44.86134845280171,
+        55.38946929639622
+       ]
+      },
+      "leavers_working": {
+       "pct": 22.857462660745455,
+       "n": 710,
+       "clusters": 280,
+       "unweighted_pct": 23.943661971830984,
+       "se": 2.3117059129444546,
+       "ci": [
+        18.32651907137432,
+        27.38840625011658
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 31.84721468860528,
+       "n": 687,
+       "clusters": 280,
+       "unweighted_pct": 33.770014556040756,
+       "se": 2.632393108948743,
+       "ci": [
+        26.687724195065744,
+        37.00670518214481
+       ],
+       "leavers_with_item": 169,
+       "leavers": 192
+      },
+      "leaver_reasons": {
+       "7": 72,
+       "3": 58,
+       "1": 16,
+       "10": 15,
+       "8": 9,
+       "2": 9,
+       "12": 4,
+       "4": 3,
+       "9": 3,
+       "5": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 29.813073603348546,
+       "n": 487,
+       "clusters": 250,
+       "unweighted_pct": 30.390143737166326,
+       "se": 2.940481478740663,
+       "ci": [
+        24.049729905016846,
+        35.57641730168024
+       ]
+      },
+      "status_counts": {
+       "observed": 487,
+       "left": 171,
+       "household lost": 41,
+       "died": 4,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.94653608195848,
+       "n": 658,
+       "clusters": 276,
+       "unweighted_pct": 48.48024316109423,
+       "se": 2.8316298136926537,
+       "ci": [
+        42.39654164712088,
+        53.496530516796085
+       ]
+      },
+      "leavers_working": {
+       "pct": 22.110581425486927,
+       "n": 658,
+       "clusters": 276,
+       "unweighted_pct": 22.492401215805472,
+       "se": 2.3770708068212665,
+       "ci": [
+        17.451522644117247,
+        26.76964020685661
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 29.94674207038418,
+       "n": 634,
+       "clusters": 274,
+       "unweighted_pct": 31.861198738170348,
+       "se": 2.654186891074748,
+       "ci": [
+        24.744535763877675,
+        35.14894837689069
+       ],
+       "leavers_with_item": 147,
+       "leavers": 171
+      },
+      "leaver_reasons": {
+       "7": 60,
+       "3": 53,
+       "10": 15,
+       "1": 13,
+       "8": 9,
+       "2": 8,
+       "4": 4,
+       "12": 4,
+       "9": 3
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 33.77783826060124,
+       "n": 436,
+       "clusters": 228,
+       "unweighted_pct": 35.321100917431195,
+       "se": 3.254841870025841,
+       "ci": [
+        27.398348195350593,
+        40.157328325851886
+       ]
+      },
+      "status_counts": {
+       "observed": 436,
+       "left": 142,
+       "household lost": 26,
+       "died": 3,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 50.285018307738405,
+       "n": 578,
+       "clusters": 257,
+       "unweighted_pct": 51.21107266435986,
+       "se": 3.0040880101746565,
+       "ci": [
+        44.39700580779608,
+        56.17303080768073
+       ]
+      },
+      "leavers_working": {
+       "pct": 25.35804580554622,
+       "n": 578,
+       "clusters": 257,
+       "unweighted_pct": 26.643598615916954,
+       "se": 2.696879342016443,
+       "ci": [
+        20.07216229519399,
+        30.64392931589845
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 33.339570221625905,
+       "n": 560,
+       "clusters": 256,
+       "unweighted_pct": 36.07142857142857,
+       "se": 2.9555699133790805,
+       "ci": [
+        27.54665319140291,
+        39.13248725184891
+       ],
+       "leavers_with_item": 124,
+       "leavers": 142
+      },
+      "leaver_reasons": {
+       "7": 54,
+       "3": 44,
+       "10": 10,
+       "1": 10,
+       "2": 8,
+       "8": 7,
+       "12": 4,
+       "9": 2,
+       "4": 1
+      }
+     },
+     "n_base": 1123
+    }
+   },
+   "rural": {
+    "A_men_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 14.52317618006057,
+       "n": 238,
+       "clusters": 157,
+       "unweighted_pct": 15.546218487394958,
+       "se": 3.143211022696278,
+       "ci": [
+        8.362482575575866,
+        20.683869784545276
+       ]
+      },
+      "status_counts": {
+       "observed": 238,
+       "left": 114,
+       "household lost": 20,
+       "died": 2,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 44.409439803084226,
+       "n": 352,
+       "clusters": 194,
+       "unweighted_pct": 42.89772727272727,
+       "se": 4.352737560837417,
+       "ci": [
+        35.87807418384289,
+        52.94080542232557
+       ]
+      },
+      "leavers_working": {
+       "pct": 9.445267893771891,
+       "n": 352,
+       "clusters": 194,
+       "unweighted_pct": 10.511363636363637,
+       "se": 2.0505849008325656,
+       "ci": [
+        5.426121488140063,
+        13.464414299403721
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 17.303207283315835,
+       "n": 340,
+       "clusters": 192,
+       "unweighted_pct": 19.11764705882353,
+       "se": 2.950264431981629,
+       "ci": [
+        11.520688996631842,
+        23.08572556999983
+       ],
+       "leavers_with_item": 102,
+       "leavers": 114
+      },
+      "leaver_reasons": {
+       "7": 40,
+       "3": 38,
+       "10": 10,
+       "2": 7,
+       "8": 5,
+       "4": 4,
+       "12": 4,
+       "1": 3,
+       "9": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 18.89213606323938,
+       "n": 218,
+       "clusters": 144,
+       "unweighted_pct": 20.18348623853211,
+       "se": 3.390868831223888,
+       "ci": [
+        12.246033154040562,
+        25.538238972438197
+       ]
+      },
+      "status_counts": {
+       "observed": 218,
+       "left": 104,
+       "household lost": 17,
+       "member, no labour module": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.614620096013375,
+       "n": 322,
+       "clusters": 182,
+       "unweighted_pct": 45.962732919254655,
+       "se": 4.37399273214853,
+       "ci": [
+        39.04159434100226,
+        56.18764585102449
+       ]
+      },
+      "leavers_working": {
+       "pct": 12.201920711932978,
+       "n": 322,
+       "clusters": 182,
+       "unweighted_pct": 13.664596273291925,
+       "se": 2.221254409283198,
+       "ci": [
+        7.84826206973791,
+        16.555579354128046
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 20.112929484433874,
+       "n": 310,
+       "clusters": 179,
+       "unweighted_pct": 22.258064516129032,
+       "se": 3.063529497688426,
+       "ci": [
+        14.108411668964557,
+        26.117447299903183
+       ],
+       "leavers_with_item": 92,
+       "leavers": 104
+      },
+      "leaver_reasons": {
+       "7": 37,
+       "3": 36,
+       "2": 7,
+       "10": 7,
+       "8": 4,
+       "12": 4,
+       "4": 3,
+       "1": 3,
+       "9": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 17.056399808872776,
+       "n": 226,
+       "clusters": 155,
+       "unweighted_pct": 17.699115044247787,
+       "se": 3.3229397638660054,
+       "ci": [
+        10.543437871695406,
+        23.56936174605015
+       ]
+      },
+      "status_counts": {
+       "observed": 226,
+       "left": 103,
+       "household lost": 18,
+       "died": 2,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 45.29669156707366,
+       "n": 329,
+       "clusters": 190,
+       "unweighted_pct": 43.46504559270517,
+       "se": 4.4309065394251625,
+       "ci": [
+        36.61211474980034,
+        53.98126838434698
+       ]
+      },
+      "leavers_working": {
+       "pct": 11.249107795538928,
+       "n": 329,
+       "clusters": 190,
+       "unweighted_pct": 12.158054711246201,
+       "se": 2.2341400872966988,
+       "ci": [
+        6.870193224437399,
+        15.628022366640456
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 18.696339607201214,
+       "n": 318,
+       "clusters": 188,
+       "unweighted_pct": 20.754716981132077,
+       "se": 3.087222422693706,
+       "ci": [
+        12.64538365872155,
+        24.747295555680875
+       ],
+       "leavers_with_item": 92,
+       "leavers": 103
+      },
+      "leaver_reasons": {
+       "7": 36,
+       "3": 35,
+       "10": 10,
+       "2": 6,
+       "4": 4,
+       "8": 4,
+       "12": 4,
+       "1": 2
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 21.465668835415773,
+       "n": 201,
+       "clusters": 139,
+       "unweighted_pct": 21.393034825870647,
+       "se": 3.710890990031935,
+       "ci": [
+        14.19232249495318,
+        28.739015175878365
+       ]
+      },
+      "status_counts": {
+       "observed": 201,
+       "left": 86,
+       "household lost": 12,
+       "member, no labour module": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.5835907391733,
+       "n": 287,
+       "clusters": 176,
+       "unweighted_pct": 44.94773519163763,
+       "se": 4.687154813192386,
+       "ci": [
+        38.396767305316224,
+        56.77041417303038
+       ]
+      },
+      "leavers_working": {
+       "pct": 14.32689711683601,
+       "n": 287,
+       "clusters": 176,
+       "unweighted_pct": 14.982578397212542,
+       "se": 2.526275344018647,
+       "ci": [
+        9.375397442559462,
+        19.278396791112556
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 22.02111773444995,
+       "n": 277,
+       "clusters": 173,
+       "unweighted_pct": 23.826714801444044,
+       "se": 3.3325525301638868,
+       "ci": [
+        15.489314775328733,
+        28.552920693571167
+       ],
+       "leavers_with_item": 76,
+       "leavers": 86
+      },
+      "leaver_reasons": {
+       "7": 33,
+       "3": 30,
+       "2": 6,
+       "10": 6,
+       "12": 4,
+       "8": 3,
+       "1": 1,
+       "4": 1
+      }
+     },
+     "n_base": 468
+    },
+    "men_18_20": {
+     "wb": {
+      "observed": {
+       "pct": 40.32923238999716,
+       "n": 188,
+       "clusters": 125,
+       "unweighted_pct": 31.914893617021278,
+       "se": 6.013182330491712,
+       "ci": [
+        28.543395022233405,
+        52.115069757760914
+       ]
+      },
+      "status_counts": {
+       "observed": 188,
+       "left": 158,
+       "household lost": 10,
+       "died": 2,
+       "missing from roster": 2
+      },
+      "leavers_not_working": {
+       "pct": 68.09459264101861,
+       "n": 346,
+       "clusters": 190,
+       "unweighted_pct": 63.005780346820806,
+       "se": 3.6882672281257314,
+       "ci": [
+        60.86558887389217,
+        75.32359640814504
+       ]
+      },
+      "leavers_working": {
+       "pct": 21.563667427368376,
+       "n": 346,
+       "clusters": 190,
+       "unweighted_pct": 17.341040462427745,
+       "se": 3.9693665977149024,
+       "ci": [
+        13.78370889584717,
+        29.343625958889586
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 39.94185758832542,
+       "n": 331,
+       "clusters": 187,
+       "unweighted_pct": 35.04531722054381,
+       "se": 4.222069238433497,
+       "ci": [
+        31.666601880995763,
+        48.217113295655075
+       ],
+       "leavers_with_item": 143,
+       "leavers": 158
+      },
+      "leaver_reasons": {
+       "3": 50,
+       "7": 36,
+       "2": 28,
+       "8": 16,
+       "10": 13,
+       "12": 5,
+       "9": 4,
+       "4": 2,
+       "1": 2,
+       "5": 1,
+       "6": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 42.18412748410886,
+       "n": 178,
+       "clusters": 120,
+       "unweighted_pct": 35.39325842696629,
+       "se": 5.640701358354383,
+       "ci": [
+        31.128352821734275,
+        53.23990214648345
+       ]
+      },
+      "status_counts": {
+       "observed": 178,
+       "left": 146,
+       "household lost": 9,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 69.08790986633969,
+       "n": 324,
+       "clusters": 180,
+       "unweighted_pct": 64.50617283950618,
+       "se": 3.589578537358249,
+       "ci": [
+        62.05233593311751,
+        76.12348379956185
+       ]
+      },
+      "leavers_working": {
+       "pct": 22.554352191782215,
+       "n": 324,
+       "clusters": 180,
+       "unweighted_pct": 19.444444444444446,
+       "se": 3.8160645617410816,
+       "ci": [
+        15.074865650769695,
+        30.033838732794738
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 40.60189562487592,
+       "n": 312,
+       "clusters": 178,
+       "unweighted_pct": 36.858974358974365,
+       "se": 4.121080169564811,
+       "ci": [
+        32.524578492528896,
+        48.67921275722295
+       ],
+       "leavers_with_item": 134,
+       "leavers": 146
+      },
+      "leaver_reasons": {
+       "3": 44,
+       "7": 32,
+       "2": 28,
+       "8": 14,
+       "10": 13,
+       "12": 5,
+       "9": 4,
+       "4": 2,
+       "1": 2,
+       "5": 1,
+       "6": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 42.60696545968447,
+       "n": 176,
+       "clusters": 119,
+       "unweighted_pct": 34.659090909090914,
+       "se": 6.250381081850042,
+       "ci": [
+        30.356218539258386,
+        54.85771238011055
+       ]
+      },
+      "status_counts": {
+       "observed": 176,
+       "left": 151,
+       "household lost": 7,
+       "died": 2,
+       "missing from roster": 2
+      },
+      "leavers_not_working": {
+       "pct": 68.94442556534031,
+       "n": 327,
+       "clusters": 182,
+       "unweighted_pct": 64.83180428134557,
+       "se": 3.701127275384703,
+       "ci": [
+        61.690216105586295,
+        76.19863502509432
+       ]
+      },
+      "leavers_working": {
+       "pct": 23.054780041970766,
+       "n": 327,
+       "clusters": 182,
+       "unweighted_pct": 18.654434250764528,
+       "se": 4.17285923602162,
+       "ci": [
+        14.875975939368391,
+        31.23358414457314
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 40.848207747002604,
+       "n": 313,
+       "clusters": 179,
+       "unweighted_pct": 36.42172523961661,
+       "se": 4.3034970182906545,
+       "ci": [
+        32.41335359115293,
+        49.28306190285229
+       ],
+       "leavers_with_item": 137,
+       "leavers": 151
+      },
+      "leaver_reasons": {
+       "3": 48,
+       "7": 34,
+       "2": 27,
+       "8": 15,
+       "10": 13,
+       "12": 5,
+       "9": 4,
+       "1": 2,
+       "5": 1,
+       "4": 1,
+       "6": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 44.655180904962855,
+       "n": 161,
+       "clusters": 111,
+       "unweighted_pct": 38.50931677018634,
+       "se": 5.977640234076224,
+       "ci": [
+        32.93900604617346,
+        56.37135576375225
+       ]
+      },
+      "status_counts": {
+       "observed": 161,
+       "left": 135,
+       "household lost": 6,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 69.90523829602785,
+       "n": 296,
+       "clusters": 169,
+       "unweighted_pct": 66.55405405405406,
+       "se": 3.6643342610057736,
+       "ci": [
+        62.72314314445653,
+        77.08733344759918
+       ]
+      },
+      "leavers_working": {
+       "pct": 24.282074639632047,
+       "n": 296,
+       "clusters": 169,
+       "unweighted_pct": 20.945945945945947,
+       "se": 4.076982849477305,
+       "ci": [
+        16.29118825465653,
+        32.27296102460757
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 41.79978357856751,
+       "n": 286,
+       "clusters": 167,
+       "unweighted_pct": 38.81118881118881,
+       "se": 4.255898708535793,
+       "ci": [
+        33.45822210983735,
+        50.14134504729766
+       ],
+       "leavers_with_item": 125,
+       "leavers": 135
+      },
+      "leaver_reasons": {
+       "3": 41,
+       "7": 29,
+       "2": 27,
+       "8": 13,
+       "10": 12,
+       "12": 4,
+       "9": 4,
+       "1": 2,
+       "5": 1,
+       "4": 1,
+       "6": 1
+      }
+     },
+     "n_base": 504
+    },
+    "women_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 38.62048801044019,
+       "n": 257,
+       "clusters": 168,
+       "unweighted_pct": 36.964980544747085,
+       "se": 4.324944106728184,
+       "ci": [
+        30.14359756125295,
+        47.09737845962743
+       ]
+      },
+      "status_counts": {
+       "observed": 257,
+       "left": 64,
+       "household lost": 16,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 49.608662531237094,
+       "n": 321,
+       "clusters": 195,
+       "unweighted_pct": 49.532710280373834,
+       "se": 3.948640776287061,
+       "ci": [
+        41.869326609714456,
+        57.34799845275973
+       ]
+      },
+      "leavers_working": {
+       "pct": 31.706639258934256,
+       "n": 321,
+       "clusters": 195,
+       "unweighted_pct": 29.595015576323984,
+       "se": 3.710047585068827,
+       "ci": [
+        24.434945992199353,
+        38.97833252566916
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 41.185522479743376,
+       "n": 314,
+       "clusters": 195,
+       "unweighted_pct": 40.12738853503185,
+       "se": 4.032516479856528,
+       "ci": [
+        33.28179017922458,
+        49.08925478026217
+       ],
+       "leavers_with_item": 57,
+       "leavers": 64
+      },
+      "leaver_reasons": {
+       "7": 24,
+       "3": 16,
+       "1": 14,
+       "8": 3,
+       "10": 2,
+       "2": 2,
+       "9": 2,
+       "5": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 40.94047346470667,
+       "n": 241,
+       "clusters": 160,
+       "unweighted_pct": 41.49377593360996,
+       "se": 4.572031491300424,
+       "ci": [
+        31.979291741757837,
+        49.9016551876555
+       ]
+      },
+      "status_counts": {
+       "observed": 241,
+       "left": 60,
+       "household lost": 14,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 51.531495917540795,
+       "n": 301,
+       "clusters": 187,
+       "unweighted_pct": 53.156146179402,
+       "se": 4.145425614318657,
+       "ci": [
+        43.406461713476226,
+        59.65653012160536
+       ]
+      },
+      "leavers_working": {
+       "pct": 33.59870323505112,
+       "n": 301,
+       "clusters": 187,
+       "unweighted_pct": 33.222591362126245,
+       "se": 3.913659737208063,
+       "ci": [
+        25.927930150123313,
+        41.26947631997893
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 43.450164046674736,
+       "n": 296,
+       "clusters": 186,
+       "unweighted_pct": 44.25675675675676,
+       "se": 4.244689372855514,
+       "ci": [
+        35.130572875877924,
+        51.769755217471534
+       ],
+       "leavers_with_item": 55,
+       "leavers": 60
+      },
+      "leaver_reasons": {
+       "7": 24,
+       "3": 14,
+       "1": 12,
+       "8": 3,
+       "10": 2,
+       "2": 2,
+       "9": 2,
+       "5": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 41.08684048051373,
+       "n": 222,
+       "clusters": 154,
+       "unweighted_pct": 40.090090090090094,
+       "se": 4.8400269692874485,
+       "ci": [
+        31.600387620710325,
+        50.57329334031713
+       ]
+      },
+      "status_counts": {
+       "observed": 222,
+       "left": 50,
+       "household lost": 10,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 50.199625322489794,
+       "n": 272,
+       "clusters": 177,
+       "unweighted_pct": 51.10294117647059,
+       "se": 4.449986748668143,
+       "ci": [
+        41.47765129510023,
+        58.92159934987935
+       ]
+      },
+      "leavers_working": {
+       "pct": 34.73146011746137,
+       "n": 272,
+       "clusters": 177,
+       "unweighted_pct": 32.720588235294116,
+       "se": 4.235038206788082,
+       "ci": [
+        26.430785232156722,
+        43.03213500276601
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 42.44864271403916,
+       "n": 265,
+       "clusters": 177,
+       "unweighted_pct": 42.26415094339623,
+       "se": 4.507318346342566,
+       "ci": [
+        33.61429875520773,
+        51.28298667287059
+       ],
+       "leavers_with_item": 43,
+       "leavers": 50
+      },
+      "leaver_reasons": {
+       "7": 19,
+       "3": 11,
+       "1": 11,
+       "8": 3,
+       "10": 2,
+       "2": 2,
+       "9": 2
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 43.60880430495725,
+       "n": 203,
+       "clusters": 143,
+       "unweighted_pct": 44.33497536945813,
+       "se": 5.168013546166361,
+       "ci": [
+        33.47949775447119,
+        53.738110855443324
+       ]
+      },
+      "status_counts": {
+       "observed": 203,
+       "left": 44,
+       "household lost": 7,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 52.14650793365271,
+       "n": 247,
+       "clusters": 165,
+       "unweighted_pct": 54.25101214574899,
+       "se": 4.7417294407440105,
+       "ci": [
+        42.85271822979445,
+        61.440297637510966
+       ]
+      },
+      "leavers_working": {
+       "pct": 37.00637209601877,
+       "n": 247,
+       "clusters": 165,
+       "unweighted_pct": 36.43724696356275,
+       "se": 4.5303251291370366,
+       "ci": [
+        28.126934842910185,
+        45.88580934912736
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 45.12874182884107,
+       "n": 242,
+       "clusters": 164,
+       "unweighted_pct": 46.28099173553719,
+       "se": 4.808263575405231,
+       "ci": [
+        35.70454522104682,
+        54.55293843663532
+       ],
+       "leavers_with_item": 39,
+       "leavers": 44
+      },
+      "leaver_reasons": {
+       "7": 18,
+       "3": 9,
+       "1": 9,
+       "8": 3,
+       "2": 2,
+       "9": 2,
+       "10": 1
+      }
+     },
+     "n_base": 500
+    },
+    "both_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 27.361456119931393,
+       "n": 495,
+       "clusters": 237,
+       "unweighted_pct": 26.666666666666668,
+       "se": 2.8303834972910216,
+       "ci": [
+        21.81390446524099,
+        32.9090077746218
+       ]
+      },
+      "status_counts": {
+       "observed": 495,
+       "left": 178,
+       "household lost": 36,
+       "died": 4,
+       "member, no labour module": 1,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 46.87695612283906,
+       "n": 673,
+       "clusters": 257,
+       "unweighted_pct": 46.062407132243685,
+       "se": 2.7797662721084055,
+       "ci": [
+        41.428614229506586,
+        52.32529801617154
+       ]
+      },
+      "leavers_working": {
+       "pct": 20.010365797007168,
+       "n": 673,
+       "clusters": 257,
+       "unweighted_pct": 19.61367013372957,
+       "se": 2.2293349875090835,
+       "ci": [
+        15.640869221489364,
+        24.379862372524972
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 28.71878525124125,
+       "n": 654,
+       "clusters": 257,
+       "unweighted_pct": 29.204892966360855,
+       "se": 2.596485501826283,
+       "ci": [
+        23.629673667661738,
+        33.80789683482077
+       ],
+       "leavers_with_item": 159,
+       "leavers": 178
+      },
+      "leaver_reasons": {
+       "7": 64,
+       "3": 54,
+       "1": 17,
+       "10": 12,
+       "2": 9,
+       "8": 8,
+       "4": 4,
+       "12": 4,
+       "9": 3,
+       "5": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 30.695012927513847,
+       "n": 459,
+       "clusters": 224,
+       "unweighted_pct": 31.372549019607842,
+       "se": 3.04877572057061,
+       "ci": [
+        24.719412515195454,
+        36.670613339832244
+       ]
+      },
+      "status_counts": {
+       "observed": 459,
+       "left": 164,
+       "household lost": 31,
+       "died": 3,
+       "member, no labour module": 1,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 49.47715942320672,
+       "n": 623,
+       "clusters": 246,
+       "unweighted_pct": 49.43820224719101,
+       "se": 2.833222363557398,
+       "ci": [
+        43.92404359063422,
+        55.03027525577922
+       ]
+      },
+      "leavers_working": {
+       "pct": 22.37644519026327,
+       "n": 623,
+       "clusters": 246,
+       "unweighted_pct": 23.113964686998393,
+       "se": 2.4278718830849546,
+       "ci": [
+        17.61781629941676,
+        27.135074081109778
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 31.315811915777747,
+       "n": 606,
+       "clusters": 246,
+       "unweighted_pct": 33.003300330033,
+       "se": 2.7645514290215183,
+       "ci": [
+        25.89729111489557,
+        36.73433271665992
+       ],
+       "leavers_with_item": 147,
+       "leavers": 164
+      },
+      "leaver_reasons": {
+       "7": 61,
+       "3": 50,
+       "1": 15,
+       "10": 9,
+       "2": 9,
+       "8": 7,
+       "12": 4,
+       "4": 3,
+       "9": 3,
+       "5": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 29.387586806199373,
+       "n": 448,
+       "clusters": 228,
+       "unweighted_pct": 28.794642857142854,
+       "se": 3.0321831825762575,
+       "ci": [
+        23.444507768349908,
+        35.33066584404884
+       ]
+      },
+      "status_counts": {
+       "observed": 448,
+       "left": 153,
+       "household lost": 28,
+       "died": 4,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.50918084626062,
+       "n": 601,
+       "clusters": 248,
+       "unweighted_pct": 46.92179700499168,
+       "se": 2.930082432174339,
+       "ci": [
+        41.766219279198914,
+        53.252142413322325
+       ]
+      },
+      "leavers_working": {
+       "pct": 21.84571288018887,
+       "n": 601,
+       "clusters": 248,
+       "unweighted_pct": 21.46422628951747,
+       "se": 2.4570647561606407,
+       "ci": [
+        17.029865958114012,
+        26.661559802263724
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 29.483277986912952,
+       "n": 583,
+       "clusters": 248,
+       "unweighted_pct": 30.53173241852487,
+       "se": 2.7333795529954616,
+       "ci": [
+        24.12585406304185,
+        34.840701910784055
+       ],
+       "leavers_with_item": 135,
+       "leavers": 153
+      },
+      "leaver_reasons": {
+       "7": 55,
+       "3": 46,
+       "1": 13,
+       "10": 12,
+       "2": 8,
+       "8": 7,
+       "4": 4,
+       "12": 4,
+       "9": 2
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 32.91200024589626,
+       "n": 404,
+       "clusters": 210,
+       "unweighted_pct": 32.92079207920792,
+       "se": 3.3469276086569058,
+       "ci": [
+        26.35202213292872,
+        39.471978358863794
+       ]
+      },
+      "status_counts": {
+       "observed": 404,
+       "left": 130,
+       "household lost": 19,
+       "died": 3,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 49.66884726030502,
+       "n": 534,
+       "clusters": 234,
+       "unweighted_pct": 49.250936329588015,
+       "se": 3.099052883793121,
+       "ci": [
+        43.5947036080705,
+        55.74299091253954
+       ]
+      },
+      "leavers_working": {
+       "pct": 24.691433899007485,
+       "n": 534,
+       "clusters": 234,
+       "unweighted_pct": 24.9063670411985,
+       "se": 2.7658039536003476,
+       "ci": [
+        19.270458149950805,
+        30.11240964806417
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 32.66297292022487,
+       "n": 519,
+       "clusters": 234,
+       "unweighted_pct": 34.296724470134876,
+       "se": 3.0282165924760567,
+       "ci": [
+        26.727668398971797,
+        38.59827744147794
+       ],
+       "leavers_with_item": 115,
+       "leavers": 130
+      },
+      "leaver_reasons": {
+       "7": 51,
+       "3": 39,
+       "1": 10,
+       "2": 8,
+       "10": 7,
+       "8": 6,
+       "12": 4,
+       "9": 2,
+       "4": 1
+      }
+     },
+     "n_base": 968
+    }
+   }
+  },
+  "S12": {
+   "covered": {
+    "A_men_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 15.735492010009287,
+       "n": 312,
+       "clusters": 194,
+       "unweighted_pct": 17.628205128205128,
+       "se": 2.7545032430276577,
+       "ci": [
+        10.336665653675077,
+        21.134318366343496
+       ]
+      },
+      "status_counts": {
+       "observed": 312,
+       "left": 88,
+       "household lost": 20,
+       "missing from roster": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 34.80221560795308,
+       "n": 400,
+       "clusters": 218,
+       "unweighted_pct": 35.75,
+       "se": 3.4491517686795348,
+       "ci": [
+        28.041878141341193,
+        41.56255307456497
+       ]
+      },
+      "leavers_working": {
+       "pct": 12.174986122190678,
+       "n": 400,
+       "clusters": 218,
+       "unweighted_pct": 13.750000000000002,
+       "se": 2.233572890458098,
+       "ci": [
+        7.797183256892806,
+        16.55278898748855
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 17.530081890823368,
+       "n": 389,
+       "clusters": 215,
+       "unweighted_pct": 19.28020565552699,
+       "se": 2.4539333469129643,
+       "ci": [
+        12.720372530873957,
+        22.339791250772777
+       ],
+       "leavers_with_item": 77,
+       "leavers": 88
+      },
+      "leaver_reasons": {
+       "3": 33,
+       "7": 24,
+       "10": 8,
+       "2": 6,
+       "8": 5,
+       "4": 4,
+       "12": 3,
+       "1": 2,
+       "9": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 23.07958965021324,
+       "n": 286,
+       "clusters": 182,
+       "unweighted_pct": 26.923076923076923,
+       "se": 3.2903788969968857,
+       "ci": [
+        16.630447012099342,
+        29.528732288327138
+       ]
+      },
+      "status_counts": {
+       "observed": 286,
+       "left": 80,
+       "household lost": 17,
+       "missing from roster": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 40.89308884342231,
+       "n": 366,
+       "clusters": 206,
+       "unweighted_pct": 42.89617486338798,
+       "se": 3.5194670457777084,
+       "ci": [
+        33.994933433698,
+        47.79124425314662
+       ]
+      },
+      "leavers_working": {
+       "pct": 17.73473709750179,
+       "n": 366,
+       "clusters": 206,
+       "unweighted_pct": 21.03825136612022,
+       "se": 2.7363971510068263,
+       "ci": [
+        12.371398681528408,
+        23.098075513475166
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 23.483942349622314,
+       "n": 355,
+       "clusters": 203,
+       "unweighted_pct": 26.76056338028169,
+       "se": 2.8959236705721545,
+       "ci": [
+        17.807931955300894,
+        29.159952743943734
+       ],
+       "leavers_with_item": 69,
+       "leavers": 80
+      },
+      "leaver_reasons": {
+       "3": 32,
+       "7": 22,
+       "2": 6,
+       "10": 5,
+       "8": 4,
+       "4": 3,
+       "12": 3,
+       "1": 2,
+       "9": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 19.727673371089736,
+       "n": 285,
+       "clusters": 183,
+       "unweighted_pct": 19.649122807017545,
+       "se": 3.4187947341397287,
+       "ci": [
+        13.02683569217587,
+        26.428511050003607
+       ]
+      },
+      "status_counts": {
+       "observed": 285,
+       "left": 76,
+       "household lost": 19,
+       "missing from roster": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 37.10511786466382,
+       "n": 361,
+       "clusters": 206,
+       "unweighted_pct": 36.56509695290859,
+       "se": 3.6653877815964893,
+       "ci": [
+        29.9209578127347,
+        44.28927791659294
+       ]
+      },
+      "leavers_working": {
+       "pct": 15.457004220334051,
+       "n": 361,
+       "clusters": 206,
+       "unweighted_pct": 15.512465373961218,
+       "se": 2.8444155780239173,
+       "ci": [
+        9.881949687407172,
+        21.03205875326093
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 20.403437435912668,
+       "n": 352,
+       "clusters": 203,
+       "unweighted_pct": 21.022727272727273,
+       "se": 2.9849713967129174,
+       "ci": [
+        14.552893498355349,
+        26.253981373469987
+       ],
+       "leavers_with_item": 67,
+       "leavers": 76
+      },
+      "leaver_reasons": {
+       "3": 30,
+       "7": 20,
+       "10": 6,
+       "2": 5,
+       "4": 4,
+       "8": 4,
+       "12": 3,
+       "1": 2
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 27.783585698599556,
+       "n": 248,
+       "clusters": 167,
+       "unweighted_pct": 30.241935483870968,
+       "se": 3.6120941181442454,
+       "ci": [
+        20.703881227036835,
+        34.86329017016227
+       ]
+      },
+      "status_counts": {
+       "observed": 248,
+       "left": 64,
+       "household lost": 12,
+       "missing from roster": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 43.8694351580373,
+       "n": 312,
+       "clusters": 191,
+       "unweighted_pct": 44.55128205128205,
+       "se": 3.573787752169609,
+       "ci": [
+        36.864811163784864,
+        50.87405915228973
+       ]
+      },
+      "leavers_working": {
+       "pct": 21.594929264817118,
+       "n": 312,
+       "clusters": 191,
+       "unweighted_pct": 24.03846153846154,
+       "se": 3.1593901286225643,
+       "ci": [
+        15.402524612716892,
+        27.787333916917344
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 27.089055410297647,
+       "n": 304,
+       "clusters": 188,
+       "unweighted_pct": 29.93421052631579,
+       "se": 3.244020195723495,
+       "ci": [
+        20.730775826679597,
+        33.4473349939157
+       ],
+       "leavers_with_item": 56,
+       "leavers": 64
+      },
+      "leaver_reasons": {
+       "3": 28,
+       "7": 18,
+       "2": 5,
+       "10": 3,
+       "8": 3,
+       "12": 3,
+       "1": 1,
+       "4": 1
+      }
+     },
+     "n_base": 533
+    },
+    "men_18_20": {
+     "wb": {
+      "observed": {
+       "pct": 28.279536335336463,
+       "n": 303,
+       "clusters": 183,
+       "unweighted_pct": 30.363036303630363,
+       "se": 3.598842600697374,
+       "ci": [
+        21.225804837969612,
+        35.33326783270332
+       ]
+      },
+      "status_counts": {
+       "observed": 303,
+       "left": 91,
+       "household lost": 6,
+       "died": 3,
+       "missing from roster": 2
+      },
+      "leavers_not_working": {
+       "pct": 45.54109153330623,
+       "n": 394,
+       "clusters": 218,
+       "unweighted_pct": 46.44670050761421,
+       "se": 3.6887012673316772,
+       "ci": [
+        38.31123704933614,
+        52.77094601727632
+       ]
+      },
+      "leavers_working": {
+       "pct": 21.47326721097898,
+       "n": 394,
+       "clusters": 218,
+       "unweighted_pct": 23.3502538071066,
+       "se": 2.9983248194425585,
+       "ci": [
+        15.59655056487157,
+        27.349983857086396
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 32.767643078389916,
+       "n": 384,
+       "clusters": 216,
+       "unweighted_pct": 32.8125,
+       "se": 3.216113166318885,
+       "ci": [
+        26.464061272404905,
+        39.071224884374935
+       ],
+       "leavers_with_item": 81,
+       "leavers": 91
+      },
+      "leaver_reasons": {
+       "3": 36,
+       "7": 18,
+       "2": 17,
+       "8": 11,
+       "9": 3,
+       "10": 2,
+       "4": 2,
+       "5": 1,
+       "12": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 34.91637637219478,
+       "n": 284,
+       "clusters": 177,
+       "unweighted_pct": 35.91549295774648,
+       "se": 3.6211198874520156,
+       "ci": [
+        27.81898139278883,
+        42.01377135160074
+       ]
+      },
+      "status_counts": {
+       "observed": 284,
+       "left": 84,
+       "household lost": 6,
+       "died": 3,
+       "missing from roster": 2
+      },
+      "leavers_not_working": {
+       "pct": 51.21176464452228,
+       "n": 368,
+       "clusters": 208,
+       "unweighted_pct": 50.54347826086957,
+       "se": 3.5763938019150334,
+       "ci": [
+        44.20203279276882,
+        58.22149649627575
+       ]
+      },
+      "leavers_working": {
+       "pct": 26.174147861664277,
+       "n": 368,
+       "clusters": 208,
+       "unweighted_pct": 27.717391304347828,
+       "se": 3.1431861347578667,
+       "ci": [
+        20.013503037538857,
+        32.334792685789694
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 37.50701396251566,
+       "n": 360,
+       "clusters": 206,
+       "unweighted_pct": 36.94444444444444,
+       "se": 3.2331283636710664,
+       "ci": [
+        31.170082369720365,
+        43.843945555310945
+       ],
+       "leavers_with_item": 76,
+       "leavers": 84
+      },
+      "leaver_reasons": {
+       "3": 33,
+       "2": 17,
+       "7": 15,
+       "8": 10,
+       "9": 3,
+       "10": 2,
+       "4": 2,
+       "5": 1,
+       "12": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 30.81869170302606,
+       "n": 270,
+       "clusters": 167,
+       "unweighted_pct": 31.48148148148148,
+       "se": 3.9880460396549515,
+       "ci": [
+        23.00212146530236,
+        38.635261940749764
+       ]
+      },
+      "status_counts": {
+       "observed": 270,
+       "left": 84,
+       "household lost": 5,
+       "died": 3,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 46.96317949255544,
+       "n": 354,
+       "clusters": 201,
+       "unweighted_pct": 47.740112994350284,
+       "se": 3.6339151647455146,
+       "ci": [
+        39.840705769654235,
+        54.08565321545665
+       ]
+      },
+      "leavers_working": {
+       "pct": 23.626691376103395,
+       "n": 354,
+       "clusters": 201,
+       "unweighted_pct": 24.01129943502825,
+       "se": 3.318377714927151,
+       "ci": [
+        17.12267105484618,
+        30.130711697360613
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 34.49539065133872,
+       "n": 346,
+       "clusters": 199,
+       "unweighted_pct": 33.81502890173411,
+       "se": 3.2979226478643673,
+       "ci": [
+        28.03146226152456,
+        40.95931904115288
+       ],
+       "leavers_with_item": 76,
+       "leavers": 84
+      },
+      "leaver_reasons": {
+       "3": 34,
+       "7": 18,
+       "2": 14,
+       "8": 10,
+       "9": 3,
+       "10": 2,
+       "5": 1,
+       "4": 1,
+       "12": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 38.049645664025654,
+       "n": 243,
+       "clusters": 157,
+       "unweighted_pct": 37.4485596707819,
+       "se": 4.2109982403370605,
+       "ci": [
+        29.796089112965017,
+        46.303202215086294
+       ]
+      },
+      "status_counts": {
+       "observed": 243,
+       "left": 75,
+       "household lost": 5,
+       "died": 3,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 52.99828400016223,
+       "n": 318,
+       "clusters": 185,
+       "unweighted_pct": 52.20125786163522,
+       "se": 3.573756817427329,
+       "ci": [
+        45.99372063800467,
+        60.0028473623198
+       ]
+      },
+      "leavers_working": {
+       "pct": 28.868255211197003,
+       "n": 318,
+       "clusters": 185,
+       "unweighted_pct": 28.61635220125786,
+       "se": 3.6617802027333495,
+       "ci": [
+        21.691166013839638,
+        36.04534440855437
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 39.78171269828813,
+       "n": 313,
+       "clusters": 184,
+       "unweighted_pct": 38.33865814696485,
+       "se": 3.510546459566224,
+       "ci": [
+        32.901041637538334,
+        46.66238375903794
+       ],
+       "leavers_with_item": 70,
+       "leavers": 75
+      },
+      "leaver_reasons": {
+       "3": 31,
+       "2": 14,
+       "7": 14,
+       "8": 9,
+       "9": 3,
+       "10": 2,
+       "5": 1,
+       "4": 1
+      }
+     },
+     "n_base": 578
+    },
+    "women_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 29.208349235782332,
+       "n": 331,
+       "clusters": 212,
+       "unweighted_pct": 32.3262839879154,
+       "se": 3.950731489554731,
+       "ci": [
+        21.464915516255058,
+        36.95178295530961
+       ]
+      },
+      "status_counts": {
+       "observed": 331,
+       "left": 52,
+       "household lost": 19,
+       "died": 1,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 38.170574155470796,
+       "n": 383,
+       "clusters": 229,
+       "unweighted_pct": 41.514360313315926,
+       "se": 3.654085174994628,
+       "ci": [
+        31.00856721248133,
+        45.33258109846027
+       ]
+      },
+      "leavers_working": {
+       "pct": 25.510571425009665,
+       "n": 383,
+       "clusters": 229,
+       "unweighted_pct": 27.93733681462141,
+       "se": 3.5647218165251204,
+       "ci": [
+        18.52371666462043,
+        32.4974261853989
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 31.489625661862863,
+       "n": 377,
+       "clusters": 228,
+       "unweighted_pct": 34.217506631299734,
+       "se": 3.58982104488649,
+       "ci": [
+        24.45357641388534,
+        38.52567490984038
+       ],
+       "leavers_with_item": 46,
+       "leavers": 52
+      },
+      "leaver_reasons": {
+       "7": 22,
+       "3": 14,
+       "1": 10,
+       "8": 3,
+       "10": 2,
+       "2": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 39.73929281042919,
+       "n": 309,
+       "clusters": 200,
+       "unweighted_pct": 42.394822006472495,
+       "se": 4.189340005074963,
+       "ci": [
+        31.528186400482266,
+        47.95039922037612
+       ]
+      },
+      "status_counts": {
+       "observed": 309,
+       "left": 49,
+       "household lost": 16,
+       "died": 1,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.405320738700205,
+       "n": 358,
+       "clusters": 217,
+       "unweighted_pct": 50.27932960893855,
+       "se": 3.692799237517441,
+       "ci": [
+        40.16743423316601,
+        54.64320724423438
+       ]
+      },
+      "leavers_working": {
+       "pct": 34.683883693238926,
+       "n": 358,
+       "clusters": 217,
+       "unweighted_pct": 36.592178770949715,
+       "se": 3.8993938247612756,
+       "ci": [
+        27.041071796706827,
+        42.32669558977102
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 40.94173977706816,
+       "n": 352,
+       "clusters": 216,
+       "unweighted_pct": 43.18181818181818,
+       "se": 3.766843763804069,
+       "ci": [
+        33.558726000012186,
+        48.324753554124136
+       ],
+       "leavers_with_item": 43,
+       "leavers": 49
+      },
+      "leaver_reasons": {
+       "7": 22,
+       "3": 12,
+       "1": 9,
+       "8": 3,
+       "10": 2,
+       "2": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 32.02323721920878,
+       "n": 272,
+       "clusters": 185,
+       "unweighted_pct": 36.39705882352941,
+       "se": 4.4176889748527675,
+       "ci": [
+        23.364566828497356,
+        40.68190760992021
+       ]
+      },
+      "status_counts": {
+       "observed": 272,
+       "left": 36,
+       "household lost": 13,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 39.186987036408276,
+       "n": 308,
+       "clusters": 204,
+       "unweighted_pct": 43.83116883116883,
+       "se": 4.071951969798586,
+       "ci": [
+        31.205961175603047,
+        47.16801289721351
+       ]
+      },
+      "leavers_working": {
+       "pct": 28.648459568866365,
+       "n": 308,
+       "clusters": 204,
+       "unweighted_pct": 32.142857142857146,
+       "se": 4.088284144815675,
+       "ci": [
+        20.63542264502764,
+        36.66149649270508
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 33.67607917685066,
+       "n": 303,
+       "clusters": 202,
+       "unweighted_pct": 38.28382838283829,
+       "se": 4.016696285975377,
+       "ci": [
+        25.80335445633893,
+        41.548803897362404
+       ],
+       "leavers_with_item": 31,
+       "leavers": 36
+      },
+      "leaver_reasons": {
+       "7": 16,
+       "1": 8,
+       "3": 7,
+       "8": 3,
+       "10": 1,
+       "2": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 43.99306577361854,
+       "n": 243,
+       "clusters": 168,
+       "unweighted_pct": 48.148148148148145,
+       "se": 4.53869005473517,
+       "ci": [
+        35.09723326633761,
+        52.888898280899475
+       ]
+      },
+      "status_counts": {
+       "observed": 243,
+       "left": 29,
+       "household lost": 9,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 49.53262470069657,
+       "n": 272,
+       "clusters": 184,
+       "unweighted_pct": 53.67647058823529,
+       "se": 4.031231861478391,
+       "ci": [
+        41.631410252198926,
+        57.43383914919422
+       ]
+      },
+      "leavers_working": {
+       "pct": 39.64177992657093,
+       "n": 272,
+       "clusters": 184,
+       "unweighted_pct": 43.01470588235294,
+       "se": 4.4012754963917615,
+       "ci": [
+        31.01527995364308,
+        48.268279899498786
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 44.98185476704417,
+       "n": 268,
+       "clusters": 183,
+       "unweighted_pct": 49.25373134328358,
+       "se": 4.0639879040351525,
+       "ci": [
+        37.01643847513527,
+        52.94727105895306
+       ],
+       "leavers_with_item": 25,
+       "leavers": 29
+      },
+      "leaver_reasons": {
+       "7": 14,
+       "1": 7,
+       "3": 5,
+       "8": 2,
+       "2": 1
+      }
+     },
+     "n_base": 590
+    },
+    "both_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 22.598497004167115,
+       "n": 643,
+       "clusters": 287,
+       "unweighted_pct": 25.194401244167963,
+       "se": 2.382101445157668,
+       "ci": [
+        17.929578171658083,
+        27.267415836676147
+       ]
+      },
+      "status_counts": {
+       "observed": 643,
+       "left": 140,
+       "household lost": 39,
+       "died": 2,
+       "missing from roster": 2
+      },
+      "leavers_not_working": {
+       "pct": 36.41604598123728,
+       "n": 783,
+       "clusters": 297,
+       "unweighted_pct": 38.569604086845466,
+       "se": 2.538804881459976,
+       "ci": [
+        31.43998841357573,
+        41.39210354889883
+       ]
+      },
+      "leavers_working": {
+       "pct": 18.564262175677236,
+       "n": 783,
+       "clusters": 297,
+       "unweighted_pct": 20.689655172413794,
+       "se": 2.0165969660021106,
+       "ci": [
+        14.611732122313098,
+        22.51679222904137
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 24.250470206616683,
+       "n": 766,
+       "clusters": 297,
+       "unweighted_pct": 26.631853785900784,
+       "se": 2.0681394920984872,
+       "ci": [
+        20.196916802103644,
+        28.304023611129715
+       ],
+       "leavers_with_item": 123,
+       "leavers": 140
+      },
+      "leaver_reasons": {
+       "3": 47,
+       "7": 46,
+       "1": 12,
+       "10": 10,
+       "8": 8,
+       "2": 7,
+       "4": 4,
+       "12": 3,
+       "9": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 31.589399930327673,
+       "n": 595,
+       "clusters": 272,
+       "unweighted_pct": 34.95798319327731,
+       "se": 2.704163293207558,
+       "ci": [
+        26.289239875640856,
+        36.889559985014486
+       ]
+      },
+      "status_counts": {
+       "observed": 595,
+       "left": 129,
+       "household lost": 33,
+       "died": 2,
+       "missing from roster": 2
+      },
+      "leavers_not_working": {
+       "pct": 44.01229551295008,
+       "n": 724,
+       "clusters": 283,
+       "unweighted_pct": 46.54696132596685,
+       "se": 2.557403134328927,
+       "ci": [
+        38.99978536966538,
+        49.02480565623478
+       ]
+      },
+      "leavers_working": {
+       "pct": 25.852981649352348,
+       "n": 724,
+       "clusters": 283,
+       "unweighted_pct": 28.7292817679558,
+       "se": 2.3716607670819676,
+       "ci": [
+        21.20452654587169,
+        30.501436752833
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 31.888370982985048,
+       "n": 707,
+       "clusters": 283,
+       "unweighted_pct": 34.93635077793494,
+       "se": 2.3555754947544782,
+       "ci": [
+        27.27144301326627,
+        36.505298952703825
+       ],
+       "leavers_with_item": 112,
+       "leavers": 129
+      },
+      "leaver_reasons": {
+       "7": 44,
+       "3": 44,
+       "1": 11,
+       "10": 7,
+       "2": 7,
+       "8": 7,
+       "4": 3,
+       "12": 3,
+       "9": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 25.7062301083678,
+       "n": 557,
+       "clusters": 271,
+       "unweighted_pct": 27.827648114901255,
+       "se": 2.6256987214516747,
+       "ci": [
+        20.559860614322517,
+        30.852599602413083
+       ]
+      },
+      "status_counts": {
+       "observed": 557,
+       "left": 112,
+       "household lost": 32,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 38.0486649365768,
+       "n": 669,
+       "clusters": 283,
+       "unweighted_pct": 39.91031390134529,
+       "se": 2.661162635402263,
+       "ci": [
+        32.83278617118836,
+        43.26454370196524
+       ]
+      },
+      "leavers_working": {
+       "pct": 21.435650351084423,
+       "n": 669,
+       "clusters": 283,
+       "unweighted_pct": 23.168908819133037,
+       "se": 2.3056671368442867,
+       "ci": [
+        16.91654276286962,
+        25.95475793929922
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 26.446271253707724,
+       "n": 655,
+       "clusters": 282,
+       "unweighted_pct": 29.00763358778626,
+       "se": 2.2822828814127636,
+       "ci": [
+        21.97299680613871,
+        30.91954570127674
+       ],
+       "leavers_with_item": 98,
+       "leavers": 112
+      },
+      "leaver_reasons": {
+       "3": 37,
+       "7": 36,
+       "1": 10,
+       "10": 7,
+       "8": 7,
+       "2": 6,
+       "4": 4,
+       "12": 3
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 35.78139066432121,
+       "n": 491,
+       "clusters": 249,
+       "unweighted_pct": 39.103869653767816,
+       "se": 2.8060782835570683,
+       "ci": [
+        30.28147722854936,
+        41.28130410009307
+       ]
+      },
+      "status_counts": {
+       "observed": 491,
+       "left": 93,
+       "household lost": 21,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 46.45498010059891,
+       "n": 584,
+       "clusters": 262,
+       "unweighted_pct": 48.8013698630137,
+       "se": 2.515109971278719,
+       "ci": [
+        41.52536455689262,
+        51.3845956443052
+       ]
+      },
+      "leavers_working": {
+       "pct": 29.834269146729607,
+       "n": 584,
+       "clusters": 262,
+       "unweighted_pct": 32.87671232876712,
+       "se": 2.656175154118849,
+       "ci": [
+        24.628165844656664,
+        35.04037244880255
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 35.291206349260015,
+       "n": 572,
+       "clusters": 261,
+       "unweighted_pct": 38.98601398601399,
+       "se": 2.4930517446170697,
+       "ci": [
+        30.40482492981056,
+        40.17758776870948
+       ],
+       "leavers_with_item": 81,
+       "leavers": 93
+      },
+      "leaver_reasons": {
+       "3": 33,
+       "7": 32,
+       "1": 8,
+       "2": 6,
+       "8": 5,
+       "10": 3,
+       "12": 3,
+       "4": 1
+      }
+     },
+     "n_base": 1123
+    }
+   },
+   "rural": {
+    "A_men_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 15.200158423534244,
+       "n": 274,
+       "clusters": 169,
+       "unweighted_pct": 16.78832116788321,
+       "se": 2.8860264941608302,
+       "ci": [
+        9.543546494979015,
+        20.85677035208947
+       ]
+      },
+      "status_counts": {
+       "observed": 274,
+       "left": 81,
+       "household lost": 18,
+       "missing from roster": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 34.97111783635677,
+       "n": 355,
+       "clusters": 192,
+       "unweighted_pct": 35.774647887323944,
+       "se": 3.614870875784816,
+       "ci": [
+        27.885970919818533,
+        42.056264752895004
+       ]
+      },
+      "leavers_working": {
+       "pct": 11.656263651169825,
+       "n": 355,
+       "clusters": 192,
+       "unweighted_pct": 12.957746478873238,
+       "se": 2.316341324130954,
+       "ci": [
+        7.116234655873155,
+        16.196292646466496
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 17.184598638712696,
+       "n": 346,
+       "clusters": 190,
+       "unweighted_pct": 18.786127167630056,
+       "se": 2.5546401037028916,
+       "ci": [
+        12.17750403545503,
+        22.191693241970363
+       ],
+       "leavers_with_item": 72,
+       "leavers": 81
+      },
+      "leaver_reasons": {
+       "3": 30,
+       "7": 22,
+       "2": 6,
+       "10": 6,
+       "8": 5,
+       "4": 4,
+       "12": 3,
+       "1": 2,
+       "9": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 22.079969336082645,
+       "n": 251,
+       "clusters": 158,
+       "unweighted_pct": 25.099601593625497,
+       "se": 3.4168048776147124,
+       "ci": [
+        15.383031775957805,
+        28.776906896207482
+       ]
+      },
+      "status_counts": {
+       "observed": 251,
+       "left": 73,
+       "household lost": 15,
+       "missing from roster": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 40.61526041837061,
+       "n": 324,
+       "clusters": 181,
+       "unweighted_pct": 41.9753086419753,
+       "se": 3.6747169610349797,
+       "ci": [
+        33.41281517474205,
+        47.81770566199916
+       ]
+      },
+      "leavers_working": {
+       "pct": 16.827678554813726,
+       "n": 324,
+       "clusters": 181,
+       "unweighted_pct": 19.444444444444446,
+       "se": 2.811915634175744,
+       "ci": [
+        11.316323911829269,
+        22.339033197798187
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 22.72783953189055,
+       "n": 315,
+       "clusters": 179,
+       "unweighted_pct": 25.396825396825395,
+       "se": 2.987826125684405,
+       "ci": [
+        16.871700325549114,
+        28.58397873823198
+       ],
+       "leavers_with_item": 64,
+       "leavers": 73
+      },
+      "leaver_reasons": {
+       "3": 29,
+       "7": 20,
+       "2": 6,
+       "8": 4,
+       "4": 3,
+       "10": 3,
+       "12": 3,
+       "1": 2,
+       "9": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 19.28287938642571,
+       "n": 259,
+       "clusters": 166,
+       "unweighted_pct": 18.53281853281853,
+       "se": 3.5422728930341063,
+       "ci": [
+        12.34002451607886,
+        26.225734256772558
+       ]
+      },
+      "status_counts": {
+       "observed": 259,
+       "left": 72,
+       "household lost": 17,
+       "missing from roster": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 37.193049020200334,
+       "n": 331,
+       "clusters": 188,
+       "unweighted_pct": 36.25377643504532,
+       "se": 3.7879701053415378,
+       "ci": [
+        29.768627613730914,
+        44.61747042666975
+       ]
+      },
+      "leavers_working": {
+       "pct": 15.004237653256391,
+       "n": 331,
+       "clusters": 188,
+       "unweighted_pct": 14.501510574018129,
+       "se": 2.9229416065839495,
+       "ci": [
+        9.275272104351851,
+        20.733203202160933
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 20.022728316884418,
+       "n": 323,
+       "clusters": 186,
+       "unweighted_pct": 20.123839009287924,
+       "se": 3.0720988510166127,
+       "ci": [
+        14.001414568891857,
+        26.044042064876983
+       ],
+       "leavers_with_item": 64,
+       "leavers": 72
+      },
+      "leaver_reasons": {
+       "3": 27,
+       "7": 19,
+       "10": 6,
+       "2": 5,
+       "4": 4,
+       "8": 4,
+       "12": 3,
+       "1": 2
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 26.716985314974195,
+       "n": 227,
+       "clusters": 152,
+       "unweighted_pct": 27.75330396475771,
+       "se": 3.6792975832655284,
+       "ci": [
+        19.50556205177376,
+        33.928408578174626
+       ]
+      },
+      "status_counts": {
+       "observed": 227,
+       "left": 60,
+       "household lost": 12,
+       "missing from roster": 1,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 43.34087891510229,
+       "n": 287,
+       "clusters": 175,
+       "unweighted_pct": 42.857142857142854,
+       "se": 3.672554391969828,
+       "ci": [
+        36.142672306841426,
+        50.53908552336315
+       ]
+      },
+      "leavers_working": {
+       "pct": 20.656367815799882,
+       "n": 287,
+       "clusters": 175,
+       "unweighted_pct": 21.951219512195124,
+       "se": 3.1897156976156653,
+       "ci": [
+        14.404525048473177,
+        26.908210583126586
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 26.18213289528814,
+       "n": 280,
+       "clusters": 173,
+       "unweighted_pct": 27.857142857142858,
+       "se": 3.285515080864391,
+       "ci": [
+        19.742523336793933,
+        32.621742453782346
+       ],
+       "leavers_with_item": 53,
+       "leavers": 60
+      },
+      "leaver_reasons": {
+       "3": 25,
+       "7": 17,
+       "2": 5,
+       "10": 3,
+       "8": 3,
+       "12": 3,
+       "1": 1,
+       "4": 1
+      }
+     },
+     "n_base": 468
+    },
+    "men_18_20": {
+     "wb": {
+      "observed": {
+       "pct": 28.177699706089737,
+       "n": 269,
+       "clusters": 161,
+       "unweighted_pct": 28.25278810408922,
+       "se": 3.7285615928973574,
+       "ci": [
+        20.869718984010916,
+        35.48568042816856
+       ]
+      },
+      "status_counts": {
+       "observed": 269,
+       "left": 84,
+       "household lost": 4,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 45.58177347628493,
+       "n": 353,
+       "clusters": 192,
+       "unweighted_pct": 45.3257790368272,
+       "se": 3.8141728134298996,
+       "ci": [
+        38.10599476196232,
+        53.05755219060754
+       ]
+      },
+      "leavers_working": {
+       "pct": 21.349642649265366,
+       "n": 353,
+       "clusters": 192,
+       "unweighted_pct": 21.529745042492916,
+       "se": 3.1002699113265506,
+       "ci": [
+        15.273113623065326,
+        27.426171675465405
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 32.81796356236154,
+       "n": 346,
+       "clusters": 191,
+       "unweighted_pct": 31.502890173410403,
+       "se": 3.316126095151247,
+       "ci": [
+        26.318356415865097,
+        39.317570708857986
+       ],
+       "leavers_with_item": 77,
+       "leavers": 84
+      },
+      "leaver_reasons": {
+       "3": 31,
+       "7": 18,
+       "2": 15,
+       "8": 11,
+       "9": 3,
+       "10": 2,
+       "4": 2,
+       "5": 1,
+       "12": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 34.3095007393521,
+       "n": 251,
+       "clusters": 155,
+       "unweighted_pct": 33.46613545816733,
+       "se": 3.7535724842638203,
+       "ci": [
+        26.952498670195013,
+        41.666502808509186
+       ]
+      },
+      "status_counts": {
+       "observed": 251,
+       "left": 78,
+       "household lost": 4,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 50.932384815466705,
+       "n": 329,
+       "clusters": 182,
+       "unweighted_pct": 49.24012158054711,
+       "se": 3.707065355156759,
+       "ci": [
+        43.666536719359456,
+        58.19823291157395
+       ]
+      },
+      "leavers_working": {
+       "pct": 25.62753211499013,
+       "n": 329,
+       "clusters": 182,
+       "unweighted_pct": 25.53191489361702,
+       "se": 3.241682945004408,
+       "ci": [
+        19.273833542781492,
+        31.98123068719877
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 37.150849039630124,
+       "n": 323,
+       "clusters": 181,
+       "unweighted_pct": 35.294117647058826,
+       "se": 3.339465243571714,
+       "ci": [
+        30.605497162229568,
+        43.69620091703068
+       ],
+       "leavers_with_item": 72,
+       "leavers": 78
+      },
+      "leaver_reasons": {
+       "3": 29,
+       "2": 15,
+       "7": 15,
+       "8": 10,
+       "9": 3,
+       "10": 2,
+       "4": 2,
+       "5": 1,
+       "12": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 30.935645932768864,
+       "n": 251,
+       "clusters": 154,
+       "unweighted_pct": 30.278884462151396,
+       "se": 4.085401728938717,
+       "ci": [
+        22.92825854404898,
+        38.94303332148875
+       ]
+      },
+      "status_counts": {
+       "observed": 251,
+       "left": 80,
+       "household lost": 4,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.1652256767701,
+       "n": 331,
+       "clusters": 184,
+       "unweighted_pct": 47.129909365558916,
+       "se": 3.7110860821258522,
+       "ci": [
+        39.89149695580343,
+        54.43895439773677
+       ]
+      },
+      "leavers_working": {
+       "pct": 23.666012568655823,
+       "n": 331,
+       "clusters": 184,
+       "unweighted_pct": 22.9607250755287,
+       "se": 3.3949370568250856,
+       "ci": [
+        17.011935937278654,
+        30.32008920003299
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 34.59453727202499,
+       "n": 324,
+       "clusters": 183,
+       "unweighted_pct": 33.0246913580247,
+       "se": 3.3675037092714897,
+       "ci": [
+        27.994230001852877,
+        41.19484454219711
+       ],
+       "leavers_with_item": 73,
+       "leavers": 80
+      },
+      "leaver_reasons": {
+       "3": 30,
+       "7": 18,
+       "2": 14,
+       "8": 10,
+       "9": 3,
+       "10": 2,
+       "5": 1,
+       "4": 1,
+       "12": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 37.71753271204822,
+       "n": 226,
+       "clusters": 146,
+       "unweighted_pct": 36.283185840707965,
+       "se": 4.3156592772582005,
+       "ci": [
+        29.258840528622144,
+        46.17622489547429
+       ]
+      },
+      "status_counts": {
+       "observed": 226,
+       "left": 72,
+       "household lost": 4,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 52.89330356959794,
+       "n": 298,
+       "clusters": 171,
+       "unweighted_pct": 51.67785234899329,
+       "se": 3.6501575927547556,
+       "ci": [
+        45.738994687798616,
+        60.04761245139726
+       ]
+      },
+      "leavers_working": {
+       "pct": 28.527263625503757,
+       "n": 298,
+       "clusters": 171,
+       "unweighted_pct": 27.516778523489933,
+       "se": 3.740662990861009,
+       "ci": [
+        21.19556416341618,
+        35.858963087591334
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 39.51180100919617,
+       "n": 293,
+       "clusters": 170,
+       "unweighted_pct": 37.54266211604095,
+       "se": 3.5867910790185316,
+       "ci": [
+        32.48169049431985,
+        46.54191152407249
+       ],
+       "leavers_with_item": 67,
+       "leavers": 72
+      },
+      "leaver_reasons": {
+       "3": 28,
+       "2": 14,
+       "7": 14,
+       "8": 9,
+       "9": 3,
+       "10": 2,
+       "5": 1,
+       "4": 1
+      }
+     },
+     "n_base": 504
+    },
+    "women_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 29.44595223987025,
+       "n": 286,
+       "clusters": 182,
+       "unweighted_pct": 33.56643356643357,
+       "se": 4.190990471634328,
+       "ci": [
+        21.231610915466963,
+        37.66029356427353
+       ]
+      },
+      "status_counts": {
+       "observed": 286,
+       "left": 40,
+       "household lost": 12,
+       "died": 1,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 38.001750886355126,
+       "n": 326,
+       "clusters": 198,
+       "unweighted_pct": 41.717791411042946,
+       "se": 3.8850856996337195,
+       "ci": [
+        30.386982915073034,
+        45.61651885763721
+       ]
+      },
+      "leavers_working": {
+       "pct": 25.87516294688927,
+       "n": 326,
+       "clusters": 198,
+       "unweighted_pct": 29.447852760736197,
+       "se": 3.806140551590212,
+       "ci": [
+        18.41512746577245,
+        33.33519842800609
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 31.869911566674634,
+       "n": 323,
+       "clusters": 197,
+       "unweighted_pct": 35.91331269349845,
+       "se": 3.8084113834022353,
+       "ci": [
+        24.405425255206254,
+        39.334397878143015
+       ],
+       "leavers_with_item": 37,
+       "leavers": 40
+      },
+      "leaver_reasons": {
+       "7": 17,
+       "3": 10,
+       "1": 9,
+       "8": 2,
+       "10": 1,
+       "2": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 39.73814208386731,
+       "n": 267,
+       "clusters": 173,
+       "unweighted_pct": 43.07116104868914,
+       "se": 4.442139100932532,
+       "ci": [
+        31.031549446039552,
+        48.44473472169507
+       ]
+      },
+      "status_counts": {
+       "observed": 267,
+       "left": 38,
+       "household lost": 11,
+       "died": 1,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.176088078927314,
+       "n": 305,
+       "clusters": 189,
+       "unweighted_pct": 50.1639344262295,
+       "se": 3.9294542243845614,
+       "ci": [
+        39.47435779913357,
+        54.87781835872105
+       ]
+      },
+      "leavers_working": {
+       "pct": 34.83337868982832,
+       "n": 305,
+       "clusters": 189,
+       "unweighted_pct": 37.704918032786885,
+       "se": 4.153412999139277,
+       "ci": [
+        26.692689211515336,
+        42.97406816814131
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 41.28992061523145,
+       "n": 302,
+       "clusters": 188,
+       "unweighted_pct": 44.70198675496689,
+       "se": 3.989900260088877,
+       "ci": [
+        33.46971610545725,
+        49.11012512500565
+       ],
+       "leavers_with_item": 35,
+       "leavers": 38
+      },
+      "leaver_reasons": {
+       "7": 17,
+       "3": 9,
+       "1": 8,
+       "8": 2,
+       "10": 1,
+       "2": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 32.202588087904644,
+       "n": 244,
+       "clusters": 165,
+       "unweighted_pct": 36.47540983606557,
+       "se": 4.605702405478461,
+       "ci": [
+        23.17541137316686,
+        41.22976480264243
+       ]
+      },
+      "status_counts": {
+       "observed": 244,
+       "left": 31,
+       "household lost": 8,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 39.03291191907727,
+       "n": 275,
+       "clusters": 182,
+       "unweighted_pct": 43.63636363636363,
+       "se": 4.24991604222579,
+       "ci": [
+        30.703076476314727,
+        47.362747361839816
+       ]
+      },
+      "leavers_working": {
+       "pct": 28.95830340742984,
+       "n": 275,
+       "clusters": 182,
+       "unweighted_pct": 32.36363636363636,
+       "se": 4.284880747671719,
+       "ci": [
+        20.559937141993274,
+        37.35666967286641
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 33.85455384228449,
+       "n": 272,
+       "clusters": 181,
+       "unweighted_pct": 38.60294117647059,
+       "se": 4.185722150674737,
+       "ci": [
+        25.650538426962004,
+        42.058569257606976
+       ],
+       "leavers_with_item": 28,
+       "leavers": 31
+      },
+      "leaver_reasons": {
+       "7": 14,
+       "1": 8,
+       "3": 5,
+       "8": 2,
+       "10": 1,
+       "2": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 43.71151099841634,
+       "n": 222,
+       "clusters": 153,
+       "unweighted_pct": 47.2972972972973,
+       "se": 4.706987670337201,
+       "ci": [
+        34.48581516455542,
+        52.93720683227725
+       ]
+      },
+      "status_counts": {
+       "observed": 222,
+       "left": 27,
+       "household lost": 6,
+       "died": 1
+      },
+      "leavers_not_working": {
+       "pct": 49.28666893846018,
+       "n": 249,
+       "clusters": 168,
+       "unweighted_pct": 53.01204819277109,
+       "se": 4.175515377053815,
+       "ci": [
+        41.10265879943471,
+        57.47067907748566
+       ]
+      },
+      "leavers_working": {
+       "pct": 39.38205426691164,
+       "n": 249,
+       "clusters": 168,
+       "unweighted_pct": 42.168674698795186,
+       "se": 4.563210139169738,
+       "ci": [
+        30.438162394138953,
+        48.32594613968432
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 44.80436513086249,
+       "n": 246,
+       "clusters": 167,
+       "unweighted_pct": 48.78048780487805,
+       "se": 4.203629777823895,
+       "ci": [
+        36.565250766327665,
+        53.04347949539733
+       ],
+       "leavers_with_item": 24,
+       "leavers": 27
+      },
+      "leaver_reasons": {
+       "7": 13,
+       "1": 7,
+       "3": 4,
+       "8": 2,
+       "2": 1
+      }
+     },
+     "n_base": 500
+    },
+    "both_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 22.451236123258113,
+       "n": 560,
+       "clusters": 250,
+       "unweighted_pct": 25.357142857142854,
+       "se": 2.505175251610693,
+       "ci": [
+        17.54109263010115,
+        27.36137961641507
+       ]
+      },
+      "status_counts": {
+       "observed": 560,
+       "left": 121,
+       "household lost": 30,
+       "died": 2,
+       "missing from roster": 2
+      },
+      "leavers_not_working": {
+       "pct": 36.410584861007486,
+       "n": 681,
+       "clusters": 259,
+       "unweighted_pct": 38.61967694566813,
+       "se": 2.669400556813245,
+       "ci": [
+        31.178559769653525,
+        41.64260995236144
+       ]
+      },
+      "leavers_working": {
+       "pct": 18.409848240709138,
+       "n": 681,
+       "clusters": 259,
+       "unweighted_pct": 20.851688693098385,
+       "se": 2.1194928938685353,
+       "ci": [
+        14.255642168726812,
+        22.564054312691468
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 24.203243596897153,
+       "n": 669,
+       "clusters": 259,
+       "unweighted_pct": 27.05530642750374,
+       "se": 2.1591972553118106,
+       "ci": [
+        19.971216976486,
+        28.4352702173083
+       ],
+       "leavers_with_item": 109,
+       "leavers": 121
+      },
+      "leaver_reasons": {
+       "3": 40,
+       "7": 39,
+       "1": 11,
+       "10": 7,
+       "2": 7,
+       "8": 7,
+       "4": 4,
+       "12": 3,
+       "9": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 31.069802197390732,
+       "n": 518,
+       "clusters": 238,
+       "unweighted_pct": 34.36293436293436,
+       "se": 2.83557683290094,
+       "ci": [
+        25.51207160490489,
+        36.627532789876575
+       ]
+      },
+      "status_counts": {
+       "observed": 518,
+       "left": 111,
+       "household lost": 26,
+       "died": 2,
+       "missing from roster": 2
+      },
+      "leavers_not_working": {
+       "pct": 43.726074999061616,
+       "n": 629,
+       "clusters": 248,
+       "unweighted_pct": 45.94594594594595,
+       "se": 2.685922990700373,
+       "ci": [
+        38.461665937288885,
+        48.99048406083434
+       ]
+      },
+      "leavers_working": {
+       "pct": 25.36507618412452,
+       "n": 629,
+       "clusters": 248,
+       "unweighted_pct": 28.298887122416534,
+       "se": 2.4812511281863245,
+       "ci": [
+        20.501823972879325,
+        30.228328395369715
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 31.586967925990788,
+       "n": 617,
+       "clusters": 248,
+       "unweighted_pct": 34.84602917341977,
+       "se": 2.4588849830052415,
+       "ci": [
+        26.767553359300518,
+        36.40638249268106
+       ],
+       "leavers_with_item": 99,
+       "leavers": 111
+      },
+      "leaver_reasons": {
+       "3": 38,
+       "7": 37,
+       "1": 10,
+       "2": 7,
+       "8": 6,
+       "10": 4,
+       "4": 3,
+       "12": 3,
+       "9": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 25.570807557526535,
+       "n": 503,
+       "clusters": 241,
+       "unweighted_pct": 27.236580516898606,
+       "se": 2.7239534941811785,
+       "ci": [
+        20.231858708931426,
+        30.909756406121648
+       ]
+      },
+      "status_counts": {
+       "observed": 503,
+       "left": 103,
+       "household lost": 25,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 38.02223241628013,
+       "n": 606,
+       "clusters": 251,
+       "unweighted_pct": 39.603960396039604,
+       "se": 2.7557310721829706,
+       "ci": [
+        32.62099951480151,
+        43.423465317758755
+       ]
+      },
+      "leavers_working": {
+       "pct": 21.293010386392684,
+       "n": 606,
+       "clusters": 251,
+       "unweighted_pct": 22.607260726072607,
+       "se": 2.391105786003515,
+       "ci": [
+        16.606443045825795,
+        25.979577726959572
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 26.29514983658553,
+       "n": 595,
+       "clusters": 251,
+       "unweighted_pct": 28.57142857142857,
+       "se": 2.351118951465736,
+       "ci": [
+        21.686956691712687,
+        30.90334298145837
+       ],
+       "leavers_with_item": 92,
+       "leavers": 103
+      },
+      "leaver_reasons": {
+       "7": 33,
+       "3": 32,
+       "1": 10,
+       "10": 7,
+       "8": 6,
+       "2": 6,
+       "4": 4,
+       "12": 3
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 35.10338359095437,
+       "n": 449,
+       "clusters": 225,
+       "unweighted_pct": 37.41648106904232,
+       "se": 2.885741576299067,
+       "ci": [
+        29.447330101408202,
+        40.75943708050055
+       ]
+      },
+      "status_counts": {
+       "observed": 449,
+       "left": 87,
+       "household lost": 18,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 46.04830432928203,
+       "n": 536,
+       "clusters": 236,
+       "unweighted_pct": 47.57462686567165,
+       "se": 2.5858470002971257,
+       "ci": [
+        40.98004420869966,
+        51.1165644498644
+       ]
+      },
+      "leavers_working": {
+       "pct": 29.183140405570757,
+       "n": 536,
+       "clusters": 236,
+       "unweighted_pct": 31.343283582089555,
+       "se": 2.720750898095406,
+       "ci": [
+        23.85046864530376,
+        34.51581216583775
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 34.704061604374346,
+       "n": 526,
+       "clusters": 236,
+       "unweighted_pct": 37.6425855513308,
+       "se": 2.547635032051443,
+       "ci": [
+        29.710696941553515,
+        39.69742626719517
+       ],
+       "leavers_with_item": 77,
+       "leavers": 87
+      },
+      "leaver_reasons": {
+       "7": 30,
+       "3": 29,
+       "1": 8,
+       "2": 6,
+       "8": 5,
+       "10": 3,
+       "12": 3,
+       "4": 1
+      }
+     },
+     "n_base": 968
+    }
+   }
+  },
+  "S23": {
+   "covered": {
+    "A_men_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 20.25963986177016,
+       "n": 329,
+       "clusters": 215,
+       "unweighted_pct": 21.27659574468085,
+       "se": 3.517325593164814,
+       "ci": [
+        13.365681699167126,
+        27.1535980243732
+       ]
+      },
+      "status_counts": {
+       "observed": 329,
+       "left": 98,
+       "household lost": 39,
+       "member, no labour module": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 40.35181732850832,
+       "n": 427,
+       "clusters": 249,
+       "unweighted_pct": 39.34426229508197,
+       "se": 3.361573036336369,
+       "ci": [
+        33.76313417728904,
+        46.9405004797276
+       ]
+      },
+      "leavers_working": {
+       "pct": 15.154818679507503,
+       "n": 427,
+       "clusters": 249,
+       "unweighted_pct": 16.39344262295082,
+       "se": 2.741992989482693,
+       "ci": [
+        9.780512420121426,
+        20.52912493889358
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 19.019380484679658,
+       "n": 416,
+       "clusters": 245,
+       "unweighted_pct": 21.875,
+       "se": 2.7817615699254277,
+       "ci": [
+        13.567127807625823,
+        24.471633161733497
+       ],
+       "leavers_with_item": 87,
+       "leavers": 98
+      },
+      "leaver_reasons": {
+       "3": 38,
+       "7": 28,
+       "10": 16,
+       "2": 5,
+       "8": 5,
+       "1": 4,
+       "12": 1,
+       "6": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 29.57126414544304,
+       "n": 291,
+       "clusters": 196,
+       "unweighted_pct": 33.67697594501718,
+       "se": 4.215866623619896,
+       "ci": [
+        21.30816556314804,
+        37.83436272773804
+       ]
+      },
+      "status_counts": {
+       "observed": 291,
+       "left": 89,
+       "household lost": 32,
+       "member, no labour module": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.74462837829678,
+       "n": 380,
+       "clusters": 232,
+       "unweighted_pct": 49.21052631578947,
+       "se": 3.655280979354192,
+       "ci": [
+        40.58027765876256,
+        54.908979097831
+       ]
+      },
+      "leavers_working": {
+       "pct": 21.940723179169357,
+       "n": 380,
+       "clusters": 232,
+       "unweighted_pct": 25.789473684210527,
+       "se": 3.3281859685874533,
+       "ci": [
+        15.417478680737945,
+        28.463967677600767
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 25.680640083941558,
+       "n": 370,
+       "clusters": 227,
+       "unweighted_pct": 31.351351351351354,
+       "se": 3.3456343455239725,
+       "ci": [
+        19.123196766714575,
+        32.238083401168545
+       ],
+       "leavers_with_item": 79,
+       "leavers": 89
+      },
+      "leaver_reasons": {
+       "3": 36,
+       "7": 24,
+       "10": 16,
+       "2": 5,
+       "1": 4,
+       "8": 2,
+       "12": 1,
+       "6": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 25.40791881212469,
+       "n": 306,
+       "clusters": 206,
+       "unweighted_pct": 25.163398692810457,
+       "se": 3.7470901473988287,
+       "ci": [
+        18.063622123222988,
+        32.75221550102639
+       ]
+      },
+      "status_counts": {
+       "observed": 306,
+       "left": 82,
+       "household lost": 35,
+       "member, no labour module": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 42.61451056821212,
+       "n": 388,
+       "clusters": 238,
+       "unweighted_pct": 40.97938144329897,
+       "se": 3.479247062490621,
+       "ci": [
+        35.795186325730505,
+        49.43383481069374
+       ]
+      },
+      "leavers_working": {
+       "pct": 19.546925534957545,
+       "n": 388,
+       "clusters": 238,
+       "unweighted_pct": 19.84536082474227,
+       "se": 3.0222973134593016,
+       "ci": [
+        13.623222800577311,
+        25.470628269337777
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 23.586145077094585,
+       "n": 380,
+       "clusters": 234,
+       "unweighted_pct": 25.263157894736842,
+       "se": 3.1968066492696465,
+       "ci": [
+        17.32040404452608,
+        29.851886109663088
+       ],
+       "leavers_with_item": 74,
+       "leavers": 82
+      },
+      "leaver_reasons": {
+       "3": 30,
+       "7": 26,
+       "10": 12,
+       "2": 5,
+       "8": 4,
+       "1": 3,
+       "12": 1,
+       "6": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 35.027003490682006,
+       "n": 263,
+       "clusters": 184,
+       "unweighted_pct": 38.40304182509506,
+       "se": 4.35437786229737,
+       "ci": [
+        26.492422880579163,
+        43.56158410078485
+       ]
+      },
+      "status_counts": {
+       "observed": 263,
+       "left": 69,
+       "household lost": 28,
+       "member, no labour module": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 49.63218982592002,
+       "n": 332,
+       "clusters": 216,
+       "unweighted_pct": 51.204819277108435,
+       "se": 3.827233230973596,
+       "ci": [
+        42.13081269321178,
+        57.13356695862828
+       ]
+      },
+      "leavers_working": {
+       "pct": 27.1533338089539,
+       "n": 332,
+       "clusters": 216,
+       "unweighted_pct": 30.42168674698795,
+       "se": 3.607868047729202,
+       "ci": [
+        20.081912435404664,
+        34.22475518250314
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 31.19414579197078,
+       "n": 325,
+       "clusters": 212,
+       "unweighted_pct": 36.0,
+       "se": 3.56463504624754,
+       "ci": [
+        24.2074611013256,
+        38.18083048261596
+       ],
+       "leavers_with_item": 62,
+       "leavers": 69
+      },
+      "leaver_reasons": {
+       "3": 25,
+       "7": 22,
+       "10": 11,
+       "2": 5,
+       "1": 3,
+       "12": 1,
+       "6": 1,
+       "8": 1
+      }
+     },
+     "n_base": 696
+    },
+    "men_18_20": {
+     "wb": {
+      "observed": {
+       "pct": 34.92719770687316,
+       "n": 265,
+       "clusters": 187,
+       "unweighted_pct": 35.094339622641506,
+       "se": 3.822175958854483,
+       "ci": [
+        27.435732827518372,
+        42.418662586227946
+       ]
+      },
+      "status_counts": {
+       "observed": 265,
+       "left": 112,
+       "household lost": 13,
+       "missing from roster": 5,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 54.962395365414075,
+       "n": 377,
+       "clusters": 239,
+       "unweighted_pct": 54.37665782493368,
+       "se": 3.619177991816005,
+       "ci": [
+        47.8688065014547,
+        62.055984229373436
+       ]
+      },
+      "leavers_working": {
+       "pct": 24.173499002398394,
+       "n": 377,
+       "clusters": 239,
+       "unweighted_pct": 24.6684350132626,
+       "se": 2.8396380185198784,
+       "ci": [
+        18.60780848609943,
+        29.739189518697355
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 35.2340494765521,
+       "n": 359,
+       "clusters": 233,
+       "unweighted_pct": 36.49025069637883,
+       "se": 3.5412680203839857,
+       "ci": [
+        28.29316415659949,
+        42.174934796504715
+       ],
+       "leavers_with_item": 94,
+       "leavers": 112
+      },
+      "leaver_reasons": {
+       "3": 36,
+       "7": 24,
+       "2": 19,
+       "10": 12,
+       "8": 10,
+       "12": 6,
+       "4": 2,
+       "9": 1,
+       "1": 1,
+       "6": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 39.31837689122183,
+       "n": 241,
+       "clusters": 171,
+       "unweighted_pct": 41.49377593360996,
+       "se": 4.15554958956554,
+       "ci": [
+        31.173499695673378,
+        47.46325408677029
+       ]
+      },
+      "status_counts": {
+       "observed": 241,
+       "left": 106,
+       "household lost": 12,
+       "missing from roster": 5,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 58.315746273771005,
+       "n": 347,
+       "clusters": 222,
+       "unweighted_pct": 59.36599423631124,
+       "se": 3.782490934521855,
+       "ci": [
+        50.90206404210817,
+        65.72942850543384
+       ]
+      },
+      "leavers_working": {
+       "pct": 27.009119309468492,
+       "n": 347,
+       "clusters": 222,
+       "unweighted_pct": 28.818443804034583,
+       "se": 3.0754784037821956,
+       "ci": [
+        20.98118163805539,
+        33.037056980881594
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 38.62174799962578,
+       "n": 329,
+       "clusters": 216,
+       "unweighted_pct": 41.03343465045592,
+       "se": 3.805669350113278,
+       "ci": [
+        31.16263607340376,
+        46.080859925847804
+       ],
+       "leavers_with_item": 88,
+       "leavers": 106
+      },
+      "leaver_reasons": {
+       "3": 33,
+       "7": 24,
+       "2": 17,
+       "10": 11,
+       "8": 10,
+       "12": 6,
+       "4": 2,
+       "9": 1,
+       "1": 1,
+       "6": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 35.567663976159196,
+       "n": 249,
+       "clusters": 178,
+       "unweighted_pct": 35.7429718875502,
+       "se": 4.018354289425937,
+       "ci": [
+        27.69168956888436,
+        43.443638383434035
+       ]
+      },
+      "status_counts": {
+       "observed": 249,
+       "left": 104,
+       "household lost": 11,
+       "missing from roster": 4,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 55.63955686106981,
+       "n": 353,
+       "clusters": 227,
+       "unweighted_pct": 54.6742209631728,
+       "se": 3.7616361262989075,
+       "ci": [
+        48.26675005352396,
+        63.01236366861568
+       ]
+      },
+      "leavers_working": {
+       "pct": 24.48766307052999,
+       "n": 353,
+       "clusters": 227,
+       "unweighted_pct": 25.21246458923513,
+       "se": 2.9782956591461835,
+       "ci": [
+        18.65020357860347,
+        30.325122562456507
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 35.88323496053572,
+       "n": 337,
+       "clusters": 222,
+       "unweighted_pct": 36.795252225519285,
+       "se": 3.701560936715658,
+       "ci": [
+        28.628175524573024,
+        43.1382943964984
+       ],
+       "leavers_with_item": 88,
+       "leavers": 104
+      },
+      "leaver_reasons": {
+       "3": 33,
+       "7": 23,
+       "2": 19,
+       "8": 10,
+       "10": 9,
+       "12": 5,
+       "4": 2,
+       "9": 1,
+       "1": 1,
+       "6": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 38.67561196029933,
+       "n": 219,
+       "clusters": 159,
+       "unweighted_pct": 42.465753424657535,
+       "se": 4.339656851887929,
+       "ci": [
+        30.16988453059899,
+        47.181339389999664
+       ]
+      },
+      "status_counts": {
+       "observed": 219,
+       "left": 96,
+       "household lost": 10,
+       "missing from roster": 4,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 58.05268052424005,
+       "n": 315,
+       "clusters": 207,
+       "unweighted_pct": 60.0,
+       "se": 3.9748646028052925,
+       "ci": [
+        50.26194590274168,
+        65.84341514573843
+       ]
+      },
+      "leavers_working": {
+       "pct": 26.455025523759257,
+       "n": 315,
+       "clusters": 207,
+       "unweighted_pct": 29.523809523809526,
+       "se": 3.1394936177504205,
+       "ci": [
+        20.30161803296843,
+        32.60843301455008
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 38.72176742216919,
+       "n": 299,
+       "clusters": 202,
+       "unweighted_pct": 41.47157190635451,
+       "se": 3.958468978584345,
+       "ci": [
+        30.96316822414387,
+        46.48036662019451
+       ],
+       "leavers_with_item": 80,
+       "leavers": 96
+      },
+      "leaver_reasons": {
+       "3": 29,
+       "7": 22,
+       "2": 17,
+       "8": 10,
+       "10": 8,
+       "12": 5,
+       "4": 2,
+       "9": 1,
+       "1": 1,
+       "6": 1
+      }
+     },
+     "n_base": 726
+    },
+    "women_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 41.44959143694379,
+       "n": 384,
+       "clusters": 241,
+       "unweighted_pct": 37.76041666666667,
+       "se": 3.8420929698553334,
+       "ci": [
+        33.91908921602734,
+        48.98009365786024
+       ]
+      },
+      "status_counts": {
+       "observed": 384,
+       "left": 72,
+       "household lost": 31,
+       "died": 3,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 48.54176037235137,
+       "n": 456,
+       "clusters": 263,
+       "unweighted_pct": 47.58771929824561,
+       "se": 3.4887165540180876,
+       "ci": [
+        41.70387592647592,
+        55.37964481822682
+       ]
+      },
+      "leavers_working": {
+       "pct": 36.42883219735899,
+       "n": 456,
+       "clusters": 263,
+       "unweighted_pct": 31.798245614035086,
+       "se": 3.4843907106001284,
+       "ci": [
+        29.599426404582747,
+        43.25823799013524
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 44.6060558711212,
+       "n": 450,
+       "clusters": 263,
+       "unweighted_pct": 41.11111111111111,
+       "se": 3.582620322985991,
+       "ci": [
+        37.58412003806866,
+        51.627991704173745
+       ],
+       "leavers_with_item": 66,
+       "leavers": 72
+      },
+      "leaver_reasons": {
+       "7": 34,
+       "3": 13,
+       "8": 8,
+       "1": 5,
+       "2": 5,
+       "10": 3,
+       "9": 3,
+       "5": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 46.63480791580912,
+       "n": 340,
+       "clusters": 219,
+       "unweighted_pct": 44.11764705882353,
+       "se": 4.1681103920455636,
+       "ci": [
+        38.465311547399814,
+        54.80430428421842
+       ]
+      },
+      "status_counts": {
+       "observed": 340,
+       "left": 68,
+       "household lost": 26,
+       "died": 3
+      },
+      "leavers_not_working": {
+       "pct": 53.39611857320544,
+       "n": 408,
+       "clusters": 243,
+       "unweighted_pct": 53.431372549019606,
+       "se": 3.7310020886458863,
+       "ci": [
+        46.0833544794595,
+        60.70888266695138
+       ]
+      },
+      "leavers_working": {
+       "pct": 40.72622946884425,
+       "n": 408,
+       "clusters": 243,
+       "unweighted_pct": 36.76470588235294,
+       "se": 3.7922945605708276,
+       "ci": [
+        33.29333213012543,
+        48.15912680756307
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 49.53826703156548,
+       "n": 402,
+       "clusters": 242,
+       "unweighted_pct": 47.01492537313433,
+       "se": 3.8426445053912808,
+       "ci": [
+        42.006683800998566,
+        57.06985026213239
+       ],
+       "leavers_with_item": 62,
+       "leavers": 68
+      },
+      "leaver_reasons": {
+       "7": 32,
+       "3": 11,
+       "8": 8,
+       "1": 5,
+       "2": 5,
+       "10": 3,
+       "9": 3,
+       "5": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 44.675744212129636,
+       "n": 320,
+       "clusters": 219,
+       "unweighted_pct": 42.5,
+       "se": 4.033405700931664,
+       "ci": [
+        36.770269038303574,
+        52.581219385955706
+       ]
+      },
+      "status_counts": {
+       "observed": 320,
+       "left": 59,
+       "household lost": 24,
+       "died": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 51.57748385311239,
+       "n": 379,
+       "clusters": 240,
+       "unweighted_pct": 51.45118733509235,
+       "se": 3.6779149721332867,
+       "ci": [
+        44.368770507731156,
+        58.78619719849364
+       ]
+      },
+      "leavers_working": {
+       "pct": 39.102413845038406,
+       "n": 379,
+       "clusters": 240,
+       "unweighted_pct": 35.88390501319261,
+       "se": 3.6372522149672992,
+       "ci": [
+        31.973399503702492,
+        46.231428186374316
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 47.41616257842985,
+       "n": 374,
+       "clusters": 240,
+       "unweighted_pct": 44.919786096256686,
+       "se": 3.797358067303528,
+       "ci": [
+        39.97334076651493,
+        54.858984390344766
+       ],
+       "leavers_with_item": 54,
+       "leavers": 59
+      },
+      "leaver_reasons": {
+       "7": 27,
+       "3": 11,
+       "8": 7,
+       "2": 4,
+       "1": 3,
+       "10": 3,
+       "9": 3,
+       "5": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 50.401941307211864,
+       "n": 268,
+       "clusters": 184,
+       "unweighted_pct": 50.74626865671642,
+       "se": 4.543683676099082,
+       "ci": [
+        41.49632130205766,
+        59.30756131236606
+       ]
+      },
+      "status_counts": {
+       "observed": 268,
+       "left": 54,
+       "household lost": 19,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 57.02916788355559,
+       "n": 322,
+       "clusters": 206,
+       "unweighted_pct": 59.006211180124225,
+       "se": 4.066048900356461,
+       "ci": [
+        49.05971203885692,
+        64.99862372825424
+       ]
+      },
+      "leavers_working": {
+       "pct": 43.66730100607764,
+       "n": 322,
+       "clusters": 206,
+       "unweighted_pct": 42.2360248447205,
+       "se": 4.093395482291949,
+       "ci": [
+        35.644245860785425,
+        51.69035615136986
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 52.90168392109482,
+       "n": 317,
+       "clusters": 205,
+       "unweighted_pct": 52.6813880126183,
+       "se": 4.20941113459471,
+       "ci": [
+        44.651238097289195,
+        61.15212974490045
+       ],
+       "leavers_with_item": 49,
+       "leavers": 54
+      },
+      "leaver_reasons": {
+       "7": 24,
+       "3": 9,
+       "8": 7,
+       "2": 4,
+       "1": 3,
+       "10": 3,
+       "9": 3,
+       "5": 1
+      }
+     },
+     "n_base": 881
+    },
+    "both_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 31.974451467448855,
+       "n": 713,
+       "clusters": 328,
+       "unweighted_pct": 30.15427769985975,
+       "se": 2.8202848520990003,
+       "ci": [
+        26.446693157334817,
+        37.502209777562896
+       ]
+      },
+      "status_counts": {
+       "observed": 713,
+       "left": 170,
+       "household lost": 70,
+       "died": 3,
+       "missing from roster": 2,
+       "member, no labour module": 2
+      },
+      "leavers_not_working": {
+       "pct": 44.55116295285281,
+       "n": 883,
+       "clusters": 356,
+       "unweighted_pct": 43.60135900339751,
+       "se": 2.5208039506777467,
+       "ci": [
+        39.610387209524426,
+        49.4919386961812
+       ]
+      },
+      "leavers_working": {
+       "pct": 26.062945280655974,
+       "n": 883,
+       "clusters": 356,
+       "unweighted_pct": 24.34881087202718,
+       "se": 2.404202572273474,
+       "ci": [
+        21.350708238999967,
+        30.775182322311984
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 32.196757934808964,
+       "n": 866,
+       "clusters": 355,
+       "unweighted_pct": 31.87066974595843,
+       "se": 2.58894578088303,
+       "ci": [
+        27.12242420427822,
+        37.2710916653397
+       ],
+       "leavers_with_item": 153,
+       "leavers": 170
+      },
+      "leaver_reasons": {
+       "7": 62,
+       "3": 51,
+       "10": 19,
+       "8": 13,
+       "2": 10,
+       "1": 9,
+       "9": 3,
+       "12": 1,
+       "5": 1,
+       "6": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 39.01140704449546,
+       "n": 631,
+       "clusters": 306,
+       "unweighted_pct": 39.3026941362916,
+       "se": 3.1869972805029594,
+       "ci": [
+        32.76489237470966,
+        45.25792171428126
+       ]
+      },
+      "status_counts": {
+       "observed": 631,
+       "left": 157,
+       "household lost": 58,
+       "died": 3,
+       "member, no labour module": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 50.64208218526699,
+       "n": 788,
+       "clusters": 338,
+       "unweighted_pct": 51.39593908629442,
+       "se": 2.7388474666168205,
+       "ci": [
+        45.27394115069802,
+        56.01022321983595
+       ]
+      },
+      "leavers_working": {
+       "pct": 31.57183547658014,
+       "n": 788,
+       "clusters": 338,
+       "unweighted_pct": 31.472081218274113,
+       "se": 2.740087398414468,
+       "ci": [
+        26.201264175687783,
+        36.9424067774725
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 37.9601895060173,
+       "n": 772,
+       "clusters": 335,
+       "unweighted_pct": 39.50777202072539,
+       "se": 2.8975251714861625,
+       "ci": [
+        32.28104016990442,
+        43.63933884213018
+       ],
+       "leavers_with_item": 141,
+       "leavers": 157
+      },
+      "leaver_reasons": {
+       "7": 56,
+       "3": 47,
+       "10": 19,
+       "2": 10,
+       "8": 10,
+       "1": 9,
+       "9": 3,
+       "12": 1,
+       "5": 1,
+       "6": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 35.66538485330653,
+       "n": 626,
+       "clusters": 312,
+       "unweighted_pct": 34.025559105431306,
+       "se": 2.8911901513215583,
+       "ci": [
+        29.998652156716272,
+        41.33211754989678
+       ]
+      },
+      "status_counts": {
+       "observed": 626,
+       "left": 141,
+       "household lost": 59,
+       "died": 2,
+       "missing from roster": 2,
+       "member, no labour module": 2
+      },
+      "leavers_not_working": {
+       "pct": 47.097419009694335,
+       "n": 767,
+       "clusters": 344,
+       "unweighted_pct": 46.15384615384615,
+       "se": 2.638215815618342,
+       "ci": [
+        41.926516011082384,
+        52.26832200830629
+       ]
+      },
+      "leavers_working": {
+       "pct": 29.32777178273744,
+       "n": 767,
+       "clusters": 344,
+       "unweighted_pct": 27.77053455019557,
+       "se": 2.4648741332282054,
+       "ci": [
+        24.496618481610156,
+        34.15892508386472
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 35.54887488206644,
+       "n": 754,
+       "clusters": 342,
+       "unweighted_pct": 35.0132625994695,
+       "se": 2.7400443502557756,
+       "ci": [
+        30.17838795556512,
+        40.919361808567764
+       ],
+       "leavers_with_item": 128,
+       "leavers": 141
+      },
+      "leaver_reasons": {
+       "7": 53,
+       "3": 41,
+       "10": 15,
+       "8": 11,
+       "2": 9,
+       "1": 6,
+       "9": 3,
+       "12": 1,
+       "5": 1,
+       "6": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 43.17646411975043,
+       "n": 531,
+       "clusters": 278,
+       "unweighted_pct": 44.632768361581924,
+       "se": 3.294194594562806,
+       "ci": [
+        36.71984271440733,
+        49.63308552509353
+       ]
+      },
+      "status_counts": {
+       "observed": 531,
+       "left": 123,
+       "household lost": 47,
+       "died": 2,
+       "member, no labour module": 2,
+       "missing from roster": 1
+      },
+      "leavers_not_working": {
+       "pct": 53.34759772601173,
+       "n": 654,
+       "clusters": 313,
+       "unweighted_pct": 55.04587155963303,
+       "se": 2.9097704222656247,
+       "ci": [
+        47.64444769837111,
+        59.05074775365235
+       ]
+      },
+      "leavers_working": {
+       "pct": 35.44808927638614,
+       "n": 654,
+       "clusters": 313,
+       "unweighted_pct": 36.23853211009174,
+       "se": 2.843333181352942,
+       "ci": [
+        29.875156240934373,
+        41.02102231183791
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 42.132200313732525,
+       "n": 642,
+       "clusters": 310,
+       "unweighted_pct": 44.23676012461059,
+       "se": 3.0464922760447504,
+       "ci": [
+        36.16107545268481,
+        48.10332517478024
+       ],
+       "leavers_with_item": 111,
+       "leavers": 123
+      },
+      "leaver_reasons": {
+       "7": 46,
+       "3": 34,
+       "10": 14,
+       "2": 9,
+       "8": 8,
+       "1": 6,
+       "9": 3,
+       "12": 1,
+       "5": 1,
+       "6": 1
+      }
+     },
+     "n_base": 1577
+    }
+   },
+   "rural": {
+    "A_men_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 23.125469123251037,
+       "n": 210,
+       "clusters": 145,
+       "unweighted_pct": 21.904761904761905,
+       "se": 4.529517418011222,
+       "ci": [
+        14.247614983949042,
+        32.00332326255303
+       ]
+      },
+      "status_counts": {
+       "observed": 210,
+       "left": 62,
+       "household lost": 11,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 42.484402726769,
+       "n": 272,
+       "clusters": 169,
+       "unweighted_pct": 39.705882352941174,
+       "se": 4.181696800883778,
+       "ci": [
+        34.288276997036796,
+        50.68052845650121
+       ]
+      },
+      "leavers_working": {
+       "pct": 17.301896397649852,
+       "n": 272,
+       "clusters": 169,
+       "unweighted_pct": 16.911764705882355,
+       "se": 3.5499527715291754,
+       "ci": [
+        10.343988965452668,
+        24.259803829847034
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 20.32681457475658,
+       "n": 268,
+       "clusters": 167,
+       "unweighted_pct": 22.01492537313433,
+       "se": 3.5602690601933946,
+       "ci": [
+        13.348687216777527,
+        27.304941932735634
+       ],
+       "leavers_with_item": 58,
+       "leavers": 62
+      },
+      "leaver_reasons": {
+       "3": 25,
+       "7": 20,
+       "10": 11,
+       "2": 4,
+       "1": 1,
+       "12": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 27.72102261436748,
+       "n": 190,
+       "clusters": 135,
+       "unweighted_pct": 27.89473684210526,
+       "se": 4.851097188039212,
+       "ci": [
+        18.212872125810627,
+        37.229173102924335
+       ]
+      },
+      "status_counts": {
+       "observed": 190,
+       "left": 59,
+       "household lost": 9,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 46.32852942517086,
+       "n": 249,
+       "clusters": 160,
+       "unweighted_pct": 44.97991967871486,
+       "se": 4.398340613958498,
+       "ci": [
+        37.70778182181221,
+        54.94927702852952
+       ]
+      },
+      "leavers_working": {
+       "pct": 20.58451991667144,
+       "n": 249,
+       "clusters": 160,
+       "unweighted_pct": 21.285140562248998,
+       "se": 3.7852161374968296,
+       "ci": [
+        13.165496287177653,
+        28.003543546165226
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 23.652072533317835,
+       "n": 245,
+       "clusters": 158,
+       "unweighted_pct": 26.53061224489796,
+       "se": 3.808040077014151,
+       "ci": [
+        16.188313982370094,
+        31.115831084265572
+       ],
+       "leavers_with_item": 55,
+       "leavers": 59
+      },
+      "leaver_reasons": {
+       "3": 24,
+       "7": 18,
+       "10": 11,
+       "2": 4,
+       "1": 1,
+       "12": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 26.806915529574564,
+       "n": 204,
+       "clusters": 143,
+       "unweighted_pct": 24.509803921568626,
+       "se": 4.512981024766818,
+       "ci": [
+        17.9614727210316,
+        35.65235833811753
+       ]
+      },
+      "status_counts": {
+       "observed": 204,
+       "left": 57,
+       "household lost": 10,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 43.45614645231169,
+       "n": 261,
+       "clusters": 165,
+       "unweighted_pct": 40.99616858237548,
+       "se": 4.137604710062053,
+       "ci": [
+        35.346441220590066,
+        51.56585168403331
+       ]
+      },
+      "leavers_working": {
+       "pct": 20.70914645470338,
+       "n": 261,
+       "clusters": 165,
+       "unweighted_pct": 19.157088122605366,
+       "se": 3.6782490874301943,
+       "ci": [
+        13.499778243340199,
+        27.918514666066557
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 23.904387408454152,
+       "n": 257,
+       "clusters": 163,
+       "unweighted_pct": 24.5136186770428,
+       "se": 3.841991683645941,
+       "ci": [
+        16.37408370850811,
+        31.434691108400198
+       ],
+       "leavers_with_item": 53,
+       "leavers": 57
+      },
+      "leaver_reasons": {
+       "3": 22,
+       "7": 19,
+       "10": 10,
+       "2": 4,
+       "1": 1,
+       "12": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 31.645918749997055,
+       "n": 181,
+       "clusters": 131,
+       "unweighted_pct": 31.491712707182316,
+       "se": 4.970533044258336,
+       "ci": [
+        21.903673983250716,
+        41.38816351674339
+       ]
+      },
+      "status_counts": {
+       "observed": 181,
+       "left": 51,
+       "household lost": 8,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 46.74195005307726,
+       "n": 232,
+       "clusters": 153,
+       "unweighted_pct": 46.55172413793103,
+       "se": 4.532712404281937,
+       "ci": [
+        37.85783374068466,
+        55.62606636546985
+       ]
+      },
+      "leavers_working": {
+       "pct": 24.656902566494953,
+       "n": 232,
+       "clusters": 153,
+       "unweighted_pct": 24.568965517241377,
+       "se": 4.07845280000799,
+       "ci": [
+        16.663135078479293,
+        32.65067005451061
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 28.03755347348898,
+       "n": 228,
+       "clusters": 151,
+       "unweighted_pct": 30.263157894736842,
+       "se": 4.040000393683847,
+       "ci": [
+        20.11915270186864,
+        35.955954245109325
+       ],
+       "leavers_with_item": 47,
+       "leavers": 51
+      },
+      "leaver_reasons": {
+       "3": 19,
+       "7": 17,
+       "10": 9,
+       "2": 4,
+       "1": 1,
+       "12": 1
+      }
+     },
+     "n_base": 389
+    },
+    "men_18_20": {
+     "wb": {
+      "observed": {
+       "pct": 35.265190298987235,
+       "n": 217,
+       "clusters": 148,
+       "unweighted_pct": 35.02304147465438,
+       "se": 4.200716541064734,
+       "ci": [
+        27.031785878500358,
+        43.49859471947411
+       ]
+      },
+      "status_counts": {
+       "observed": 217,
+       "left": 101,
+       "missing from roster": 5,
+       "household lost": 4,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 56.31487862712468,
+       "n": 318,
+       "clusters": 193,
+       "unweighted_pct": 55.660377358490564,
+       "se": 3.8984183546093476,
+       "ci": [
+        48.673978652090355,
+        63.955778602159
+       ]
+      },
+      "leavers_working": {
+       "pct": 23.798079048414984,
+       "n": 318,
+       "clusters": 193,
+       "unweighted_pct": 23.89937106918239,
+       "se": 3.049461595551843,
+       "ci": [
+        17.82113432113337,
+        29.775023775696596
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 35.787004150293924,
+       "n": 304,
+       "clusters": 189,
+       "unweighted_pct": 37.17105263157895,
+       "se": 3.8318742591801604,
+       "ci": [
+        28.276530602300813,
+        43.29747769828704
+       ],
+       "leavers_with_item": 87,
+       "leavers": 101
+      },
+      "leaver_reasons": {
+       "3": 30,
+       "7": 24,
+       "2": 19,
+       "8": 9,
+       "10": 9,
+       "12": 5,
+       "4": 2,
+       "9": 1,
+       "1": 1,
+       "6": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 38.02837530374451,
+       "n": 199,
+       "clusters": 138,
+       "unweighted_pct": 38.69346733668342,
+       "se": 4.522853674171824,
+       "ci": [
+        29.163582102367734,
+        46.89316850512129
+       ]
+      },
+      "status_counts": {
+       "observed": 199,
+       "left": 95,
+       "missing from roster": 5,
+       "household lost": 4,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 58.45956074008731,
+       "n": 294,
+       "clusters": 182,
+       "unweighted_pct": 58.50340136054422,
+       "se": 4.063724810900483,
+       "ci": [
+        50.494660110722364,
+        66.42446136945226
+       ]
+      },
+      "leavers_working": {
+       "pct": 25.49094722304115,
+       "n": 294,
+       "clusters": 182,
+       "unweighted_pct": 26.190476190476193,
+       "se": 3.2752152274755564,
+       "ci": [
+        19.071525377189058,
+        31.91036906889324
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 37.96830013156505,
+       "n": 280,
+       "clusters": 178,
+       "unweighted_pct": 39.64285714285714,
+       "se": 4.098391668662277,
+       "ci": [
+        29.935452460986987,
+        46.001147802143116
+       ],
+       "leavers_with_item": 81,
+       "leavers": 95
+      },
+      "leaver_reasons": {
+       "3": 27,
+       "7": 24,
+       "2": 17,
+       "8": 9,
+       "10": 8,
+       "12": 5,
+       "4": 2,
+       "9": 1,
+       "1": 1,
+       "6": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 35.56843927932039,
+       "n": 211,
+       "clusters": 144,
+       "unweighted_pct": 35.54502369668246,
+       "se": 4.336129295341987,
+       "ci": [
+        27.069625860450092,
+        44.06725269819068
+       ]
+      },
+      "status_counts": {
+       "observed": 211,
+       "left": 98,
+       "missing from roster": 4,
+       "household lost": 4,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 56.65600898285427,
+       "n": 309,
+       "clusters": 189,
+       "unweighted_pct": 55.98705501618123,
+       "se": 3.9933338757937893,
+       "ci": [
+        48.82907458629844,
+        64.4829433794101
+       ]
+      },
+      "leavers_working": {
+       "pct": 23.927374959923135,
+       "n": 309,
+       "clusters": 189,
+       "unweighted_pct": 24.271844660194176,
+       "se": 3.1434216480583026,
+       "ci": [
+        17.766268529728862,
+        30.088481390117405
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 36.09147882293702,
+       "n": 295,
+       "clusters": 185,
+       "unweighted_pct": 37.28813559322034,
+       "se": 3.9370596019649935,
+       "ci": [
+        28.374842003085636,
+        43.80811564278841
+       ],
+       "leavers_with_item": 84,
+       "leavers": 98
+      },
+      "leaver_reasons": {
+       "3": 28,
+       "7": 23,
+       "2": 19,
+       "8": 9,
+       "10": 9,
+       "12": 5,
+       "4": 2,
+       "9": 1,
+       "1": 1,
+       "6": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 36.34375768723579,
+       "n": 189,
+       "clusters": 133,
+       "unweighted_pct": 38.62433862433862,
+       "se": 4.58858436862092,
+       "ci": [
+        27.35013232473878,
+        45.337383049732786
+       ]
+      },
+      "status_counts": {
+       "observed": 189,
+       "left": 90,
+       "missing from roster": 4,
+       "household lost": 4,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 57.316497327923344,
+       "n": 279,
+       "clusters": 177,
+       "unweighted_pct": 58.422939068100355,
+       "se": 4.189887937872255,
+       "ci": [
+        49.10431696969372,
+        65.52867768615296
+       ]
+      },
+      "leavers_working": {
+       "pct": 24.369626952443845,
+       "n": 279,
+       "clusters": 177,
+       "unweighted_pct": 26.16487455197133,
+       "se": 3.261902720404734,
+       "ci": [
+        17.976297620450566,
+        30.762956284437127
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 37.26108195638433,
+       "n": 265,
+       "clusters": 173,
+       "unweighted_pct": 39.24528301886793,
+       "se": 4.1680520183972805,
+       "ci": [
+        29.09170000032566,
+        45.430463912442995
+       ],
+       "leavers_with_item": 76,
+       "leavers": 90
+      },
+      "leaver_reasons": {
+       "3": 24,
+       "7": 22,
+       "2": 17,
+       "8": 9,
+       "10": 8,
+       "12": 5,
+       "4": 2,
+       "9": 1,
+       "1": 1,
+       "6": 1
+      }
+     },
+     "n_base": 486
+    },
+    "women_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 45.00956871791657,
+       "n": 228,
+       "clusters": 152,
+       "unweighted_pct": 40.78947368421053,
+       "se": 4.9272081885001695,
+       "ci": [
+        35.35224066845623,
+        54.666896767376905
+       ]
+      },
+      "status_counts": {
+       "observed": 228,
+       "left": 43,
+       "household lost": 8,
+       "died": 3
+      },
+      "leavers_not_working": {
+       "pct": 51.520457824367206,
+       "n": 271,
+       "clusters": 170,
+       "unweighted_pct": 50.184501845018445,
+       "se": 4.457980515584543,
+       "ci": [
+        42.7828160138215,
+        60.25809963491291
+       ]
+      },
+      "leavers_working": {
+       "pct": 39.68041773984442,
+       "n": 271,
+       "clusters": 170,
+       "unweighted_pct": 34.31734317343174,
+       "se": 4.5001611956467045,
+       "ci": [
+        30.86010179637688,
+        48.50073368331196
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 48.27394300994086,
+       "n": 270,
+       "clusters": 170,
+       "unweighted_pct": 44.81481481481481,
+       "se": 4.54037067998106,
+       "ci": [
+        39.37481647717797,
+        57.173069542703736
+       ],
+       "leavers_with_item": 42,
+       "leavers": 43
+      },
+      "leaver_reasons": {
+       "7": 19,
+       "8": 5,
+       "3": 5,
+       "2": 5,
+       "1": 3,
+       "9": 3,
+       "10": 2,
+       "5": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 47.40711382166414,
+       "n": 201,
+       "clusters": 136,
+       "unweighted_pct": 44.27860696517413,
+       "se": 5.298800940262484,
+       "ci": [
+        37.02146397874967,
+        57.792763664578615
+       ]
+      },
+      "status_counts": {
+       "observed": 201,
+       "left": 42,
+       "household lost": 7,
+       "died": 3
+      },
+      "leavers_not_working": {
+       "pct": 54.07509523853692,
+       "n": 243,
+       "clusters": 155,
+       "unweighted_pct": 53.90946502057613,
+       "se": 4.705704579110431,
+       "ci": [
+        44.851914263480474,
+        63.29827621359336
+       ]
+      },
+      "leavers_working": {
+       "pct": 41.39660979801082,
+       "n": 243,
+       "clusters": 155,
+       "unweighted_pct": 36.62551440329218,
+       "se": 4.8486997711556645,
+       "ci": [
+        31.893158246545717,
+        50.90006134947592
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 50.76803878325017,
+       "n": 242,
+       "clusters": 155,
+       "unweighted_pct": 48.34710743801653,
+       "se": 4.877174593421148,
+       "ci": [
+        41.208776580144715,
+        60.32730098635562
+       ],
+       "leavers_with_item": 41,
+       "leavers": 42
+      },
+      "leaver_reasons": {
+       "7": 19,
+       "8": 5,
+       "2": 5,
+       "3": 4,
+       "1": 3,
+       "9": 3,
+       "10": 2,
+       "5": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 45.41615248720456,
+       "n": 216,
+       "clusters": 146,
+       "unweighted_pct": 42.592592592592595,
+       "se": 4.780597259279416,
+       "ci": [
+        36.04618185901691,
+        54.786123115392215
+       ]
+      },
+      "status_counts": {
+       "observed": 216,
+       "left": 35,
+       "household lost": 8,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 51.77501275115556,
+       "n": 251,
+       "clusters": 162,
+       "unweighted_pct": 50.59760956175299,
+       "se": 4.411164118486437,
+       "ci": [
+        43.12913107892214,
+        60.42089442338897
+       ]
+      },
+      "leavers_working": {
+       "pct": 40.12530216147907,
+       "n": 251,
+       "clusters": 162,
+       "unweighted_pct": 36.65338645418327,
+       "se": 4.336816266926549,
+       "ci": [
+        31.62514227830303,
+        48.62546204465511
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 48.48349354185899,
+       "n": 251,
+       "clusters": 162,
+       "unweighted_pct": 45.81673306772908,
+       "se": 4.496434177079999,
+       "ci": [
+        39.6704825547822,
+        57.296504528935785
+       ],
+       "leavers_with_item": 35,
+       "leavers": 35
+      },
+      "leaver_reasons": {
+       "7": 14,
+       "3": 5,
+       "8": 4,
+       "2": 4,
+       "9": 3,
+       "1": 2,
+       "10": 2,
+       "5": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 47.199975353633796,
+       "n": 185,
+       "clusters": 127,
+       "unweighted_pct": 45.40540540540541,
+       "se": 5.192271035637716,
+       "ci": [
+        37.023124123783866,
+        57.37682658348372
+       ]
+      },
+      "status_counts": {
+       "observed": 185,
+       "left": 33,
+       "household lost": 7,
+       "died": 2
+      },
+      "leavers_not_working": {
+       "pct": 53.86288404963465,
+       "n": 218,
+       "clusters": 143,
+       "unweighted_pct": 53.669724770642205,
+       "se": 4.695662413123088,
+       "ci": [
+        44.659385719913395,
+        63.0663823793559
+       ]
+      },
+      "leavers_working": {
+       "pct": 41.243744682510496,
+       "n": 218,
+       "clusters": 143,
+       "unweighted_pct": 38.53211009174312,
+       "se": 4.713945291040603,
+       "ci": [
+        32.004411912070914,
+        50.48307745295008
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 50.51381114883744,
+       "n": 218,
+       "clusters": 143,
+       "unweighted_pct": 49.08256880733945,
+       "se": 4.883681723506492,
+       "ci": [
+        40.94179497076472,
+        60.08582732691017
+       ],
+       "leavers_with_item": 33,
+       "leavers": 33
+      },
+      "leaver_reasons": {
+       "7": 13,
+       "8": 4,
+       "3": 4,
+       "2": 4,
+       "9": 3,
+       "1": 2,
+       "10": 2,
+       "5": 1
+      }
+     },
+     "n_base": 482
+    },
+    "both_22_25": {
+     "wb": {
+      "observed": {
+       "pct": 35.124468945514785,
+       "n": 438,
+       "clusters": 215,
+       "unweighted_pct": 31.7351598173516,
+       "se": 3.552304178845156,
+       "ci": [
+        28.16195275497828,
+        42.08698513605129
+       ]
+      },
+      "status_counts": {
+       "observed": 438,
+       "left": 105,
+       "household lost": 19,
+       "died": 3,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.069503571233525,
+       "n": 543,
+       "clusters": 238,
+       "unweighted_pct": 44.935543278084715,
+       "se": 3.1514958997303104,
+       "ci": [
+        40.892571607762115,
+        53.24643553470493
+       ]
+      },
+      "leavers_working": {
+       "pct": 28.657269510772743,
+       "n": 543,
+       "clusters": 238,
+       "unweighted_pct": 25.59852670349908,
+       "se": 3.0480292803663835,
+       "ci": [
+        22.68313212125463,
+        34.631406900290855
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 34.57525004227857,
+       "n": 538,
+       "clusters": 237,
+       "unweighted_pct": 33.457249070631974,
+       "se": 3.285703769992223,
+       "ci": [
+        28.135270653093812,
+        41.01522943146333
+       ],
+       "leavers_with_item": 100,
+       "leavers": 105
+      },
+      "leaver_reasons": {
+       "7": 39,
+       "3": 30,
+       "10": 13,
+       "2": 9,
+       "8": 5,
+       "1": 4,
+       "9": 3,
+       "12": 1,
+       "5": 1
+      }
+     },
+     "w7": {
+      "observed": {
+       "pct": 38.42723747190612,
+       "n": 391,
+       "clusters": 202,
+       "unweighted_pct": 36.31713554987212,
+       "se": 3.8075974757151347,
+       "ci": [
+        30.96434641950445,
+        45.890128524307784
+       ]
+      },
+      "status_counts": {
+       "observed": 391,
+       "left": 101,
+       "household lost": 16,
+       "died": 3,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 50.22845983818834,
+       "n": 492,
+       "clusters": 226,
+       "unweighted_pct": 49.390243902439025,
+       "se": 3.326062621551546,
+       "ci": [
+        43.70937709994731,
+        56.747542576429375
+       ]
+      },
+      "leavers_working": {
+       "pct": 31.062156619459664,
+       "n": 492,
+       "clusters": 226,
+       "unweighted_pct": 28.86178861788618,
+       "se": 3.2587124015404867,
+       "ci": [
+        24.675080312440308,
+        37.44923292647901
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 37.37348605961889,
+       "n": 487,
+       "clusters": 225,
+       "unweighted_pct": 37.37166324435318,
+       "se": 3.5135866938915106,
+       "ci": [
+        30.486856139591527,
+        44.260115979646244
+       ],
+       "leavers_with_item": 96,
+       "leavers": 101
+      },
+      "leaver_reasons": {
+       "7": 37,
+       "3": 28,
+       "10": 13,
+       "2": 9,
+       "8": 5,
+       "1": 4,
+       "9": 3,
+       "12": 1,
+       "5": 1
+      }
+     },
+     "wbx": {
+      "observed": {
+       "pct": 36.87815100658419,
+       "n": 420,
+       "clusters": 211,
+       "unweighted_pct": 33.80952380952381,
+       "se": 3.4414424809755193,
+       "ci": [
+        30.13292374387217,
+        43.623378269296204
+       ]
+      },
+      "status_counts": {
+       "observed": 420,
+       "left": 92,
+       "household lost": 18,
+       "died": 2,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 47.67990572545197,
+       "n": 512,
+       "clusters": 236,
+       "unweighted_pct": 45.703125,
+       "se": 3.1378231200622713,
+       "ci": [
+        41.52977241012991,
+        53.83003904077401
+       ]
+      },
+      "leavers_working": {
+       "pct": 30.5673608758952,
+       "n": 512,
+       "clusters": 236,
+       "unweighted_pct": 27.734375,
+       "se": 2.96979950951115,
+       "ci": [
+        24.746553837253344,
+        36.38816791453705
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 36.4506665391049,
+       "n": 508,
+       "clusters": 234,
+       "unweighted_pct": 35.039370078740156,
+       "se": 3.300338636572638,
+       "ci": [
+        29.982002811422532,
+        42.91933026678728
+       ],
+       "leavers_with_item": 88,
+       "leavers": 92
+      },
+      "leaver_reasons": {
+       "7": 33,
+       "3": 27,
+       "10": 12,
+       "2": 8,
+       "8": 4,
+       "1": 3,
+       "9": 3,
+       "12": 1,
+       "5": 1
+      }
+     },
+     "w7x": {
+      "observed": {
+       "pct": 40.01044937906155,
+       "n": 366,
+       "clusters": 195,
+       "unweighted_pct": 38.52459016393443,
+       "se": 3.7173911419157197,
+       "ci": [
+        32.724362740906734,
+        47.296536017216354
+       ]
+      },
+      "status_counts": {
+       "observed": 366,
+       "left": 84,
+       "household lost": 15,
+       "died": 2,
+       "member, no labour module": 1
+      },
+      "leavers_not_working": {
+       "pct": 50.36777380750688,
+       "n": 450,
+       "clusters": 219,
+       "unweighted_pct": 50.0,
+       "se": 3.3655830381416942,
+       "ci": [
+        43.77123105274915,
+        56.96431656226459
+       ]
+      },
+      "leavers_working": {
+       "pct": 33.10255958063074,
+       "n": 450,
+       "clusters": 219,
+       "unweighted_pct": 31.333333333333336,
+       "se": 3.2104974480797535,
+       "ci": [
+        26.80998458239442,
+        39.39513457886705
+       ]
+      },
+      "leavers_by_roster_item": {
+       "pct": 39.550012460916854,
+       "n": 446,
+       "clusters": 217,
+       "unweighted_pct": 39.46188340807175,
+       "se": 3.515470062627325,
+       "ci": [
+        32.659691138167304,
+        46.44033378366641
+       ],
+       "leavers_with_item": 80,
+       "leavers": 84
+      },
+      "leaver_reasons": {
+       "7": 30,
+       "3": 23,
+       "10": 11,
+       "2": 8,
+       "8": 4,
+       "1": 3,
+       "9": 3,
+       "12": 1,
+       "5": 1
+      }
+     },
+     "n_base": 871
+    }
+   },
+   "men_22_25_wb_by_town_type": {
+    "small town": {
+     "pct": 6.500344102817339,
+     "n": 19,
+     "clusters": 13,
+     "unweighted_pct": 10.526315789473683
+    },
+    "large town": {
+     "pct": 12.526708261019575,
+     "n": 100,
+     "clusters": 57,
+     "unweighted_pct": 22.0,
+     "se": 2.943901322411885,
+     "ci": [
+      6.756661669092281,
+      18.29675485294687
+     ]
+    }
+   }
+  }
+ },
+ "young_lives": {
+  "ET_22_29_12m": {
+   "pct": 10.15625,
+   "se": 2.8456552072018417,
+   "ci": [
+    4.200225200774415,
+    16.112274799225585
+   ]
+  },
+  "ET_19_22_12m": {
+   "pct": 9.217877094972067,
+   "se": 2.795732178912005,
+   "ci": [
+    3.366342394826016,
+    15.069411795118118
+   ]
+  },
+  "IN_22_29_12m": {
+   "pct": 2.949852507374631,
+   "se": 1.3197006306883547,
+   "ci": [
+    0.18768734272614918,
+    5.712017672023113
+   ]
+  },
+  "PE_22_29_12m": {
+   "pct": 0.8849557522123894,
+   "se": 0.6073877600346378,
+   "ci": [
+    -0.3863214398932613,
+    2.15623294431804
+   ]
+  },
+  "ET_22_29_last_week": {
+   "pct": 15.668202764976957,
+   "se": 4.027844338404073,
+   "ci": [
+    7.237827677285097,
+    24.098577852668818
+   ]
+  }
+ },
+ "calibration_ratio_ESS_over_YL_19_22": {
+  "covered_observed": 3.789071751230482,
+  "covered_leavers_by_roster_item": 3.8223605189714096,
+  "rural_observed": 3.825738826374979,
+  "rural_leavers_by_roster_item": 3.8823477229712804
+ },
+ "comparisons": {
+  "S13_covered_men_22_25_wb_observed_minus_YL_ET_22_29": {
+   "diff_pp": 4.44331275102704,
+   "ci": [
+    -3.6522248399143855,
+    12.538850341968466
+   ],
+   "p": 0.28203253506948833
+  },
+  "S13_covered_men_22_25_wb_leavers_by_roster_item_minus_YL_ET_22_29": {
+   "diff_pp": 7.3373451195111095,
+   "ci": [
+    -0.5098439361664058,
+    15.184534175188624
+   ],
+   "p": 0.0668537762490991
+  },
+  "S13_covered_men_22_25_w7_observed_minus_YL_ET_22_29_last_week": {
+   "diff_pp": 3.502002794891542,
+   "ci": [
+    -6.632935470889148,
+    13.636941060672232
+   ],
+   "p": 0.4982449366511835
+  },
+  "S13_covered_men_22_25_wb_observed_minus_YL_IN_22_29": {
+   "diff_pp": 11.64971024365241,
+   "ci": [
+    5.237225011677311,
+    18.062195475627508
+   ],
+   "p": 0.0003697585418358091
+  },
+  "S23_covered_men_18_20_wb_observed_minus_YL_ET_19_22": {
+   "diff_pp": 25.70932061190109,
+   "ci": [
+    16.42770186589047,
+    34.990939357911714
+   ],
+   "p": 5.6658363212884854e-08
+  },
+  "S23_covered_men_18_20_wb_leavers_by_roster_item_minus_YL_ET_19_22": {
+   "diff_pp": 26.016172381580034,
+   "ci": [
+    17.17296654136444,
+    34.85937822179563
+   ],
+   "p": 8.107859943359624e-09
+  },
+  "S13_rural_men_22_25_wb_observed_minus_YL_ET_22_29": {
+   "diff_pp": 4.36692618006057,
+   "ci": [
+    -3.9434574306885644,
+    12.677309790809705
+   ],
+   "p": 0.3030393687431783
+  },
+  "S13_rural_men_22_25_wb_leavers_by_roster_item_minus_YL_ET_22_29": {
+   "diff_pp": 7.146957283315835,
+   "ci": [
+    -0.8870857714171834,
+    15.181000338048854
+   ],
+   "p": 0.08123149563231297
+  },
+  "S13_rural_men_22_25_w7_observed_minus_YL_ET_22_29_last_week": {
+   "diff_pp": 3.2239332982624234,
+   "ci": [
+    -7.095708012511555,
+    13.543574609036401
+   ],
+   "p": 0.5403269253128685
+  },
+  "S13_rural_men_22_25_wb_observed_minus_YL_IN_22_29": {
+   "diff_pp": 11.57332367268594,
+   "ci": [
+    4.891653692676386,
+    18.254993652695493
+   ],
+   "p": 0.0006864943149162764
+  },
+  "S23_rural_men_18_20_wb_observed_minus_YL_ET_19_22": {
+   "diff_pp": 26.04731320401517,
+   "ci": [
+    16.157148955683272,
+    35.93747745234707
+   ],
+   "p": 2.443640980210239e-07
+  },
+  "S23_rural_men_18_20_wb_leavers_by_roster_item_minus_YL_ET_19_22": {
+   "diff_pp": 26.569127055321857,
+   "ci": [
+    17.272159085989394,
+    35.86609502465432
+   ],
+   "p": 2.126996834789284e-08
+  }
+ },
+ "reading_categories": {
+  "covered_observed": 3,
+  "covered_leavers_by_roster_item": 3,
+  "rural_observed": 3,
+  "rural_leavers_by_roster_item": 3
+ },
+ "reading": "3: at or above the Young Lives rate; benchmark inconclusive"
+}

@@ -8,7 +8,7 @@ Research repository for the paper (target: *Journal of Development Economics*; f
 
 | Folder | Contents |
 |---|---|
-| `scripts/` | The analysis chain (68 scripts, 170–248, ending with 231, which builds the paper's tables and figures from `results/`) and `run_all_reproduce.py` (re-runs the chain from raw data and compares every output) |
+| `scripts/` | The analysis chain (69 scripts, 170–249, ending with 231, which builds the paper's tables and figures from `results/`) and `run_all_reproduce.py` (re-runs the chain from raw data and compares every output) |
 | `data_raw/open_source/` | Provenance (`SOURCE.md`) for each open source; ILOSTAT and WDI extracts are included |
 | `data_raw/restricted/` | Licensed microdata, **not in the repository** (see below) |
 | `results/` | Aggregate outputs (JSON/CSV) written by the scripts; no microdata |
@@ -20,7 +20,7 @@ Research repository for the paper (target: *Journal of Development Economics*; f
 Restricted data must be obtained under each provider's licence and placed under `data_raw/restricted/`:
 - **Young Lives** (UK Data Service): SN 6852, 6853, 7483, 7931, 8357, 8358, 9007, 9070, 9251, 9538, 9543.
 - **DHS** (The DHS Program, registration): Ethiopia 2011, 2016, 2024–25 (with GPS); Nigeria 2018, 2023–24, 2025.
-- **World Bank LSMS-ISA**: Ethiopia ESS 2015/16 (ESS3), ESPS-5 2021/22; Nigeria GHS-Panel.
+- **World Bank LSMS-ISA**: Ethiopia ERSS 2011/12 (ESS1), ESS 2013/14 (ESS2), ESS 2015/16 (ESS3), ESPS-5 2021/22; Nigeria GHS-Panel.
 
 Open sources (ACLED, OCHA boundaries, WFP market prices, FAOSTAT and WDI price series, ILOSTAT, ESS and DHS reports) are documented in each `SOURCE.md` with URL, retrieval date and file hash.
 
